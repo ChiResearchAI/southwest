@@ -3,9 +3,10 @@
     "windows": "Microsoft Windows [Version 10.0.26100.34034]",
     "chrome": "ERROR: Command failed: reg query \"HKCU\\Software\\Google\\Chrome\\BLBeacon\" /v version",
     "guidepup": "0.41.0",
-    "startedEastern": "Saturday, December 19, 2026 at 6:15:11 AM EST",
+    "startedEastern": "Saturday, December 19, 2026 at 6:21:34 AM EST",
     "fullLog": [
       "Apply for Tech Helps Southwest Human Resource Agency (demo), document",
+      "same page, link, Skip to main content",
       "Quick help, complementary landmark, (800) 372-6013, link",
       "",
       "link, Accessibility",
@@ -88,10 +89,11 @@
       "bullet, same page, link, Enter your answer for: Last name",
       "bullet, same page, link, Enter your answer for: First name",
       "",
+      "There is a problem with your application, section, focused",
       "bullet, same page, link, Enter your answer for: Last name",
       "bullet, same page, link, Enter your answer for: Date of birth"
     ],
-    "finishedEastern": "Saturday, December 19, 2026 at 6:18:27 AM EST"
+    "finishedEastern": "Saturday, December 19, 2026 at 6:24:57 AM EST"
   },
   "steps": [
     {
@@ -101,12 +103,12 @@
       "events": [
         {
           "input": "(open page, wait 6s, no input)",
-          "at": "Saturday, December 19, 2026 at 6:15:23 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:21:46 AM EST",
           "spoken": []
         },
         {
           "input": "F5 (refresh, wait 5s)",
-          "at": "Saturday, December 19, 2026 at 6:15:30 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:21:54 AM EST",
           "spoken": [
             "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
           ]
@@ -115,12 +117,19 @@
     },
     {
       "n": 1,
-      "action": "Press Tab once",
+      "action": "Go to top of page, press Tab once",
       "check": "Hear \"Skip to main content, link\"",
       "events": [
         {
+          "input": "Control + Home (top of page)",
+          "at": "Saturday, December 19, 2026 at 6:21:56 AM EST",
+          "spoken": [
+            "same page, link, Skip to main content"
+          ]
+        },
+        {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:15:32 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:21:58 AM EST",
           "spoken": [
             "Quick help, complementary landmark, (800) 372-6013, link"
           ]
@@ -134,28 +143,28 @@
       "events": [
         {
           "input": "Enter",
-          "at": "Saturday, December 19, 2026 at 6:15:35 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:00 AM EST",
           "spoken": [
             ""
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:15:37 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:03 AM EST",
           "spoken": [
             "link, Accessibility"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:15:39 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:05 AM EST",
           "spoken": [
             "banner landmark, link, Southwest Human"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:15:41 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:07 AM EST",
           "spoken": [
             "link, Resource Agency"
           ]
@@ -169,91 +178,91 @@
       "events": [
         {
           "input": "NVDA + F7",
-          "at": "Saturday, December 19, 2026 at 6:15:43 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:09 AM EST",
           "spoken": [
             "Elements List, dialog"
           ]
         },
         {
           "input": "Alt + H (Headings type)",
-          "at": "Saturday, December 19, 2026 at 6:15:45 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:10 AM EST",
           "spoken": [
             "Type:, grouping"
           ]
         },
         {
           "input": "Tab (to the list)",
-          "at": "Saturday, December 19, 2026 at 6:15:46 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:12 AM EST",
           "spoken": [
             "tree view"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:15:48 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:14 AM EST",
           "spoken": [
             "level 1, How we protect your information, 1 of 5"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:15:50 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:16 AM EST",
           "spoken": [
             "Southwest Human Resource Agency, 2 of 5, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:15:52 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:18 AM EST",
           "spoken": [
             "Contact, 3 of 5, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:15:53 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:19 AM EST",
           "spoken": [
             "More from SWHRA, 4 of 5, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:15:55 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:21 AM EST",
           "spoken": [
             "Help with this website, 5 of 5, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:15:58 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:24 AM EST",
           "spoken": [
             ""
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:16:02 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:28 AM EST",
           "spoken": [
             ""
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:16:06 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:31 AM EST",
           "spoken": [
             ""
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:16:09 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:35 AM EST",
           "spoken": [
             ""
           ]
         },
         {
           "input": "Escape (close Elements List)",
-          "at": "Saturday, December 19, 2026 at 6:16:12 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:38 AM EST",
           "spoken": [
             "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, window"
           ]
@@ -267,70 +276,70 @@
       "events": [
         {
           "input": "Control + Home (top of page)",
-          "at": "Saturday, December 19, 2026 at 6:16:14 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:40 AM EST",
           "spoken": [
             "same page, link, Skip to main content"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:16:16 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:42 AM EST",
           "spoken": [
             "main landmark, Apply for Tech Helps, heading, level 1"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:16:17 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:43 AM EST",
           "spoken": [
             "How we protect your information, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:16:19 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:45 AM EST",
           "spoken": [
             "content info landmark, Southwest Human Resource Agency, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:16:21 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:47 AM EST",
           "spoken": [
             "Contact, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:16:23 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:49 AM EST",
           "spoken": [
             "More from SWHRA, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:16:25 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:50 AM EST",
           "spoken": [
             "Help with this website, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:16:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:52 AM EST",
           "spoken": [
             "no next heading"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:16:28 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:54 AM EST",
           "spoken": [
             "no next heading"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:16:30 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:22:56 AM EST",
           "spoken": [
             "no next heading"
           ]
@@ -344,63 +353,63 @@
       "events": [
         {
           "input": "F5 (refresh, wait 5s)",
-          "at": "Saturday, December 19, 2026 at 6:16:37 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:03 AM EST",
           "spoken": [
             "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:39 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:05 AM EST",
           "spoken": [
             "list, with 2 items, Accessibility statement, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:41 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:07 AM EST",
           "spoken": [
             "Report a problem using this site, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:42 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:08 AM EST",
           "spoken": [
             "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, region"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:44 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:10 AM EST",
           "spoken": [
             "tool bar"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:46 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:12 AM EST",
           "spoken": [
             "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash community slash tech-helps-application dot html"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:48 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:14 AM EST",
           "spoken": [
             "Bookmark this tab, button"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:50 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:16 AM EST",
           "spoken": [
             "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:52 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:17 AM EST",
           "spoken": [
             "Quick help, complementary landmark, (800) 372-6013, link"
           ]
@@ -414,224 +423,224 @@
       "events": [
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:53 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:19 AM EST",
           "spoken": [
             "Accessibility, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:55 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:21 AM EST",
           "spoken": [
             "banner landmark, Southwest Human Resource Agency, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:57 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:23 AM EST",
           "spoken": [
             "Main, navigation landmark, list, with 6 items, About, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:16:59 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:25 AM EST",
           "spoken": [
             "Services, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:01 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:27 AM EST",
           "spoken": [
             "Locations, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:03 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:28 AM EST",
           "spoken": [
             "Employment, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:04 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:30 AM EST",
           "spoken": [
             "News and events, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:06 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:32 AM EST",
           "spoken": [
             "Contact us, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:08 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:34 AM EST",
           "spoken": [
             "main landmark, Breadcrumb, navigation landmark, list, with 3 items, Home, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:10 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:36 AM EST",
           "spoken": [
             "Services, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:12 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:38 AM EST",
           "spoken": [
             "(800) 372-6013, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:14 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:40 AM EST",
           "spoken": [
             "form landmark"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:16 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:41 AM EST",
           "spoken": [
             "Last name (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:17 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:43 AM EST",
           "spoken": [
             "Date of birth (required), edit, required, For example, 03 slash 15 slash 1950, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:19 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:45 AM EST",
           "spoken": [
             "Where do you live? (required), grouping, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:21 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:47 AM EST",
           "spoken": [
             "How to reach you, grouping"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:23 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:49 AM EST",
           "spoken": [
             "City (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:25 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:51 AM EST",
           "spoken": [
             "County (required), combo box, Choose your county, collapsed, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:27 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:52 AM EST",
           "spoken": [
             "Phone number (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:28 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:54 AM EST",
           "spoken": [
             "Email address (optional), edit, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:30 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:56 AM EST",
           "spoken": [
             "Emergency contact's name (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:32 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:23:58 AM EST",
           "spoken": [
             "Emergency contact's phone number (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:34 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:00 AM EST",
           "spoken": [
             "Your household, grouping"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:36 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:02 AM EST",
           "spoken": [
             "What is your household's total yearly income? (required), grouping, required, Demo ranges. SWHRA's eligibility table by household size would be shown here."
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:38 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:03 AM EST",
           "spoken": [
             "Do you have internet access at home? (required), grouping, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:39 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:05 AM EST",
           "spoken": [
             "For funder reporting, grouping"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:41 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:07 AM EST",
           "spoken": [
             "Race (required), grouping, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:43 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:09 AM EST",
           "spoken": [
             "Gender (required), grouping, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:45 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:11 AM EST",
           "spoken": [
             "How did you hear about Tech Helps? (required), grouping, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:47 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:13 AM EST",
           "spoken": [
             "Signature, grouping, I certify that the information in this application is correct. (required), check box, not checked, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:48 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:14 AM EST",
           "spoken": [
             "Type your full name as your signature (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:17:50 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:16 AM EST",
           "spoken": [
             "Submit application, button"
           ]
@@ -645,14 +654,14 @@
       "events": [
         {
           "input": "Enter",
-          "at": "Saturday, December 19, 2026 at 6:17:52 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:18 AM EST",
           "spoken": [
             "There is a problem with your application, heading, level 2, list, bullet, Enter your answer for: First name, same page, link, bullet, Enter your answer for: Last name, same page, link, bullet, Enter your answer for: Date of birth, same page, link, bullet, Choose an answer for: Where do you live?, same page, link, bullet, Enter your answer for: Street address, same page, link, bullet, Enter your answer for: City, same page, link, bullet, Enter your answer for: County, same page, link, bullet, Enter your answer for: Phone number, same page, link, bullet, Enter your answer for: Emergency contact's name, same page, link, bullet, Enter your answer for: Emergency contact's phone number, same page, link, bullet, Enter your answer for: How many people live in your household?, same page, link, bullet, Choose an answer for: What is your household's total yearly income?, same page, link, bullet, Choose an answer for: Do you have internet access at home?, same page, link, bullet, Choose an answer for: Do you have a disability?, same page, link, bullet, Choose an answer for: Race, same page, link, bullet, Choose an answer for: Gender, same page, link, bullet, Choose an answer for: How did you hear about Tech Helps?, same page, link, bullet, Check the box to certify your application, same page, link, bullet, Enter your answer for: Type your full name as your signature"
           ]
         },
         {
           "input": "(wait 2s, no input)",
-          "at": "Saturday, December 19, 2026 at 6:17:56 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:22 AM EST",
           "spoken": []
         }
       ]
@@ -664,42 +673,42 @@
       "events": [
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:17:58 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:24 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: First name"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:17:59 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:25 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Last name"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:18:01 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:27 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Date of birth"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:18:03 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:29 AM EST",
           "spoken": [
             "bullet, same page, link, Choose an answer for: Where do you live?"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:18:05 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:31 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Street address"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:18:07 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:32 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: City"
           ]
@@ -713,61 +722,73 @@
       "events": [
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:18:08 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:34 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Street address"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:18:10 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:36 AM EST",
           "spoken": [
             "bullet, same page, link, Choose an answer for: Where do you live?"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:18:12 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:38 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Date of birth"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:18:14 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:40 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Last name"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:18:15 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:41 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: First name"
           ]
         },
         {
           "input": "Enter on link",
-          "at": "Saturday, December 19, 2026 at 6:18:18 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:44 AM EST",
           "spoken": [
             ""
           ]
         },
         {
+          "input": "(wait 1s, no input)",
+          "at": "Saturday, December 19, 2026 at 6:24:47 AM EST",
+          "spoken": []
+        },
+        {
+          "input": "NVDA + Tab (report current focus)",
+          "at": "Saturday, December 19, 2026 at 6:24:49 AM EST",
+          "spoken": [
+            "There is a problem with your application, section, focused"
+          ]
+        },
+        {
           "input": "(wait 2s, no input)",
-          "at": "Saturday, December 19, 2026 at 6:18:22 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:53 AM EST",
           "spoken": []
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:18:24 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:55 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Last name"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:18:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:24:56 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Date of birth"
           ]
