@@ -82,11 +82,13 @@ try {
   step("C", "Link added by script to a hidden container that is shown and focused (no click handler)", "Focus moves to input#fc");
   await capture("Show Charlie (script click)", () => cdp("document.getElementById('showc').click()"));
   await capture("(wait 2s)", () => wait(2000));
+  await capture("Control + Home", () => nvda.press("Control+Home"));
   if (await arrowTo(/Charlie link/)) await capture("Enter on link", () => nvda.press("Enter"));
 
   step("D", "Like C, with a click handler that cancels navigation and focuses the field", "Focus moves to input#fd");
   await capture("Show Delta (script click)", () => cdp("document.getElementById('showd').click()"));
   await capture("(wait 2s)", () => wait(2000));
+  await capture("Control + Home", () => nvda.press("Control+Home"));
   if (await arrowTo(/Delta link/)) await capture("Enter on link", () => nvda.press("Enter"));
 } catch (e) {
   steps.push({ n: "ERROR", action: String((e && e.stack) || e), check: "", events: [] });
