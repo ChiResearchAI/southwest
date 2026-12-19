@@ -1,0 +1,866 @@
+{
+  "env": {
+    "windows": "Microsoft Windows [Version 10.0.26100.34034]",
+    "chrome": "ERROR: Command failed: reg query \"HKCU\\Software\\Google\\Chrome\\BLBeacon\" /v version",
+    "guidepup": "0.41.0",
+    "startedEastern": "Saturday, December 19, 2026 at 6:09:51 AM EST",
+    "fullLog": [
+      "Google Chrome, window",
+      "Sign in, button",
+      "Sign in - Google Accounts, document",
+      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region",
+      "",
+      "",
+      "",
+      "",
+      "Sign in - Google Accounts, document",
+      "Not your computer? Use Guest mode to sign in privately., link, Learn more about using Guest mode",
+      "link, (external, opens in a new window)",
+      "button, Next",
+      "menu button, collapsed, sub Menu, Create account",
+      "content info landmark, Change language English (United States), combo box, collapsed, opens list, English (United States)",
+      "list, with 3 items, link, Open Google Account Help Center (external, opens in a new window)",
+      "link, Privacy Policy (external, opens in a new window)",
+      "link, Google Terms of Service (external, opens in a new window)",
+      "out of list, frame, https: slash slash accounts dot youtube dot com slash accounts slash Check Connection pmpo equals https percent 3A percent 2F percent 2Faccounts dot google dot com and v equals 17071",
+      "",
+      "out of frame, main landmark, heading, level 1, Sign in to Chrome",
+      "no next heading",
+      "no next heading",
+      "no next heading",
+      "no next heading",
+      "no next heading",
+      "no next heading",
+      "no next heading",
+      "no next heading",
+      "no next heading",
+      "Sign in - Google Accounts, document",
+      "Forgot email?, button",
+      "Learn more about using Guest mode (external, opens in a new window), link",
+      "Next, button",
+      "Create account, menu button, collapsed, sub Menu",
+      "content info landmark",
+      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
+      "Privacy Policy (external, opens in a new window), link",
+      "Google Terms of Service (external, opens in a new window), link",
+      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region",
+      "Sign in - Google Accounts, document",
+      "Forgot email?, button",
+      "Learn more about using Guest mode (external, opens in a new window), link",
+      "Next, button",
+      "Create account, menu button, collapsed, sub Menu",
+      "content info landmark",
+      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
+      "Privacy Policy (external, opens in a new window), link",
+      "Google Terms of Service (external, opens in a new window), link",
+      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region",
+      "Sign in - Google Accounts, document",
+      "Forgot email?, button",
+      "Learn more about using Guest mode (external, opens in a new window), link",
+      "Next, button",
+      "Create account, menu button, collapsed, sub Menu",
+      "content info landmark",
+      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
+      "Privacy Policy (external, opens in a new window), link",
+      "Google Terms of Service (external, opens in a new window), link",
+      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region",
+      "Sign in - Google Accounts, document",
+      "Forgot email?, button",
+      "Learn more about using Guest mode (external, opens in a new window), link",
+      "Next, button",
+      "Create account, menu button, collapsed, sub Menu",
+      "content info landmark",
+      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
+      "Privacy Policy (external, opens in a new window), link",
+      "Google Terms of Service (external, opens in a new window), link",
+      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region",
+      "Sign in - Google Accounts, document",
+      "Forgot email?, button",
+      "Learn more about using Guest mode (external, opens in a new window), link",
+      "Next, button",
+      "Create account, menu button, collapsed, sub Menu",
+      "content info landmark",
+      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
+      "Privacy Policy (external, opens in a new window), link",
+      "Google Terms of Service (external, opens in a new window), link",
+      "Google Terms of Service – Privacy and Terms – Google - Google Chrome, window",
+      "banner landmark, button, collapsed, Main menu",
+      "heading, level 1, Terms of Service",
+      "button, collapsed, Google apps",
+      "link, Sign in",
+      "main landmark, Effective July 30, 2026, link, Archived versions, link, Download PDF",
+      "button, collapsed, Country version:⁠, United States",
+      "Effective July 30, 2026, link, Archived versions, link, Download PDF",
+      "banner landmark, link, Sign in",
+      "button, collapsed, Google apps",
+      "heading, level 1, Terms of Service",
+      "button, collapsed, Main menu",
+      "link, Skip to main content",
+      "link, Skip to main content",
+      "link, Skip to main content",
+      "",
+      "button, collapsed, Country version:⁠, United States",
+      "heading, level 2, What’s covered in these terms"
+    ],
+    "finishedEastern": "Saturday, December 19, 2026 at 6:13:27 AM EST"
+  },
+  "steps": [
+    {
+      "n": 0,
+      "action": "Setup: open the page in a new Chrome window with NVDA running",
+      "check": "",
+      "events": [
+        {
+          "input": "(open page, wait 6s, no input)",
+          "at": "Saturday, December 19, 2026 at 6:10:03 AM EST",
+          "spoken": []
+        },
+        {
+          "input": "F5 (refresh, wait 5s)",
+          "at": "Saturday, December 19, 2026 at 6:10:10 AM EST",
+          "spoken": [
+            "Google Chrome, window"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 1,
+      "action": "Press Tab once",
+      "check": "Hear \"Skip to main content, link\"",
+      "events": [
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:10:12 AM EST",
+          "spoken": [
+            "Sign in, button"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "action": "Enter on skip link, then Down Arrow (browse mode)",
+      "check": "Hear heading \"Apply for Tech Helps\"",
+      "events": [
+        {
+          "input": "Enter",
+          "at": "Saturday, December 19, 2026 at 6:10:14 AM EST",
+          "spoken": [
+            "Sign in - Google Accounts, document"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:10:16 AM EST",
+          "spoken": [
+            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:10:18 AM EST",
+          "spoken": [
+            ""
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:10:22 AM EST",
+          "spoken": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "action": "NVDA + F7 (Elements List), choose Headings",
+      "check": "Headings listed in sensible order",
+      "events": [
+        {
+          "input": "NVDA + F7",
+          "at": "Saturday, December 19, 2026 at 6:10:26 AM EST",
+          "spoken": [
+            ""
+          ]
+        },
+        {
+          "input": "Alt + H (Headings type)",
+          "at": "Saturday, December 19, 2026 at 6:10:30 AM EST",
+          "spoken": [
+            ""
+          ]
+        },
+        {
+          "input": "Tab (to the list)",
+          "at": "Saturday, December 19, 2026 at 6:10:33 AM EST",
+          "spoken": [
+            "Sign in - Google Accounts, document"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:10:34 AM EST",
+          "spoken": [
+            "Not your computer? Use Guest mode to sign in privately., link, Learn more about using Guest mode"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:10:36 AM EST",
+          "spoken": [
+            "link, (external, opens in a new window)"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:10:38 AM EST",
+          "spoken": [
+            "button, Next"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:10:40 AM EST",
+          "spoken": [
+            "menu button, collapsed, sub Menu, Create account"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:10:41 AM EST",
+          "spoken": [
+            "content info landmark, Change language English (United States), combo box, collapsed, opens list, English (United States)"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:10:43 AM EST",
+          "spoken": [
+            "list, with 3 items, link, Open Google Account Help Center (external, opens in a new window)"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:10:45 AM EST",
+          "spoken": [
+            "link, Privacy Policy (external, opens in a new window)"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:10:47 AM EST",
+          "spoken": [
+            "link, Google Terms of Service (external, opens in a new window)"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:10:49 AM EST",
+          "spoken": [
+            "out of list, frame, https: slash slash accounts dot youtube dot com slash accounts slash Check Connection pmpo equals https percent 3A percent 2F percent 2Faccounts dot google dot com and v equals 17071"
+          ]
+        },
+        {
+          "input": "Escape (close Elements List)",
+          "at": "Saturday, December 19, 2026 at 6:10:51 AM EST",
+          "spoken": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3b",
+      "action": "Cross-check: H (next heading) from top of page",
+      "check": "Heading order",
+      "events": [
+        {
+          "input": "Control + Home (top of page)",
+          "at": "Saturday, December 19, 2026 at 6:10:54 AM EST",
+          "spoken": [
+            "out of frame, main landmark, heading, level 1, Sign in to Chrome"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:10:56 AM EST",
+          "spoken": [
+            "no next heading"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:10:58 AM EST",
+          "spoken": [
+            "no next heading"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:10:59 AM EST",
+          "spoken": [
+            "no next heading"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:11:01 AM EST",
+          "spoken": [
+            "no next heading"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:11:03 AM EST",
+          "spoken": [
+            "no next heading"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:11:05 AM EST",
+          "spoken": [
+            "no next heading"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:11:06 AM EST",
+          "spoken": [
+            "no next heading"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:11:08 AM EST",
+          "spoken": [
+            "no next heading"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:11:10 AM EST",
+          "spoken": [
+            "no next heading"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "action": "Refresh (nothing filled), then Tab to the first text field",
+      "check": "Hear field label and \"required\"",
+      "events": [
+        {
+          "input": "F5 (refresh, wait 5s)",
+          "at": "Saturday, December 19, 2026 at 6:11:17 AM EST",
+          "spoken": [
+            "Sign in - Google Accounts, document"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:19 AM EST",
+          "spoken": [
+            "Forgot email?, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:21 AM EST",
+          "spoken": [
+            "Learn more about using Guest mode (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:23 AM EST",
+          "spoken": [
+            "Next, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:25 AM EST",
+          "spoken": [
+            "Create account, menu button, collapsed, sub Menu"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:26 AM EST",
+          "spoken": [
+            "content info landmark"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:28 AM EST",
+          "spoken": [
+            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:30 AM EST",
+          "spoken": [
+            "Privacy Policy (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:32 AM EST",
+          "spoken": [
+            "Google Terms of Service (external, opens in a new window), link"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "action": "Keep tabbing through radio-button questions",
+      "check": "Each group's question read with first choice",
+      "events": [
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:34 AM EST",
+          "spoken": [
+            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:35 AM EST",
+          "spoken": [
+            "Sign in - Google Accounts, document"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:37 AM EST",
+          "spoken": [
+            "Forgot email?, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:39 AM EST",
+          "spoken": [
+            "Learn more about using Guest mode (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:41 AM EST",
+          "spoken": [
+            "Next, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:43 AM EST",
+          "spoken": [
+            "Create account, menu button, collapsed, sub Menu"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:45 AM EST",
+          "spoken": [
+            "content info landmark"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:47 AM EST",
+          "spoken": [
+            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:48 AM EST",
+          "spoken": [
+            "Privacy Policy (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:50 AM EST",
+          "spoken": [
+            "Google Terms of Service (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:52 AM EST",
+          "spoken": [
+            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:54 AM EST",
+          "spoken": [
+            "Sign in - Google Accounts, document"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:56 AM EST",
+          "spoken": [
+            "Forgot email?, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:58 AM EST",
+          "spoken": [
+            "Learn more about using Guest mode (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:11:59 AM EST",
+          "spoken": [
+            "Next, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:01 AM EST",
+          "spoken": [
+            "Create account, menu button, collapsed, sub Menu"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:03 AM EST",
+          "spoken": [
+            "content info landmark"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:05 AM EST",
+          "spoken": [
+            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:07 AM EST",
+          "spoken": [
+            "Privacy Policy (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:09 AM EST",
+          "spoken": [
+            "Google Terms of Service (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:10 AM EST",
+          "spoken": [
+            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:12 AM EST",
+          "spoken": [
+            "Sign in - Google Accounts, document"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:14 AM EST",
+          "spoken": [
+            "Forgot email?, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:16 AM EST",
+          "spoken": [
+            "Learn more about using Guest mode (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:18 AM EST",
+          "spoken": [
+            "Next, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:20 AM EST",
+          "spoken": [
+            "Create account, menu button, collapsed, sub Menu"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:22 AM EST",
+          "spoken": [
+            "content info landmark"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:23 AM EST",
+          "spoken": [
+            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:25 AM EST",
+          "spoken": [
+            "Privacy Policy (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:27 AM EST",
+          "spoken": [
+            "Google Terms of Service (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:29 AM EST",
+          "spoken": [
+            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:31 AM EST",
+          "spoken": [
+            "Sign in - Google Accounts, document"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:33 AM EST",
+          "spoken": [
+            "Forgot email?, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:34 AM EST",
+          "spoken": [
+            "Learn more about using Guest mode (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:36 AM EST",
+          "spoken": [
+            "Next, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:38 AM EST",
+          "spoken": [
+            "Create account, menu button, collapsed, sub Menu"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:40 AM EST",
+          "spoken": [
+            "content info landmark"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:42 AM EST",
+          "spoken": [
+            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:44 AM EST",
+          "spoken": [
+            "Privacy Policy (external, opens in a new window), link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:12:46 AM EST",
+          "spoken": [
+            "Google Terms of Service (external, opens in a new window), link"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "action": "On Submit (nothing filled), press Enter",
+      "check": "Focus jumps to \"There is a problem with your application\"",
+      "events": [
+        {
+          "input": "Enter",
+          "at": "Saturday, December 19, 2026 at 6:12:48 AM EST",
+          "spoken": [
+            "Google Terms of Service – Privacy and Terms – Google - Google Chrome, window"
+          ]
+        },
+        {
+          "input": "(wait 2s, no input)",
+          "at": "Saturday, December 19, 2026 at 6:12:52 AM EST",
+          "spoken": []
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "action": "Down Arrow (browse mode) through error list",
+      "check": "Each error read as a link naming the field",
+      "events": [
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:12:54 AM EST",
+          "spoken": [
+            "banner landmark, button, collapsed, Main menu"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:12:55 AM EST",
+          "spoken": [
+            "heading, level 1, Terms of Service"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:12:57 AM EST",
+          "spoken": [
+            "button, collapsed, Google apps"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:12:59 AM EST",
+          "spoken": [
+            "link, Sign in"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:13:01 AM EST",
+          "spoken": [
+            "main landmark, Effective July 30, 2026, link, Archived versions, link, Download PDF"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:13:02 AM EST",
+          "spoken": [
+            "button, collapsed, Country version:⁠, United States"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "action": "Enter on first error link",
+      "check": "Focus moves to field; error message read",
+      "events": [
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:13:04 AM EST",
+          "spoken": [
+            "Effective July 30, 2026, link, Archived versions, link, Download PDF"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:13:06 AM EST",
+          "spoken": [
+            "banner landmark, link, Sign in"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:13:08 AM EST",
+          "spoken": [
+            "button, collapsed, Google apps"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:13:09 AM EST",
+          "spoken": [
+            "heading, level 1, Terms of Service"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:13:11 AM EST",
+          "spoken": [
+            "button, collapsed, Main menu"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:13:13 AM EST",
+          "spoken": [
+            "link, Skip to main content"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:13:15 AM EST",
+          "spoken": [
+            "link, Skip to main content"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:13:17 AM EST",
+          "spoken": [
+            "link, Skip to main content"
+          ]
+        },
+        {
+          "input": "Enter on link",
+          "at": "Saturday, December 19, 2026 at 6:13:19 AM EST",
+          "spoken": [
+            ""
+          ]
+        },
+        {
+          "input": "(wait 2s, no input)",
+          "at": "Saturday, December 19, 2026 at 6:13:23 AM EST",
+          "spoken": []
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:13:25 AM EST",
+          "spoken": [
+            "button, collapsed, Country version:⁠, United States"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:13:26 AM EST",
+          "spoken": [
+            "heading, level 2, What’s covered in these terms"
+          ]
+        }
+      ]
+    }
+  ]
+}
