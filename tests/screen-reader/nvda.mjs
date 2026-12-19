@@ -98,6 +98,14 @@ try {
   await capture("Enter on link", () => nvda.press("Enter"));
   await capture("(wait 1s, no input)", () => wait(1000));
   await capture("NVDA + Tab (report current focus)", () => nvda.press("Insert+Tab"));
+  step("8a", "Space on the first error link (another browse-mode way to activate)", "Focus moves to First name field");
+  await capture("Space on link", () => nvda.press("Space"));
+  await capture("(wait 1s, no input)", () => wait(1000));
+  step("8c", "Tab from the error summary to the first error link, then Enter", "Focus moves to First name field");
+  await capture("Tab", () => nvda.press("Tab"));
+  await capture("Enter", () => nvda.press("Enter"));
+  await capture("(wait 1s, no input)", () => wait(1000));
+  await capture("Shift + Tab, Shift + Tab (back toward the error links)", async () => { await nvda.press("Shift+Tab"); await nvda.press("Shift+Tab"); });
   step("8b", "Same check by mouse click on the first error link (no NVDA key handling)", "Focus moves to First name field");
   await capture("Escape (browse mode)", () => nvda.press("Escape"));
   await capture("Click first error link via Chrome", async () => {
