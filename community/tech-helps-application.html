@@ -50,108 +50,108 @@
   <fieldset class="section"><legend><span class="step-num" aria-hidden="true">1</span>About you</legend>
     <div class="field"><label for="fname">First name <span class="req">(required)</span></label>
 <p class="error-text" id="fname-err" hidden></p>
-<input type="text" id="fname" name="fname" autocomplete="given-name" required aria-describedby="fname-err"></div>
+<input type="text" id="fname" name="fname" autocomplete="given-name" aria-required="true" aria-describedby="fname-err"></div>
     <div class="field"><label for="lname">Last name <span class="req">(required)</span></label>
 <p class="error-text" id="lname-err" hidden></p>
-<input type="text" id="lname" name="lname" autocomplete="family-name" required aria-describedby="lname-err"></div>
+<input type="text" id="lname" name="lname" autocomplete="family-name" aria-required="true" aria-describedby="lname-err"></div>
     <div class="field"><label for="dob">Date of birth <span class="req">(required)</span></label><p class="hint" id="dob-hint">For example, 03/15/1950</p>
 <p class="error-text" id="dob-err" hidden></p>
-<input type="text" id="dob" name="dob" autocomplete="bday" required class="short" aria-describedby="dob-hint dob-err"></div>
-    <fieldset class="q" id="setting-group" aria-describedby="setting-err">
+<input type="text" id="dob" name="dob" autocomplete="bday" aria-required="true" class="short" aria-describedby="dob-hint dob-err"></div>
+    <fieldset class="q" id="setting-group" role="radiogroup" aria-required="true" aria-describedby="setting-err">
 <legend>Where do you live? <span class="req">(required)</span></legend>
 <p class="error-text" id="setting-err" hidden></p>
-<div class="choice"><input type="radio" id="setting-0" name="setting" value="In my own home (homebound)" required><label for="setting-0">In my own home (homebound)</label></div>
-<div class="choice"><input type="radio" id="setting-1" name="setting" value="Nursing facility" required><label for="setting-1">Nursing facility</label></div>
-<div class="choice"><input type="radio" id="setting-2" name="setting" value="Assisted living" required><label for="setting-2">Assisted living</label></div>
-<div class="choice"><input type="radio" id="setting-3" name="setting" value="I will attend a community classroom" required><label for="setting-3">I will attend a community classroom</label></div>
+<div class="choice"><input type="radio" id="setting-0" name="setting" value="In my own home (homebound)" data-required><label for="setting-0">In my own home (homebound)</label></div>
+<div class="choice"><input type="radio" id="setting-1" name="setting" value="Nursing facility" data-required><label for="setting-1">Nursing facility</label></div>
+<div class="choice"><input type="radio" id="setting-2" name="setting" value="Assisted living" data-required><label for="setting-2">Assisted living</label></div>
+<div class="choice"><input type="radio" id="setting-3" name="setting" value="I will attend a community classroom" data-required><label for="setting-3">I will attend a community classroom</label></div>
 </fieldset>
   </fieldset>
   <fieldset class="section"><legend><span class="step-num" aria-hidden="true">2</span>How to reach you</legend>
     <div class="field"><label for="street">Street address <span class="req">(required)</span></label>
 <p class="error-text" id="street-err" hidden></p>
-<input type="text" id="street" name="street" autocomplete="street-address" required aria-describedby="street-err"></div>
+<input type="text" id="street" name="street" autocomplete="street-address" aria-required="true" aria-describedby="street-err"></div>
     <div class="field"><label for="city">City <span class="req">(required)</span></label>
 <p class="error-text" id="city-err" hidden></p>
-<input type="text" id="city" name="city" autocomplete="address-level2" required aria-describedby="city-err"></div>
+<input type="text" id="city" name="city" autocomplete="address-level2" aria-required="true" aria-describedby="city-err"></div>
     <div class="field"><label for="county">County <span class="req">(required)</span></label>
     <p class="error-text" id="county-err" hidden></p>
-    <select id="county" name="county" required aria-describedby="county-err"><option value="">Choose your county</option><option>Chester</option><option>Decatur</option><option>Hardeman</option><option>Hardin</option><option>Haywood</option><option>Henderson</option><option>Madison</option><option>McNairy</option><option>Other West Tennessee county</option></select></div>
+    <select id="county" name="county" aria-required="true" aria-describedby="county-err"><option value="">Choose your county</option><option>Chester</option><option>Decatur</option><option>Hardeman</option><option>Hardin</option><option>Haywood</option><option>Henderson</option><option>Madison</option><option>McNairy</option><option>Other West Tennessee county</option></select></div>
     <div class="field"><label for="phone">Phone number <span class="req">(required)</span></label>
 <p class="error-text" id="phone-err" hidden></p>
-<input type="tel" id="phone" name="phone" autocomplete="tel" required aria-describedby="phone-err"></div>
+<input type="tel" id="phone" name="phone" autocomplete="tel" aria-required="true" aria-describedby="phone-err"></div>
     <div class="field"><label for="email">Email address <span class="opt">(optional)</span></label>
 <p class="error-text" id="email-err" hidden></p>
 <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-err"></div>
     <div class="field"><label for="ecname">Emergency contact's name <span class="req">(required)</span></label>
 <p class="error-text" id="ecname-err" hidden></p>
-<input type="text" id="ecname" name="ecname" required aria-describedby="ecname-err"></div>
+<input type="text" id="ecname" name="ecname" aria-required="true" aria-describedby="ecname-err"></div>
     <div class="field"><label for="ecphone">Emergency contact's phone number <span class="req">(required)</span></label>
 <p class="error-text" id="ecphone-err" hidden></p>
-<input type="tel" id="ecphone" name="ecphone" required aria-describedby="ecphone-err"></div>
+<input type="tel" id="ecphone" name="ecphone" aria-required="true" aria-describedby="ecphone-err"></div>
   </fieldset>
   <fieldset class="section"><legend><span class="step-num" aria-hidden="true">3</span>Your household</legend>
     <div class="field"><label for="hh">How many people live in your household? <span class="req">(required)</span></label><p class="hint" id="hh-hint">Count yourself and everyone who lives with you.</p>
 <p class="error-text" id="hh-err" hidden></p>
-<input type="number" id="hh" name="hh" required class="short" min="1" inputmode="numeric" aria-describedby="hh-hint hh-err"></div>
-    <fieldset class="q" id="income-group" aria-describedby="income-hint income-err">
+<input type="number" id="hh" name="hh" aria-required="true" class="short" min="1" inputmode="numeric" aria-describedby="hh-hint hh-err"></div>
+    <fieldset class="q" id="income-group" role="radiogroup" aria-required="true" aria-describedby="income-hint income-err">
 <legend>What is your household's total yearly income? <span class="req">(required)</span></legend><p class="hint" id="income-hint">Demo ranges. SWHRA's eligibility table by household size would be shown here.</p>
 <p class="error-text" id="income-err" hidden></p>
-<div class="choice"><input type="radio" id="income-0" name="income" value="Under $18,226" required><label for="income-0">Under $18,226</label></div>
-<div class="choice"><input type="radio" id="income-1" name="income" value="$18,226 to $28,140" required><label for="income-1">$18,226 to $28,140</label></div>
-<div class="choice"><input type="radio" id="income-2" name="income" value="$28,141 to $36,800" required><label for="income-2">$28,141 to $36,800</label></div>
-<div class="choice"><input type="radio" id="income-3" name="income" value="$36,801 to $54,999" required><label for="income-3">$36,801 to $54,999</label></div>
-<div class="choice"><input type="radio" id="income-4" name="income" value="$55,000 or more" required><label for="income-4">$55,000 or more</label></div>
+<div class="choice"><input type="radio" id="income-0" name="income" value="Under $18,226" data-required><label for="income-0">Under $18,226</label></div>
+<div class="choice"><input type="radio" id="income-1" name="income" value="$18,226 to $28,140" data-required><label for="income-1">$18,226 to $28,140</label></div>
+<div class="choice"><input type="radio" id="income-2" name="income" value="$28,141 to $36,800" data-required><label for="income-2">$28,141 to $36,800</label></div>
+<div class="choice"><input type="radio" id="income-3" name="income" value="$36,801 to $54,999" data-required><label for="income-3">$36,801 to $54,999</label></div>
+<div class="choice"><input type="radio" id="income-4" name="income" value="$55,000 or more" data-required><label for="income-4">$55,000 or more</label></div>
 </fieldset>
-    <fieldset class="q" id="internet-group" aria-describedby="internet-err">
+    <fieldset class="q" id="internet-group" role="radiogroup" aria-required="true" aria-describedby="internet-err">
 <legend>Do you have internet access at home? <span class="req">(required)</span></legend>
 <p class="error-text" id="internet-err" hidden></p>
-<div class="choice"><input type="radio" id="internet-0" name="internet" value="Yes" required><label for="internet-0">Yes</label></div>
-<div class="choice"><input type="radio" id="internet-1" name="internet" value="No" required><label for="internet-1">No</label></div>
+<div class="choice"><input type="radio" id="internet-0" name="internet" value="Yes" data-required><label for="internet-0">Yes</label></div>
+<div class="choice"><input type="radio" id="internet-1" name="internet" value="No" data-required><label for="internet-1">No</label></div>
 </fieldset>
   </fieldset>
   <fieldset class="section"><legend><span class="step-num" aria-hidden="true">4</span>For funder reporting</legend>
-    <fieldset class="q" id="disabled-group" aria-describedby="disabled-err">
+    <fieldset class="q" id="disabled-group" role="radiogroup" aria-required="true" aria-describedby="disabled-err">
 <legend>Do you have a disability? <span class="req">(required)</span></legend>
 <p class="error-text" id="disabled-err" hidden></p>
-<div class="choice"><input type="radio" id="disabled-0" name="disabled" value="Yes" required><label for="disabled-0">Yes</label></div>
-<div class="choice"><input type="radio" id="disabled-1" name="disabled" value="No" required><label for="disabled-1">No</label></div>
-<div class="choice"><input type="radio" id="disabled-2" name="disabled" value="I prefer not to say" required><label for="disabled-2">I prefer not to say</label></div>
+<div class="choice"><input type="radio" id="disabled-0" name="disabled" value="Yes" data-required><label for="disabled-0">Yes</label></div>
+<div class="choice"><input type="radio" id="disabled-1" name="disabled" value="No" data-required><label for="disabled-1">No</label></div>
+<div class="choice"><input type="radio" id="disabled-2" name="disabled" value="I prefer not to say" data-required><label for="disabled-2">I prefer not to say</label></div>
 </fieldset>
-    <fieldset class="q" id="race-group" aria-describedby="race-err">
+    <fieldset class="q" id="race-group" role="radiogroup" aria-required="true" aria-describedby="race-err">
 <legend>Race <span class="req">(required)</span></legend>
 <p class="error-text" id="race-err" hidden></p>
-<div class="choice"><input type="radio" id="race-0" name="race" value="White" required><label for="race-0">White</label></div>
-<div class="choice"><input type="radio" id="race-1" name="race" value="Black or African American" required><label for="race-1">Black or African American</label></div>
-<div class="choice"><input type="radio" id="race-2" name="race" value="American Indian or Alaska Native" required><label for="race-2">American Indian or Alaska Native</label></div>
-<div class="choice"><input type="radio" id="race-3" name="race" value="Asian" required><label for="race-3">Asian</label></div>
-<div class="choice"><input type="radio" id="race-4" name="race" value="Native Hawaiian or Other Pacific Islander" required><label for="race-4">Native Hawaiian or Other Pacific Islander</label></div>
-<div class="choice"><input type="radio" id="race-5" name="race" value="More than one race" required><label for="race-5">More than one race</label></div>
-<div class="choice"><input type="radio" id="race-6" name="race" value="I prefer not to say" required><label for="race-6">I prefer not to say</label></div>
+<div class="choice"><input type="radio" id="race-0" name="race" value="White" data-required><label for="race-0">White</label></div>
+<div class="choice"><input type="radio" id="race-1" name="race" value="Black or African American" data-required><label for="race-1">Black or African American</label></div>
+<div class="choice"><input type="radio" id="race-2" name="race" value="American Indian or Alaska Native" data-required><label for="race-2">American Indian or Alaska Native</label></div>
+<div class="choice"><input type="radio" id="race-3" name="race" value="Asian" data-required><label for="race-3">Asian</label></div>
+<div class="choice"><input type="radio" id="race-4" name="race" value="Native Hawaiian or Other Pacific Islander" data-required><label for="race-4">Native Hawaiian or Other Pacific Islander</label></div>
+<div class="choice"><input type="radio" id="race-5" name="race" value="More than one race" data-required><label for="race-5">More than one race</label></div>
+<div class="choice"><input type="radio" id="race-6" name="race" value="I prefer not to say" data-required><label for="race-6">I prefer not to say</label></div>
 </fieldset>
-    <fieldset class="q" id="gender-group" aria-describedby="gender-err">
+    <fieldset class="q" id="gender-group" role="radiogroup" aria-required="true" aria-describedby="gender-err">
 <legend>Gender <span class="req">(required)</span></legend>
 <p class="error-text" id="gender-err" hidden></p>
-<div class="choice"><input type="radio" id="gender-0" name="gender" value="Female" required><label for="gender-0">Female</label></div>
-<div class="choice"><input type="radio" id="gender-1" name="gender" value="Male" required><label for="gender-1">Male</label></div>
-<div class="choice"><input type="radio" id="gender-2" name="gender" value="I prefer to self-describe" required><label for="gender-2">I prefer to self-describe</label></div>
-<div class="choice"><input type="radio" id="gender-3" name="gender" value="I prefer not to say" required><label for="gender-3">I prefer not to say</label></div>
+<div class="choice"><input type="radio" id="gender-0" name="gender" value="Female" data-required><label for="gender-0">Female</label></div>
+<div class="choice"><input type="radio" id="gender-1" name="gender" value="Male" data-required><label for="gender-1">Male</label></div>
+<div class="choice"><input type="radio" id="gender-2" name="gender" value="I prefer to self-describe" data-required><label for="gender-2">I prefer to self-describe</label></div>
+<div class="choice"><input type="radio" id="gender-3" name="gender" value="I prefer not to say" data-required><label for="gender-3">I prefer not to say</label></div>
 </fieldset>
-    <fieldset class="q" id="heard-group" aria-describedby="heard-err">
+    <fieldset class="q" id="heard-group" role="radiogroup" aria-required="true" aria-describedby="heard-err">
 <legend>How did you hear about Tech Helps? <span class="req">(required)</span></legend>
 <p class="error-text" id="heard-err" hidden></p>
-<div class="choice"><input type="radio" id="heard-0" name="heard" value="TV, radio or newspaper" required><label for="heard-0">TV, radio or newspaper</label></div>
-<div class="choice"><input type="radio" id="heard-1" name="heard" value="Social media" required><label for="heard-1">Social media</label></div>
-<div class="choice"><input type="radio" id="heard-2" name="heard" value="A friend" required><label for="heard-2">A friend</label></div>
-<div class="choice"><input type="radio" id="heard-3" name="heard" value="The SWHRA website" required><label for="heard-3">The SWHRA website</label></div>
-<div class="choice"><input type="radio" id="heard-4" name="heard" value="Other" required><label for="heard-4">Other</label></div>
+<div class="choice"><input type="radio" id="heard-0" name="heard" value="TV, radio or newspaper" data-required><label for="heard-0">TV, radio or newspaper</label></div>
+<div class="choice"><input type="radio" id="heard-1" name="heard" value="Social media" data-required><label for="heard-1">Social media</label></div>
+<div class="choice"><input type="radio" id="heard-2" name="heard" value="A friend" data-required><label for="heard-2">A friend</label></div>
+<div class="choice"><input type="radio" id="heard-3" name="heard" value="The SWHRA website" data-required><label for="heard-3">The SWHRA website</label></div>
+<div class="choice"><input type="radio" id="heard-4" name="heard" value="Other" data-required><label for="heard-4">Other</label></div>
 </fieldset>
   </fieldset>
   <fieldset class="section"><legend><span class="step-num" aria-hidden="true">5</span>Signature</legend>
-    <div class="choice"><input type="checkbox" id="certify" name="certify" required aria-describedby="certify-err"><label for="certify">I certify that the information in this application is correct. <span class="req">(required)</span></label></div>
+    <div class="choice"><input type="checkbox" id="certify" name="certify" aria-required="true" aria-describedby="certify-err"><label for="certify">I certify that the information in this application is correct. <span class="req">(required)</span></label></div>
     <p class="error-text" id="certify-err" hidden></p>
     <div class="field"><label for="sig">Type your full name as your signature <span class="req">(required)</span></label>
 <p class="error-text" id="sig-err" hidden></p>
-<input type="text" id="sig" name="sig" autocomplete="name" required aria-describedby="sig-err"></div>
+<input type="text" id="sig" name="sig" autocomplete="name" aria-required="true" aria-describedby="sig-err"></div>
   </fieldset>
   <button class="btn btn-primary btn-lg" type="submit">Submit application</button>
 </form>

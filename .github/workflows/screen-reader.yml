@@ -1,0 +1,111 @@
+name: Screen-reader tests
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "civic/tech-helps-application.html"
+      - "community/tech-helps-application.html"
+      - "civic/form.js"
+      - "community/form.js"
+      - "tests/screen-reader/*.mjs"
+      - ".github/workflows/screen-reader.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: screen-reader-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  nvda:
+    name: NVDA (Windows, Chrome), ${{ matrix.site }}
+    runs-on: windows-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        site: [community, civic]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: guidepup/setup-action@0.9.0
+      - name: Install test dependencies
+        working-directory: tests/screen-reader
+        run: |
+          npm install
+          npx @guidepup/setup install
+      - name: Serve the site and run NVDA
+        shell: bash
+        env:
+          TEST_URL: http://localhost:8765/${{ matrix.site }}/tech-helps-application.html
+          SITE_NAME: ${{ matrix.site }}
+          OUT_DIR: ${{ github.workspace }}/out
+        run: |
+          mkdir -p "$OUT_DIR"
+          python -m http.server 8765 >/dev/null 2>&1 &
+          sleep 3
+          cd tests/screen-reader && node nvda.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nvda-${{ matrix.site }}
+          path: out/
+
+  voiceover:
+    name: VoiceOver (macOS, Safari), ${{ matrix.site }}
+    runs-on: macos-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        site: [community, civic]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: guidepup/setup-action@0.9.0
+      - name: Install test dependencies
+        working-directory: tests/screen-reader
+        run: |
+          npm install
+          npx @guidepup/setup install
+      - name: Serve the site and run VoiceOver
+        env:
+          TEST_URL: http://localhost:8765/${{ matrix.site }}/tech-helps-application.html
+          SITE_NAME: ${{ matrix.site }}
+          OUT_DIR: ${{ github.workspace }}/out
+        run: |
+          mkdir -p "$OUT_DIR"
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 3
+          cd tests/screen-reader && node voiceover.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voiceover-${{ matrix.site }}
+          path: out/
+
+  save-results:
+    name: Save logs to the repository
+    needs: [nvda, voiceover]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Commit logs
+        run: |
+          mkdir -p tests/screen-reader/results
+          find artifacts -name "*-log.*" -exec cp {} tests/screen-reader/results/ \;
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tests/screen-reader/results
+          git diff --cached --quiet || git commit -m "Screen-reader test logs for ${GITHUB_SHA::7} [skip ci]"
+          git push
