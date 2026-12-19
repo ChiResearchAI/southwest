@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply for Tech Helps | Southwest Human Resource Agency (demo)</title>
+<meta name="claude:search" content="A demonstration prototype of an accessible website for a West Tennessee human resource agency, built for an RFP evaluation. Two design concepts of the same pages: a task-based homepage, an energy assistance page, an accessible application form with error handling, and an accessibility statement.">
+<meta name="description" content="Tech Helps participant application.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<aside class="demo-banner" aria-label="Demonstration notice"><p><strong>Demonstration prototype</strong> by ChiResearch Technologies, LLC for SWHRA's website RFP. Not the official SWHRA website; it sends no data.</p></aside>
+<header class="site-header">
+  <div class="topbar"><div class="wrap topbar-row">
+    <a class="brand" href="index.html"><span class="brand-text">Southwest Human Resource Agency</span><span class="brand-sub">West Tennessee</span></a>
+    <a class="call" href="tel:+18003726013"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>Call <strong>(800) 372-6013</strong></span></a>
+  </div></div>
+  <div class="wrap nav-row">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main"><ul><li><a href="find-help.html">Find help</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="locations.html">Locations</a></li>
+<li><a href="https://swhra.e3applicants.com/careers">Employment</a></li>
+<li><a href="demo-note.html">News and events</a></li>
+<li><a href="locations.html#contact">Contact us</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="page-head"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li aria-current="page">Tech Helps application</li></ol></nav>
+<h1>Apply for Tech Helps</h1><p class="lede">Tech Helps connects participants with technology and training. This application takes about 10 minutes. You can also apply by phone at <a href="tel:+18003726013">(800) 372-6013</a>. We ask one group of questions at a time.</p>
+</div></div><div class="wrap page-body"><div class="col">
+<div class="privacy" role="note"><h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg> How we protect your information</h2>
+<p>We ask only what the program needs. Your answers are sent securely, stored encrypted, and seen only by staff who process your application. Questions about race and gender are used for funder reporting and never affect whether you qualify.</p></div>
+
+<div class="error-summary" id="error-summary" tabindex="-1" hidden aria-labelledby="error-summary-h">
+  <h2 id="error-summary-h">There is a problem with your application</h2>
+  <ul id="error-list"></ul>
+</div>
+<div class="success" id="success" tabindex="-1" hidden><h2>Demo complete</h2><p>In the finished site, your application would be sent to SWHRA and you would get a confirmation number. This demo does not send any data.</p></div>
+
+<form id="apply" novalidate>
+  <section class="step" id="step-1" data-step="1" aria-labelledby="step-1-h"><h2 class="step-h" id="step-1-h" tabindex="-1"><span class="q-num">Step 1 of 5</span> About you</h2><fieldset class="section"><legend class="visually-hidden">About you</legend>
+    <div class="field"><label for="fname">First name <span class="req">(required)</span></label>
+<p class="error-text" id="fname-err" hidden></p>
+<input type="text" id="fname" name="fname" autocomplete="given-name" aria-required="true" aria-describedby="fname-err"></div>
+    <div class="field"><label for="lname">Last name <span class="req">(required)</span></label>
+<p class="error-text" id="lname-err" hidden></p>
+<input type="text" id="lname" name="lname" autocomplete="family-name" aria-required="true" aria-describedby="lname-err"></div>
+    <div class="field"><label for="dob">Date of birth <span class="req">(required)</span></label><p class="hint" id="dob-hint">For example, 03/15/1950</p>
+<p class="error-text" id="dob-err" hidden></p>
+<input type="text" id="dob" name="dob" autocomplete="bday" aria-required="true" class="short" aria-describedby="dob-hint dob-err"></div>
+    <fieldset class="q" id="setting-group" role="radiogroup" aria-required="true" aria-describedby="setting-err">
+<legend>Where do you live? <span class="req">(required)</span></legend>
+<p class="error-text" id="setting-err" hidden></p>
+<div class="choice"><input type="radio" id="setting-0" name="setting" value="In my own home (homebound)" data-required><label for="setting-0">In my own home (homebound)</label></div>
+<div class="choice"><input type="radio" id="setting-1" name="setting" value="Nursing facility" data-required><label for="setting-1">Nursing facility</label></div>
+<div class="choice"><input type="radio" id="setting-2" name="setting" value="Assisted living" data-required><label for="setting-2">Assisted living</label></div>
+<div class="choice"><input type="radio" id="setting-3" name="setting" value="I will attend a community classroom" data-required><label for="setting-3">I will attend a community classroom</label></div>
+</fieldset>
+  </fieldset></section>
+  <section class="step" id="step-2" data-step="2" aria-labelledby="step-2-h"><h2 class="step-h" id="step-2-h" tabindex="-1"><span class="q-num">Step 2 of 5</span> How to reach you</h2><fieldset class="section"><legend class="visually-hidden">How to reach you</legend>
+    <div class="field"><label for="street">Street address <span class="req">(required)</span></label>
+<p class="error-text" id="street-err" hidden></p>
+<input type="text" id="street" name="street" autocomplete="street-address" aria-required="true" aria-describedby="street-err"></div>
+    <div class="field"><label for="city">City <span class="req">(required)</span></label>
+<p class="error-text" id="city-err" hidden></p>
+<input type="text" id="city" name="city" autocomplete="address-level2" aria-required="true" aria-describedby="city-err"></div>
+    <div class="field"><label for="county">County <span class="req">(required)</span></label>
+    <p class="error-text" id="county-err" hidden></p>
+    <select id="county" name="county" aria-required="true" aria-describedby="county-err"><option value="">Choose your county</option><option>Chester</option><option>Decatur</option><option>Hardeman</option><option>Hardin</option><option>Haywood</option><option>Henderson</option><option>Madison</option><option>McNairy</option><option>Other West Tennessee county</option></select></div>
+    <div class="field"><label for="phone">Phone number <span class="req">(required)</span></label>
+<p class="error-text" id="phone-err" hidden></p>
+<input type="tel" id="phone" name="phone" autocomplete="tel" aria-required="true" aria-describedby="phone-err"></div>
+    <div class="field"><label for="email">Email address <span class="opt">(optional)</span></label>
+<p class="error-text" id="email-err" hidden></p>
+<input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-err"></div>
+    <div class="field"><label for="ecname">Emergency contact's name <span class="req">(required)</span></label>
+<p class="error-text" id="ecname-err" hidden></p>
+<input type="text" id="ecname" name="ecname" aria-required="true" aria-describedby="ecname-err"></div>
+    <div class="field"><label for="ecphone">Emergency contact's phone number <span class="req">(required)</span></label>
+<p class="error-text" id="ecphone-err" hidden></p>
+<input type="tel" id="ecphone" name="ecphone" aria-required="true" aria-describedby="ecphone-err"></div>
+  </fieldset></section>
+  <section class="step" id="step-3" data-step="3" aria-labelledby="step-3-h"><h2 class="step-h" id="step-3-h" tabindex="-1"><span class="q-num">Step 3 of 5</span> Your household</h2><fieldset class="section"><legend class="visually-hidden">Your household</legend>
+    <div class="field"><label for="hh">How many people live in your household? <span class="req">(required)</span></label><p class="hint" id="hh-hint">Count yourself and everyone who lives with you.</p>
+<p class="error-text" id="hh-err" hidden></p>
+<input type="number" id="hh" name="hh" aria-required="true" class="short" min="1" inputmode="numeric" aria-describedby="hh-hint hh-err"></div>
+    <fieldset class="q" id="income-group" role="radiogroup" aria-required="true" aria-describedby="income-hint income-err">
+<legend>What is your household's total yearly income? <span class="req">(required)</span></legend><p class="hint" id="income-hint">Demo ranges. SWHRA's eligibility table by household size would be shown here.</p>
+<p class="error-text" id="income-err" hidden></p>
+<div class="choice"><input type="radio" id="income-0" name="income" value="Under $18,226" data-required><label for="income-0">Under $18,226</label></div>
+<div class="choice"><input type="radio" id="income-1" name="income" value="$18,226 to $28,140" data-required><label for="income-1">$18,226 to $28,140</label></div>
+<div class="choice"><input type="radio" id="income-2" name="income" value="$28,141 to $36,800" data-required><label for="income-2">$28,141 to $36,800</label></div>
+<div class="choice"><input type="radio" id="income-3" name="income" value="$36,801 to $54,999" data-required><label for="income-3">$36,801 to $54,999</label></div>
+<div class="choice"><input type="radio" id="income-4" name="income" value="$55,000 or more" data-required><label for="income-4">$55,000 or more</label></div>
+</fieldset>
+    <fieldset class="q" id="internet-group" role="radiogroup" aria-required="true" aria-describedby="internet-err">
+<legend>Do you have internet access at home? <span class="req">(required)</span></legend>
+<p class="error-text" id="internet-err" hidden></p>
+<div class="choice"><input type="radio" id="internet-0" name="internet" value="Yes" data-required><label for="internet-0">Yes</label></div>
+<div class="choice"><input type="radio" id="internet-1" name="internet" value="No" data-required><label for="internet-1">No</label></div>
+</fieldset>
+  </fieldset></section>
+  <section class="step" id="step-4" data-step="4" aria-labelledby="step-4-h"><h2 class="step-h" id="step-4-h" tabindex="-1"><span class="q-num">Step 4 of 5</span> For funder reporting</h2><fieldset class="section"><legend class="visually-hidden">For funder reporting</legend>
+    <fieldset class="q" id="disabled-group" role="radiogroup" aria-required="true" aria-describedby="disabled-err">
+<legend>Do you have a disability? <span class="req">(required)</span></legend>
+<p class="error-text" id="disabled-err" hidden></p>
+<div class="choice"><input type="radio" id="disabled-0" name="disabled" value="Yes" data-required><label for="disabled-0">Yes</label></div>
+<div class="choice"><input type="radio" id="disabled-1" name="disabled" value="No" data-required><label for="disabled-1">No</label></div>
+<div class="choice"><input type="radio" id="disabled-2" name="disabled" value="I prefer not to say" data-required><label for="disabled-2">I prefer not to say</label></div>
+</fieldset>
+    <fieldset class="q" id="race-group" role="radiogroup" aria-required="true" aria-describedby="race-err">
+<legend>Race <span class="req">(required)</span></legend>
+<p class="error-text" id="race-err" hidden></p>
+<div class="choice"><input type="radio" id="race-0" name="race" value="White" data-required><label for="race-0">White</label></div>
+<div class="choice"><input type="radio" id="race-1" name="race" value="Black or African American" data-required><label for="race-1">Black or African American</label></div>
+<div class="choice"><input type="radio" id="race-2" name="race" value="American Indian or Alaska Native" data-required><label for="race-2">American Indian or Alaska Native</label></div>
+<div class="choice"><input type="radio" id="race-3" name="race" value="Asian" data-required><label for="race-3">Asian</label></div>
+<div class="choice"><input type="radio" id="race-4" name="race" value="Native Hawaiian or Other Pacific Islander" data-required><label for="race-4">Native Hawaiian or Other Pacific Islander</label></div>
+<div class="choice"><input type="radio" id="race-5" name="race" value="More than one race" data-required><label for="race-5">More than one race</label></div>
+<div class="choice"><input type="radio" id="race-6" name="race" value="I prefer not to say" data-required><label for="race-6">I prefer not to say</label></div>
+</fieldset>
+    <fieldset class="q" id="gender-group" role="radiogroup" aria-required="true" aria-describedby="gender-err">
+<legend>Gender <span class="req">(required)</span></legend>
+<p class="error-text" id="gender-err" hidden></p>
+<div class="choice"><input type="radio" id="gender-0" name="gender" value="Female" data-required><label for="gender-0">Female</label></div>
+<div class="choice"><input type="radio" id="gender-1" name="gender" value="Male" data-required><label for="gender-1">Male</label></div>
+<div class="choice"><input type="radio" id="gender-2" name="gender" value="I prefer to self-describe" data-required><label for="gender-2">I prefer to self-describe</label></div>
+<div class="choice"><input type="radio" id="gender-3" name="gender" value="I prefer not to say" data-required><label for="gender-3">I prefer not to say</label></div>
+</fieldset>
+    <fieldset class="q" id="heard-group" role="radiogroup" aria-required="true" aria-describedby="heard-err">
+<legend>How did you hear about Tech Helps? <span class="req">(required)</span></legend>
+<p class="error-text" id="heard-err" hidden></p>
+<div class="choice"><input type="radio" id="heard-0" name="heard" value="TV, radio or newspaper" data-required><label for="heard-0">TV, radio or newspaper</label></div>
+<div class="choice"><input type="radio" id="heard-1" name="heard" value="Social media" data-required><label for="heard-1">Social media</label></div>
+<div class="choice"><input type="radio" id="heard-2" name="heard" value="A friend" data-required><label for="heard-2">A friend</label></div>
+<div class="choice"><input type="radio" id="heard-3" name="heard" value="The SWHRA website" data-required><label for="heard-3">The SWHRA website</label></div>
+<div class="choice"><input type="radio" id="heard-4" name="heard" value="Other" data-required><label for="heard-4">Other</label></div>
+</fieldset>
+  </fieldset></section>
+  <section class="step" id="step-5" data-step="5" aria-labelledby="step-5-h"><h2 class="step-h" id="step-5-h" tabindex="-1"><span class="q-num">Step 5 of 5</span> Signature</h2><fieldset class="section"><legend class="visually-hidden">Signature</legend>
+    <div class="choice"><input type="checkbox" id="certify" name="certify" aria-required="true" aria-describedby="certify-err"><label for="certify">I certify that the information in this application is correct. <span class="req">(required)</span></label></div>
+    <p class="error-text" id="certify-err" hidden></p>
+    <div class="field"><label for="sig">Type your full name as your signature <span class="req">(required)</span></label>
+<p class="error-text" id="sig-err" hidden></p>
+<input type="text" id="sig" name="sig" autocomplete="name" aria-required="true" aria-describedby="sig-err"></div>
+  </fieldset></section>
+  <div class="step-nav" id="final-nav"><button class="btn btn-start" type="submit">Submit application</button></div>
+</form>
+</div></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2>Southwest Human Resource Agency</h2>
+      <p>A public non-profit agency serving Chester, Decatur, Hardeman, Hardin, Haywood, Henderson, Madison and McNairy counties in West Tennessee.</p>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li>Phone: <a href="tel:+17319895111">(731) 989-5111</a></li>
+        <li>Toll free: <a href="tel:+18003726013">(800) 372-6013</a></li>
+        <li>Relay users: dial 711</li>
+      </ul>
+    </div>
+    <div>
+      <h2>More from SWHRA</h2>
+      <ul>
+        <li><a href="demo-note.html">Resources</a></li>
+        <li><a href="demo-note.html">Community survey</a></li>
+        <li><a href="demo-note.html">Contractors</a></li>
+        <li><a href="demo-note.html">Donate or volunteer</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Help with this website</h2>
+      <ul>
+        <li><a href="accessibility.html">Accessibility statement</a></li>
+        <li><a href="accessibility.html#feedback">Report a problem using this site</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap"><p class="footer-legal">Demonstration content adapted from swhra.org for evaluation only. Program details must be confirmed with SWHRA before publication.</p></div>
+</footer>
+<script>window.SITE_INDEX = [{"t": "Help paying your energy bill (LIHEAP)", "u": "energy-assistance.html", "k": "energy electric gas utility bill heat heating cooling liheap crisis disconnection"}, {"t": "Locations and county offices", "u": "locations.html", "k": "office location address phone county chester decatur hardeman hardin haywood henderson madison mcnairy contact"}, {"t": "All services", "u": "services.html", "k": "services programs help"}, {"t": "About SWHRA and our mission", "u": "about.html", "k": "about who we are mission agency annual report"}, {"t": "Apply for Tech Helps", "u": "tech-helps-application.html", "k": "tablet computer internet online technology senior tech helps application"}, {"t": "Accessibility statement", "u": "accessibility.html", "k": "accessibility screen reader disability ada problem report help"}, {"t": "Head Start and Foster Grandparent", "u": "services.html#early", "k": "head start child children preschool early learning school foster grandparent"}, {"t": "Transportation", "u": "services.html#transportation", "k": "ride bus transportation trip appointment"}, {"t": "Meals on Wheels and meal programs", "u": "services.html#meals", "k": "meals food senior nutrition meals on wheels summer food after school"}, {"t": "Housing and utility help", "u": "services.html#housing", "k": "rent rental home house housing repair weatherization roof furnace utility"}, {"t": "Senior and disability services", "u": "services.html#elderly", "k": "senior elderly disabled help at home scsep adult protective services"}, {"t": "Family case management", "u": "services.html#family", "k": "family case management"}, {"t": "Financial Management Services (SSA, VA)", "u": "services.html#financial", "k": "financial management ssa va social security veterans payee"}, {"t": "Information and referral", "u": "services.html#referral", "k": "information referral where to start"}, {"t": "Probation services", "u": "services.html#probation", "k": "probation court"}, {"t": "Employment at SWHRA", "u": "https://swhra.e3applicants.com/careers", "k": "job jobs employment career work apply hiring"}, {"t": "Find help in two questions", "u": "find-help.html", "k": "find help need guide start questions"}];</script>
+<script src="site.js"></script>
+<script src="form-steps.js"></script>
+</body>
+</html>

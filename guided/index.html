@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Southwest Human Resource Agency (demo)</title>
+<meta name="claude:search" content="A demonstration prototype of an accessible website for a West Tennessee human resource agency, built for an RFP evaluation. Two design concepts of the same pages: a task-based homepage, an energy assistance page, an accessible application form with error handling, and an accessibility statement.">
+<meta name="description" content="Southwest Human Resource Agency programs and services.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<aside class="demo-banner" aria-label="Demonstration notice"><p><strong>Demonstration prototype</strong> by ChiResearch Technologies, LLC for SWHRA's website RFP. Not the official SWHRA website; it sends no data.</p></aside>
+<header class="site-header">
+  <div class="topbar"><div class="wrap topbar-row">
+    <a class="brand" href="index.html"><span class="brand-text">Southwest Human Resource Agency</span><span class="brand-sub">West Tennessee</span></a>
+    <a class="call" href="tel:+18003726013"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>Call <strong>(800) 372-6013</strong></span></a>
+  </div></div>
+  <div class="wrap nav-row">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main"><ul><li><a href="find-help.html">Find help</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="locations.html">Locations</a></li>
+<li><a href="https://swhra.e3applicants.com/careers">Employment</a></li>
+<li><a href="demo-note.html">News and events</a></li>
+<li><a href="locations.html#contact">Contact us</a></li></ul></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+
+<div class="wrap"><div class="col home">
+  <h1>Get help from SWHRA</h1>
+  <p class="lede">Southwest Human Resource Agency helps families, seniors and neighbors in eight West Tennessee counties with bills, rides, meals, early learning and more.</p>
+  <section class="start" aria-labelledby="start-h">
+    <h2 id="start-h">Not sure which program fits?</h2>
+    <p>Answer two questions and we will show you the program and the county office for you.</p>
+    <a class="btn btn-start" href="find-help.html">Find help in 2 questions <span aria-hidden="true">&rarr;</span></a>
+  </section>
+  <section aria-labelledby="common-h">
+    <h2 id="common-h">Or go straight to what you need</h2>
+    <ul class="row-list"><li><a href="energy-assistance.html"><span class="row-title">Paying my energy bill</span><span class="row-desc">LIHEAP energy assistance</span></a></li>
+<li><a href="services.html#housing"><span class="row-title">Rent help or a place to live</span><span class="row-desc">Housing and utility help</span></a></li>
+<li><a href="services.html#housing"><span class="row-title">Home repairs or weatherization</span><span class="row-desc">Emergency repair and weatherization</span></a></li>
+<li><a href="services.html#early"><span class="row-title">Early learning for my child</span><span class="row-desc">Head Start</span></a></li>
+<li><a href="services.html#meals"><span class="row-title">Meals for a senior at home</span><span class="row-desc">Meals on Wheels</span></a></li>
+<li><a href="services.html#meals"><span class="row-title">Free meals for kids</span><span class="row-desc">Summer Food and At-Risk After School Meals</span></a></li>
+<li><a href="services.html#transportation"><span class="row-title">A ride to an appointment</span><span class="row-desc">Public transportation</span></a></li>
+<li><a href="services.html#elderly"><span class="row-title">Help for seniors and adults with disabilities</span><span class="row-desc">Help at Home, Foster Grandparent, SCSEP</span></a></li>
+<li><a href="tech-helps-application.html"><span class="row-title">A tablet and help getting online</span><span class="row-desc">Tech Helps</span></a></li></ul>
+    <p><a href="services.html">See all services</a></p>
+  </section>
+  <section aria-labelledby="search-h">
+    <h2 id="search-h">Search the site</h2>
+    <form class="search" role="search" action="index.html" data-search>
+  <label for="home-search" class="visually-hidden">Search the SWHRA website</label>
+  <div class="search-row">
+    <input id="home-search" type="search" name="q" autocomplete="off" aria-describedby="home-search-hint">
+    <button type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span>Search</span></button>
+  </div>
+  <p id="home-search-hint" class="search-hint">Try “energy bill”, “ride” or your county.</p>
+  <div class="search-results" aria-live="polite" data-results></div>
+</form>
+  </section>
+  <section class="inset" aria-labelledby="person-h">
+    <h2 id="person-h">Rather talk to a person?</h2>
+    <p>Call toll free <a href="tel:+18003726013">(800) 372-6013</a> or the main office at <a href="tel:+17319895111">(731) 989-5111</a>. Relay users can dial 711. Staff can help you fill out any application over the phone.</p>
+    <p><a href="locations.html">Find your county office</a></p>
+  </section>
+  <section aria-labelledby="mission-h">
+    <h2 id="mission-h">About SWHRA</h2>
+    <p>The mission of Southwest Human Resource Agency is to meet the needs of families and individuals in our service area by delivering social services and resources. Through effective collaboration with federal, state and community partners, we are dedicated to enhancing quality of life, promoting self-sufficiency, and alleviating the effects of poverty.</p>
+    <p><a href="about.html">More about who we are</a></p>
+  </section>
+</div></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2>Southwest Human Resource Agency</h2>
+      <p>A public non-profit agency serving Chester, Decatur, Hardeman, Hardin, Haywood, Henderson, Madison and McNairy counties in West Tennessee.</p>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li>Phone: <a href="tel:+17319895111">(731) 989-5111</a></li>
+        <li>Toll free: <a href="tel:+18003726013">(800) 372-6013</a></li>
+        <li>Relay users: dial 711</li>
+      </ul>
+    </div>
+    <div>
+      <h2>More from SWHRA</h2>
+      <ul>
+        <li><a href="demo-note.html">Resources</a></li>
+        <li><a href="demo-note.html">Community survey</a></li>
+        <li><a href="demo-note.html">Contractors</a></li>
+        <li><a href="demo-note.html">Donate or volunteer</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Help with this website</h2>
+      <ul>
+        <li><a href="accessibility.html">Accessibility statement</a></li>
+        <li><a href="accessibility.html#feedback">Report a problem using this site</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap"><p class="footer-legal">Demonstration content adapted from swhra.org for evaluation only. Program details must be confirmed with SWHRA before publication.</p></div>
+</footer>
+<script>window.SITE_INDEX = [{"t": "Help paying your energy bill (LIHEAP)", "u": "energy-assistance.html", "k": "energy electric gas utility bill heat heating cooling liheap crisis disconnection"}, {"t": "Locations and county offices", "u": "locations.html", "k": "office location address phone county chester decatur hardeman hardin haywood henderson madison mcnairy contact"}, {"t": "All services", "u": "services.html", "k": "services programs help"}, {"t": "About SWHRA and our mission", "u": "about.html", "k": "about who we are mission agency annual report"}, {"t": "Apply for Tech Helps", "u": "tech-helps-application.html", "k": "tablet computer internet online technology senior tech helps application"}, {"t": "Accessibility statement", "u": "accessibility.html", "k": "accessibility screen reader disability ada problem report help"}, {"t": "Head Start and Foster Grandparent", "u": "services.html#early", "k": "head start child children preschool early learning school foster grandparent"}, {"t": "Transportation", "u": "services.html#transportation", "k": "ride bus transportation trip appointment"}, {"t": "Meals on Wheels and meal programs", "u": "services.html#meals", "k": "meals food senior nutrition meals on wheels summer food after school"}, {"t": "Housing and utility help", "u": "services.html#housing", "k": "rent rental home house housing repair weatherization roof furnace utility"}, {"t": "Senior and disability services", "u": "services.html#elderly", "k": "senior elderly disabled help at home scsep adult protective services"}, {"t": "Family case management", "u": "services.html#family", "k": "family case management"}, {"t": "Financial Management Services (SSA, VA)", "u": "services.html#financial", "k": "financial management ssa va social security veterans payee"}, {"t": "Information and referral", "u": "services.html#referral", "k": "information referral where to start"}, {"t": "Probation services", "u": "services.html#probation", "k": "probation court"}, {"t": "Employment at SWHRA", "u": "https://swhra.e3applicants.com/careers", "k": "job jobs employment career work apply hiring"}, {"t": "Find help in two questions", "u": "find-help.html", "k": "find help need guide start questions"}];</script>
+<script src="site.js"></script>
+</body>
+</html>
