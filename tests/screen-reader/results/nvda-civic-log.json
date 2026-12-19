@@ -1,0 +1,887 @@
+{
+  "env": {
+    "windows": "Microsoft Windows [Version 10.0.26100.34034]",
+    "chrome": "ERROR: Command failed: reg query \"HKCU\\Software\\Google\\Chrome\\BLBeacon\" /v version",
+    "guidepup": "0.41.0",
+    "startedEastern": "Saturday, December 19, 2026 at 6:27:29 AM EST",
+    "fullLog": [
+      "Apply for Tech Helps Southwest Human Resource Agency (demo), document",
+      "same page, link, Skip to main content",
+      "banner landmark, Southwest Human Resource Agency, Helping West Tennessee families, link",
+      "Home Southwest Human Resource Agency (demo), document",
+      "Demonstration notice, complementary landmark, Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official",
+      "SWHRA website; it sends no data.",
+      "banner landmark, visited, same page, link, Southwest Human Resource Agency",
+      "Elements List, dialog",
+      "Type:, grouping",
+      "tree view",
+      "level 1, Energy bill help is open now, 1 of 10",
+      "What do you need help with?, 2 of 10, level 1",
+      "What we do together, 3 of 10, level 1",
+      "Our mission, 4 of 10, level 1",
+      "Where we serve, 5 of 10, level 1",
+      "Find your county office, 6 of 10, level 1",
+      "Southwest Human Resource Agency, 7 of 10, level 1",
+      "Contact, 8 of 10, level 1",
+      "More from SWHRA, 9 of 10, level 1",
+      "Home Southwest Human Resource Agency (demo) - Google Chrome, window",
+      "same page, link, Skip to main content",
+      "main landmark, Help for families, seniors and neighbors in West Tennessee, region, Help for families, seniors and neighbors in West Tennessee, heading, level 1",
+      "Energy bill help is open now, region, Energy bill help is open now, heading, level 2",
+      "What do you need help with?, region, What do you need help with?, heading, level 2",
+      "What we do together, region, What we do together, heading, level 2",
+      "Our mission, region, Our mission, heading, level 2",
+      "Where we serve, region, Where we serve, heading, level 2",
+      "section, Find your county office, heading, level 2",
+      "content info landmark, Southwest Human Resource Agency, heading, level 2",
+      "Contact, heading, level 2",
+      "Home Southwest Human Resource Agency (demo), document",
+      "list, with 3 items, (731) 989-5111, link",
+      "(800) 372-6013, link",
+      "list, with 4 items, Resources, link",
+      "Community survey, link",
+      "Contractors, link",
+      "Donate or volunteer, link",
+      "list, with 2 items, Accessibility statement, link",
+      "Report a problem using this site, link",
+      "Home Southwest Human Resource Agency (demo) - Google Chrome, region",
+      "tool bar",
+      "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash civic slash index dot html",
+      "Bookmark this tab, button",
+      "Home Southwest Human Resource Agency (demo), document",
+      "banner landmark, Southwest Human Resource Agency, Helping West Tennessee families, visited, same page, link",
+      "Call, (800) 372-6013, link",
+      "Main, navigation landmark, list, with 6 items, About, link",
+      "Services, link",
+      "Locations, link",
+      "Employment, link",
+      "News and events, link",
+      "Contact us, link",
+      "search landmark",
+      "Search, button",
+      "main landmark, Help for families, seniors and neighbors in West Tennessee, region, Find the help you need, same page, link",
+      "Find your county office, link",
+      "Energy bill help is open now, region, See if you qualify, link",
+      "What do you need help with?, region, list, with 12 items, Paying my energy bill LIHEAP energy assistance, link",
+      "Rent help or a place to live Emergency rent, rental homes, homes for sale, link",
+      "Home repairs or weatherization Emergency repair and weatherization, link",
+      "Early learning for my child Head Start, link",
+      "Meals for a senior at home Meals on Wheels, link",
+      "Free meals for kids Summer Food and At-Risk After School Meals, link",
+      "A ride to an appointment Public transportation, link",
+      "Help for seniors and adults with disabilities Help at Home, Foster Grandparent, SCSEP, link",
+      "A tablet and help getting online Tech Helps application, link",
+      "Not sure where to start Information and referral, link",
+      "A job with SWHRA Current openings, link",
+      "Probation services Probation, link",
+      "Our mission, region, About SWHRA, link",
+      "Where we serve, region",
+      "Show office, button",
+      "content info landmark, list, with 3 items, (731) 989-5111, link",
+      "(800) 372-6013, link",
+      "list, with 4 items, Resources, link",
+      "Community survey, link",
+      "Contractors, link",
+      "Donate or volunteer, link",
+      "list, with 2 items, Accessibility statement, link",
+      "Accessibility statement Southwest Human Resource Agency (demo), document",
+      "Demonstration notice, complementary landmark, Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official",
+      "SWHRA website; it sends no data.",
+      "banner landmark, visited, link, Southwest Human Resource Agency",
+      "visited, link, Helping West Tennessee families",
+      "link, Call, (800) 372-6013",
+      "Main, navigation landmark, list, with 6 items, link, About",
+      "out of list, link, Call, (800) 372-6013",
+      "visited, link, Helping West Tennessee families",
+      "visited, link, Southwest Human Resource Agency",
+      "Demonstration notice, complementary landmark, SWHRA website; it sends no data.",
+      "Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official",
+      "same page, link, Skip to main content",
+      "same page, link, Skip to main content",
+      "same page, link, Skip to main content",
+      "main landmark, Breadcrumb, navigation landmark, list, with 2 items, Home, visited, link, current page, slash Accessibility, out of list, Accessibility statement, heading, level 1, SWHRA wants everyone to be able to use this website, including people who use screen readers, keyboards, magnifiers or voice control., region, Our standard, heading, level 2, This website is built and tested to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA, the standard named in the U dot S. Department of Justice rule under Title II of the Americans with Disabilities Act., out of region, region, How this site is tested, heading, level 2, list, bullet Automated checks run on every change before it is published., bullet People test each page template with a keyboard only, and with the NVDA, JAWS and Voice Over screen readers., bullet Documents are checked for tags, reading order, headings and form labels before they are posted., bullet An independent accessibility review is performed before launch., out of list, out of region, region, Ways to make this site easier to use, heading, level 2, list, bullet Zoom in with your browser (Ctrl and plus on Windows, Command and plus on Mac). Pages reflow so you don't have to scroll sideways., bullet Press Tab to move through links and buttons. The first link on every page skips straight to the main content., bullet Every application can also be completed by phone with a staff member., out of list, out of region, region, Known limits, heading, level 2, Some services are run by partner organizations, such as the LIHEAP online application and the employment application. SWHRA asks those partners to meet the same standard. If you cannot use a partner site, call us and we will help you apply., out of region, region, Report a problem, heading, level 2, If something on this site does not work for you, tell us. We will reply within 2 business days and give you the information another way., list, bullet Call, (731) 989-5111, link, or, (800) 372-6013, link, bullet Relay users: dial 711, out of list, Demo text. Final wording, contact person and response time are set by SWHRA.",
+      "main landmark, focused",
+      "out of region, Breadcrumb, navigation landmark, list, with 2 items, current page, slash Accessibility",
+      "out of list, heading, level 1, Accessibility statement"
+    ],
+    "finishedEastern": "Saturday, December 19, 2026 at 6:30:56 AM EST"
+  },
+  "steps": [
+    {
+      "n": 0,
+      "action": "Setup: open the page in a new Chrome window with NVDA running",
+      "check": "",
+      "events": [
+        {
+          "input": "(open page, wait 6s, no input)",
+          "at": "Saturday, December 19, 2026 at 6:27:39 AM EST",
+          "spoken": []
+        },
+        {
+          "input": "F5 (refresh, wait 5s)",
+          "at": "Saturday, December 19, 2026 at 6:27:46 AM EST",
+          "spoken": [
+            "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 1,
+      "action": "Go to top of page, press Tab once",
+      "check": "Hear \"Skip to main content, link\"",
+      "events": [
+        {
+          "input": "Control + Home (top of page)",
+          "at": "Saturday, December 19, 2026 at 6:27:48 AM EST",
+          "spoken": [
+            "same page, link, Skip to main content"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:27:50 AM EST",
+          "spoken": [
+            "banner landmark, Southwest Human Resource Agency, Helping West Tennessee families, link"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "action": "Enter on skip link, then Down Arrow (browse mode)",
+      "check": "Hear heading \"Apply for Tech Helps\"",
+      "events": [
+        {
+          "input": "Enter",
+          "at": "Saturday, December 19, 2026 at 6:27:52 AM EST",
+          "spoken": [
+            "Home Southwest Human Resource Agency (demo), document"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:27:54 AM EST",
+          "spoken": [
+            "Demonstration notice, complementary landmark, Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:27:55 AM EST",
+          "spoken": [
+            "SWHRA website; it sends no data."
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:27:57 AM EST",
+          "spoken": [
+            "banner landmark, visited, same page, link, Southwest Human Resource Agency"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "action": "NVDA + F7 (Elements List), choose Headings",
+      "check": "Headings listed in sensible order",
+      "events": [
+        {
+          "input": "NVDA + F7",
+          "at": "Saturday, December 19, 2026 at 6:27:59 AM EST",
+          "spoken": [
+            "Elements List, dialog"
+          ]
+        },
+        {
+          "input": "Alt + H (Headings type)",
+          "at": "Saturday, December 19, 2026 at 6:28:01 AM EST",
+          "spoken": [
+            "Type:, grouping"
+          ]
+        },
+        {
+          "input": "Tab (to the list)",
+          "at": "Saturday, December 19, 2026 at 6:28:03 AM EST",
+          "spoken": [
+            "tree view"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:28:04 AM EST",
+          "spoken": [
+            "level 1, Energy bill help is open now, 1 of 10"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:28:06 AM EST",
+          "spoken": [
+            "What do you need help with?, 2 of 10, level 1"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:28:08 AM EST",
+          "spoken": [
+            "What we do together, 3 of 10, level 1"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:28:10 AM EST",
+          "spoken": [
+            "Our mission, 4 of 10, level 1"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:28:11 AM EST",
+          "spoken": [
+            "Where we serve, 5 of 10, level 1"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:28:13 AM EST",
+          "spoken": [
+            "Find your county office, 6 of 10, level 1"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:28:15 AM EST",
+          "spoken": [
+            "Southwest Human Resource Agency, 7 of 10, level 1"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:28:17 AM EST",
+          "spoken": [
+            "Contact, 8 of 10, level 1"
+          ]
+        },
+        {
+          "input": "Down Arrow (next heading in list)",
+          "at": "Saturday, December 19, 2026 at 6:28:18 AM EST",
+          "spoken": [
+            "More from SWHRA, 9 of 10, level 1"
+          ]
+        },
+        {
+          "input": "Escape (close Elements List)",
+          "at": "Saturday, December 19, 2026 at 6:28:20 AM EST",
+          "spoken": [
+            "Home Southwest Human Resource Agency (demo) - Google Chrome, window"
+          ]
+        }
+      ]
+    },
+    {
+      "n": "3b",
+      "action": "Cross-check: H (next heading) from top of page",
+      "check": "Heading order",
+      "events": [
+        {
+          "input": "Control + Home (top of page)",
+          "at": "Saturday, December 19, 2026 at 6:28:22 AM EST",
+          "spoken": [
+            "same page, link, Skip to main content"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:28:24 AM EST",
+          "spoken": [
+            "main landmark, Help for families, seniors and neighbors in West Tennessee, region, Help for families, seniors and neighbors in West Tennessee, heading, level 1"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:28:26 AM EST",
+          "spoken": [
+            "Energy bill help is open now, region, Energy bill help is open now, heading, level 2"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:28:27 AM EST",
+          "spoken": [
+            "What do you need help with?, region, What do you need help with?, heading, level 2"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:28:29 AM EST",
+          "spoken": [
+            "What we do together, region, What we do together, heading, level 2"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:28:31 AM EST",
+          "spoken": [
+            "Our mission, region, Our mission, heading, level 2"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:28:33 AM EST",
+          "spoken": [
+            "Where we serve, region, Where we serve, heading, level 2"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:28:34 AM EST",
+          "spoken": [
+            "section, Find your county office, heading, level 2"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:28:36 AM EST",
+          "spoken": [
+            "content info landmark, Southwest Human Resource Agency, heading, level 2"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:28:38 AM EST",
+          "spoken": [
+            "Contact, heading, level 2"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "action": "Refresh (nothing filled), then Tab to the first text field",
+      "check": "Hear field label and \"required\"",
+      "events": [
+        {
+          "input": "F5 (refresh, wait 5s)",
+          "at": "Saturday, December 19, 2026 at 6:28:45 AM EST",
+          "spoken": [
+            "Home Southwest Human Resource Agency (demo), document"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:28:47 AM EST",
+          "spoken": [
+            "list, with 3 items, (731) 989-5111, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:28:48 AM EST",
+          "spoken": [
+            "(800) 372-6013, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:28:50 AM EST",
+          "spoken": [
+            "list, with 4 items, Resources, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:28:52 AM EST",
+          "spoken": [
+            "Community survey, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:28:54 AM EST",
+          "spoken": [
+            "Contractors, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:28:56 AM EST",
+          "spoken": [
+            "Donate or volunteer, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:28:57 AM EST",
+          "spoken": [
+            "list, with 2 items, Accessibility statement, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:28:59 AM EST",
+          "spoken": [
+            "Report a problem using this site, link"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "action": "Keep tabbing through radio-button questions",
+      "check": "Each group's question read with first choice",
+      "events": [
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:01 AM EST",
+          "spoken": [
+            "Home Southwest Human Resource Agency (demo) - Google Chrome, region"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:03 AM EST",
+          "spoken": [
+            "tool bar"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:05 AM EST",
+          "spoken": [
+            "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash civic slash index dot html"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:06 AM EST",
+          "spoken": [
+            "Bookmark this tab, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:08 AM EST",
+          "spoken": [
+            "Home Southwest Human Resource Agency (demo), document"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:10 AM EST",
+          "spoken": [
+            "banner landmark, Southwest Human Resource Agency, Helping West Tennessee families, visited, same page, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:12 AM EST",
+          "spoken": [
+            "Call, (800) 372-6013, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:14 AM EST",
+          "spoken": [
+            "Main, navigation landmark, list, with 6 items, About, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:15 AM EST",
+          "spoken": [
+            "Services, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:17 AM EST",
+          "spoken": [
+            "Locations, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:19 AM EST",
+          "spoken": [
+            "Employment, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:21 AM EST",
+          "spoken": [
+            "News and events, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:23 AM EST",
+          "spoken": [
+            "Contact us, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:24 AM EST",
+          "spoken": [
+            "search landmark"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:26 AM EST",
+          "spoken": [
+            "Search, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:28 AM EST",
+          "spoken": [
+            "main landmark, Help for families, seniors and neighbors in West Tennessee, region, Find the help you need, same page, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:30 AM EST",
+          "spoken": [
+            "Find your county office, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:32 AM EST",
+          "spoken": [
+            "Energy bill help is open now, region, See if you qualify, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:33 AM EST",
+          "spoken": [
+            "What do you need help with?, region, list, with 12 items, Paying my energy bill LIHEAP energy assistance, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:35 AM EST",
+          "spoken": [
+            "Rent help or a place to live Emergency rent, rental homes, homes for sale, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:37 AM EST",
+          "spoken": [
+            "Home repairs or weatherization Emergency repair and weatherization, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:39 AM EST",
+          "spoken": [
+            "Early learning for my child Head Start, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:41 AM EST",
+          "spoken": [
+            "Meals for a senior at home Meals on Wheels, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:42 AM EST",
+          "spoken": [
+            "Free meals for kids Summer Food and At-Risk After School Meals, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:44 AM EST",
+          "spoken": [
+            "A ride to an appointment Public transportation, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:46 AM EST",
+          "spoken": [
+            "Help for seniors and adults with disabilities Help at Home, Foster Grandparent, SCSEP, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:48 AM EST",
+          "spoken": [
+            "A tablet and help getting online Tech Helps application, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:50 AM EST",
+          "spoken": [
+            "Not sure where to start Information and referral, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:51 AM EST",
+          "spoken": [
+            "A job with SWHRA Current openings, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:53 AM EST",
+          "spoken": [
+            "Probation services Probation, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:55 AM EST",
+          "spoken": [
+            "Our mission, region, About SWHRA, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:57 AM EST",
+          "spoken": [
+            "Where we serve, region"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:29:59 AM EST",
+          "spoken": [
+            "Show office, button"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:30:01 AM EST",
+          "spoken": [
+            "content info landmark, list, with 3 items, (731) 989-5111, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:30:02 AM EST",
+          "spoken": [
+            "(800) 372-6013, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:30:04 AM EST",
+          "spoken": [
+            "list, with 4 items, Resources, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:30:06 AM EST",
+          "spoken": [
+            "Community survey, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:30:08 AM EST",
+          "spoken": [
+            "Contractors, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:30:10 AM EST",
+          "spoken": [
+            "Donate or volunteer, link"
+          ]
+        },
+        {
+          "input": "Tab",
+          "at": "Saturday, December 19, 2026 at 6:30:11 AM EST",
+          "spoken": [
+            "list, with 2 items, Accessibility statement, link"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "action": "On Submit (nothing filled), press Enter",
+      "check": "Focus jumps to \"There is a problem with your application\"",
+      "events": [
+        {
+          "input": "Enter",
+          "at": "Saturday, December 19, 2026 at 6:30:13 AM EST",
+          "spoken": [
+            "Accessibility statement Southwest Human Resource Agency (demo), document"
+          ]
+        },
+        {
+          "input": "(wait 2s, no input)",
+          "at": "Saturday, December 19, 2026 at 6:30:17 AM EST",
+          "spoken": []
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "action": "Down Arrow (browse mode) through error list",
+      "check": "Each error read as a link naming the field",
+      "events": [
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:30:19 AM EST",
+          "spoken": [
+            "Demonstration notice, complementary landmark, Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:30:20 AM EST",
+          "spoken": [
+            "SWHRA website; it sends no data."
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:30:22 AM EST",
+          "spoken": [
+            "banner landmark, visited, link, Southwest Human Resource Agency"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:30:24 AM EST",
+          "spoken": [
+            "visited, link, Helping West Tennessee families"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:30:26 AM EST",
+          "spoken": [
+            "link, Call, (800) 372-6013"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:30:27 AM EST",
+          "spoken": [
+            "Main, navigation landmark, list, with 6 items, link, About"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "action": "Enter on first error link",
+      "check": "Focus moves to field; error message read",
+      "events": [
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:30:29 AM EST",
+          "spoken": [
+            "out of list, link, Call, (800) 372-6013"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:30:31 AM EST",
+          "spoken": [
+            "visited, link, Helping West Tennessee families"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:30:33 AM EST",
+          "spoken": [
+            "visited, link, Southwest Human Resource Agency"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:30:34 AM EST",
+          "spoken": [
+            "Demonstration notice, complementary landmark, SWHRA website; it sends no data."
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:30:36 AM EST",
+          "spoken": [
+            "Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:30:38 AM EST",
+          "spoken": [
+            "same page, link, Skip to main content"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:30:40 AM EST",
+          "spoken": [
+            "same page, link, Skip to main content"
+          ]
+        },
+        {
+          "input": "Up Arrow (back to first error link)",
+          "at": "Saturday, December 19, 2026 at 6:30:41 AM EST",
+          "spoken": [
+            "same page, link, Skip to main content"
+          ]
+        },
+        {
+          "input": "Enter on link",
+          "at": "Saturday, December 19, 2026 at 6:30:43 AM EST",
+          "spoken": [
+            "main landmark, Breadcrumb, navigation landmark, list, with 2 items, Home, visited, link, current page, slash Accessibility, out of list, Accessibility statement, heading, level 1, SWHRA wants everyone to be able to use this website, including people who use screen readers, keyboards, magnifiers or voice control., region, Our standard, heading, level 2, This website is built and tested to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA, the standard named in the U dot S. Department of Justice rule under Title II of the Americans with Disabilities Act., out of region, region, How this site is tested, heading, level 2, list, bullet Automated checks run on every change before it is published., bullet People test each page template with a keyboard only, and with the NVDA, JAWS and Voice Over screen readers., bullet Documents are checked for tags, reading order, headings and form labels before they are posted., bullet An independent accessibility review is performed before launch., out of list, out of region, region, Ways to make this site easier to use, heading, level 2, list, bullet Zoom in with your browser (Ctrl and plus on Windows, Command and plus on Mac). Pages reflow so you don't have to scroll sideways., bullet Press Tab to move through links and buttons. The first link on every page skips straight to the main content., bullet Every application can also be completed by phone with a staff member., out of list, out of region, region, Known limits, heading, level 2, Some services are run by partner organizations, such as the LIHEAP online application and the employment application. SWHRA asks those partners to meet the same standard. If you cannot use a partner site, call us and we will help you apply., out of region, region, Report a problem, heading, level 2, If something on this site does not work for you, tell us. We will reply within 2 business days and give you the information another way., list, bullet Call, (731) 989-5111, link, or, (800) 372-6013, link, bullet Relay users: dial 711, out of list, Demo text. Final wording, contact person and response time are set by SWHRA."
+          ]
+        },
+        {
+          "input": "(wait 1s, no input)",
+          "at": "Saturday, December 19, 2026 at 6:30:46 AM EST",
+          "spoken": []
+        },
+        {
+          "input": "NVDA + Tab (report current focus)",
+          "at": "Saturday, December 19, 2026 at 6:30:48 AM EST",
+          "spoken": [
+            "main landmark, focused"
+          ]
+        },
+        {
+          "input": "(wait 2s, no input)",
+          "at": "Saturday, December 19, 2026 at 6:30:51 AM EST",
+          "spoken": []
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:30:53 AM EST",
+          "spoken": [
+            "out of region, Breadcrumb, navigation landmark, list, with 2 items, current page, slash Accessibility"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:30:55 AM EST",
+          "spoken": [
+            "out of list, heading, level 1, Accessibility statement"
+          ]
+        }
+      ]
+    }
+  ]
+}
