@@ -1,17 +1,17 @@
 {
   "env": {
-    "windows": "Microsoft Windows [Version 10.0.26100.34034]",
-    "chrome": "ERROR: Command failed: reg query \"HKCU\\Software\\Google\\Chrome\\BLBeacon\" /v version",
+    "windows": "Microsoft Windows Server 2025 Datacenter (Microsoft Windows [Version 10.0.26100.34034])",
+    "chrome": "159.0.8154.59",
     "guidepup": "0.41.0",
-    "startedEastern": "Saturday, December 19, 2026 at 7:20:47 AM EST",
+    "startedEastern": "Saturday, December 19, 2026 at 8:01:25 AM EST",
+    "nvda": "2026.3.2 (C:\\Users\\runneradmin\\AppData\\Local\\guidepup\\nvda\\all\\0.2.1-2026.3.2\\extracted\\nvda.exe)",
     "fullLog": [
       "Apply for Tech Helps Southwest Human Resource Agency (demo), document",
       "same page, link, Skip to main content",
-      "Quick help, complementary landmark, (800) 372-6013, link",
-      "",
-      "link, Accessibility",
-      "banner landmark, link, Southwest Human",
-      "link, Resource Agency",
+      "main landmark, Breadcrumb, navigation landmark, list, with 3 items, Home, link, slash, Services, link, current page, slash Tech Helps application, out of list, Apply for Tech Helps, heading, level 1, Tech Helps connects participants with technology and training. This application takes about 10 minutes. You can also apply by phone at, (800) 372-6013, link, dot, How we protect your information, heading, level 2, We ask only what the program needs. Your answers are sent securely, stored encrypted, and seen only by staff who process your application. Questions about race and gender are used for funder reporting and never affect whether you qualify., section, grouping, About you, First name (required), First name (required), edit, required, , Last name (required), Last name (required), edit, required, , Date of birth (required), For example, 03 slash 15 slash 1950, Date of birth (required), edit, required, For example, 03 slash 15 slash 1950, , grouping, required, Where do you live? (required), In my own home (homebound), radio button, not checked, Nursing facility, radio button, not checked, Assisted living, radio button, not checked, I will attend a community classroom, radio button, not checked, out of grouping, out of grouping, grouping, How to reach you, Street address (required), Street address (required), edit, required, , City (required), City (required), edit, required, , County (required), County (required), combo box, collapsed, required, Choose your county, Phone number (required), Phone number (required), edit, required, , Email address (optional), Email address (optional), edit, , Emergency contact's name (required), Emergency contact's name (required), edit, required, , Emergency contact's phone number (required), Emergency contact's phone number (required), edit, required, , out of grouping, grouping, Your household, How many people live in your household? (required), Count yourself and everyone who lives with you., How many people live in your household? (required), spin button, required, editable, Count yourself and everyone who lives with you., , grouping, required, Demo ranges. SWHRA's eligibility table by household size would be shown here., What is your household's total yearly income? (required), Demo ranges. SWHRA's eligibility table by household size would be shown here., Under $18,226, radio button, not checked, $18,226 to $28,140, radio button, not checked, $28,141 to $36,800, radio button, not checked, $36,801 to $54,999, radio button, not checked, $55,000 or more, radio button, not checked, out of grouping, grouping, required, Do you have internet access at home? (required), Yes, radio button, not checked, No, radio button, not checked, out of grouping, out of grouping, grouping, For funder reporting, grouping, required, Do you have a disability? (required), Yes, radio button, not checked, No, radio button, not checked, I prefer not to say, radio button, not checked, out of grouping, grouping, required, Race (required), White, radio button, not checked, Black or African American, radio button, not checked, American Indian or Alaska Native, radio button, not checked, Asian, radio button, not checked, Native Hawaiian or Other Pacific Islander, radio button, not checked, More than one race, radio button, not checked, I prefer not to say, radio button, not checked, out of grouping, grouping, required, Gender (required), Female, radio button, not checked, Male, radio button, not checked, I prefer to self-describe, radio button, not checked, I prefer not to say, radio button, not checked, out of grouping, grouping, required, How did you hear about Tech Helps? (required), TV, radio or newspaper, radio button, not checked, Social media, radio button, not checked, A friend, radio button, not checked, The SWHRA website, radio button, not checked, Other, radio button, not checked, out of grouping, out of grouping, grouping, Signature, , I certify that the information in this application is correct. (required), check box, not checked, required, I certify that the information in this application is correct. (required), Type your full name as your signature (required), Type your full name as your signature (required), edit, required, , out of grouping, Submit application",
+      "out of section, Breadcrumb, navigation landmark, list, with 3 items, slash, link, Services",
+      "current page, slash Tech Helps application",
+      "out of list, heading, level 1, Apply for Tech Helps",
       "Elements List, dialog",
       "Type:, grouping",
       "tree view",
@@ -25,7 +25,7 @@
       "",
       "",
       "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, window",
-      "same page, link, Skip to main content",
+      "visited, same page, link, Skip to main content",
       "main landmark, Apply for Tech Helps, heading, level 1",
       "How we protect your information, heading, level 2",
       "content info landmark, Southwest Human Resource Agency, heading, level 2",
@@ -40,7 +40,7 @@
       "Report a problem using this site, link",
       "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, region",
       "tool bar",
-      "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash community slash tech-helps-application dot html",
+      "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash community slash tech-helps-application dot html number main",
       "Bookmark this tab, button",
       "Apply for Tech Helps Southwest Human Resource Agency (demo), document",
       "Quick help, complementary landmark, (800) 372-6013, link",
@@ -90,10 +90,11 @@
       "bullet, same page, link, Enter your answer for: First name",
       "",
       "There is a problem with your application, section, focused",
-      "bullet, same page, link, Enter your answer for: Last name",
-      "bullet, same page, link, Enter your answer for: Date of birth"
+      "",
+      "blank",
+      "blank"
     ],
-    "finishedEastern": "Saturday, December 19, 2026 at 7:24:10 AM EST"
+    "finishedEastern": "Saturday, December 19, 2026 at 8:04:47 AM EST"
   },
   "steps": [
     {
@@ -103,71 +104,71 @@
       "events": [
         {
           "input": "(open page, wait 6s, no input)",
-          "at": "Saturday, December 19, 2026 at 7:20:59 AM EST",
-          "spoken": []
+          "at": "Saturday, December 19, 2026 at 8:01:37 AM EST",
+          "spoken": [],
+          "focus": "body | url hash: (none)"
         },
         {
           "input": "F5 (refresh, wait 5s)",
-          "at": "Saturday, December 19, 2026 at 7:21:06 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:01:44 AM EST",
           "spoken": [
             "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
-          ]
+          ],
+          "focus": "body | url hash: (none)"
         }
       ]
     },
     {
       "n": 1,
-      "action": "Go to top of page, press Tab once",
+      "action": "Go to top of page (Control + Home)",
       "check": "Hear \"Skip to main content, link\"",
       "events": [
         {
           "input": "Control + Home (top of page)",
-          "at": "Saturday, December 19, 2026 at 7:21:08 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:01:45 AM EST",
           "spoken": [
             "same page, link, Skip to main content"
-          ]
-        },
-        {
-          "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:21:10 AM EST",
-          "spoken": [
-            "Quick help, complementary landmark, (800) 372-6013, link"
-          ]
+          ],
+          "focus": "body | url hash: (none)"
         }
       ]
     },
     {
       "n": 2,
       "action": "Enter on skip link, then Down Arrow (browse mode)",
-      "check": "Hear heading \"Apply for Tech Helps\"",
+      "check": "Focus moves to main; hear heading \"Apply for Tech Helps\"",
       "events": [
         {
-          "input": "Enter",
-          "at": "Saturday, December 19, 2026 at 7:21:12 AM EST",
+          "input": "Enter (on skip link)",
+          "at": "Saturday, December 19, 2026 at 8:01:47 AM EST",
           "spoken": [
-            ""
-          ]
+            "main landmark, Breadcrumb, navigation landmark, list, with 3 items, Home, link, slash, Services, link, current page, slash Tech Helps application, out of list, Apply for Tech Helps, heading, level 1, Tech Helps connects participants with technology and training. This application takes about 10 minutes. You can also apply by phone at, (800) 372-6013, link, dot, How we protect your information, heading, level 2, We ask only what the program needs. Your answers are sent securely, stored encrypted, and seen only by staff who process your application. Questions about race and gender are used for funder reporting and never affect whether you qualify., section, grouping, About you, First name (required), First name (required), edit, required, , Last name (required), Last name (required), edit, required, , Date of birth (required), For example, 03 slash 15 slash 1950, Date of birth (required), edit, required, For example, 03 slash 15 slash 1950, , grouping, required, Where do you live? (required), In my own home (homebound), radio button, not checked, Nursing facility, radio button, not checked, Assisted living, radio button, not checked, I will attend a community classroom, radio button, not checked, out of grouping, out of grouping, grouping, How to reach you, Street address (required), Street address (required), edit, required, , City (required), City (required), edit, required, , County (required), County (required), combo box, collapsed, required, Choose your county, Phone number (required), Phone number (required), edit, required, , Email address (optional), Email address (optional), edit, , Emergency contact's name (required), Emergency contact's name (required), edit, required, , Emergency contact's phone number (required), Emergency contact's phone number (required), edit, required, , out of grouping, grouping, Your household, How many people live in your household? (required), Count yourself and everyone who lives with you., How many people live in your household? (required), spin button, required, editable, Count yourself and everyone who lives with you., , grouping, required, Demo ranges. SWHRA's eligibility table by household size would be shown here., What is your household's total yearly income? (required), Demo ranges. SWHRA's eligibility table by household size would be shown here., Under $18,226, radio button, not checked, $18,226 to $28,140, radio button, not checked, $28,141 to $36,800, radio button, not checked, $36,801 to $54,999, radio button, not checked, $55,000 or more, radio button, not checked, out of grouping, grouping, required, Do you have internet access at home? (required), Yes, radio button, not checked, No, radio button, not checked, out of grouping, out of grouping, grouping, For funder reporting, grouping, required, Do you have a disability? (required), Yes, radio button, not checked, No, radio button, not checked, I prefer not to say, radio button, not checked, out of grouping, grouping, required, Race (required), White, radio button, not checked, Black or African American, radio button, not checked, American Indian or Alaska Native, radio button, not checked, Asian, radio button, not checked, Native Hawaiian or Other Pacific Islander, radio button, not checked, More than one race, radio button, not checked, I prefer not to say, radio button, not checked, out of grouping, grouping, required, Gender (required), Female, radio button, not checked, Male, radio button, not checked, I prefer to self-describe, radio button, not checked, I prefer not to say, radio button, not checked, out of grouping, grouping, required, How did you hear about Tech Helps? (required), TV, radio or newspaper, radio button, not checked, Social media, radio button, not checked, A friend, radio button, not checked, The SWHRA website, radio button, not checked, Other, radio button, not checked, out of grouping, out of grouping, grouping, Signature, , I certify that the information in this application is correct. (required), check box, not checked, required, I certify that the information in this application is correct. (required), Type your full name as your signature (required), Type your full name as your signature (required), edit, required, , out of grouping, Submit application"
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:21:15 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:01:49 AM EST",
           "spoken": [
-            "link, Accessibility"
-          ]
+            "out of section, Breadcrumb, navigation landmark, list, with 3 items, slash, link, Services"
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:21:17 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:01:51 AM EST",
           "spoken": [
-            "banner landmark, link, Southwest Human"
-          ]
+            "current page, slash Tech Helps application"
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:21:19 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:01:53 AM EST",
           "spoken": [
-            "link, Resource Agency"
-          ]
+            "out of list, heading, level 1, Apply for Tech Helps"
+          ],
+          "focus": "main#main | url hash: #main"
         }
       ]
     },
@@ -178,94 +179,107 @@
       "events": [
         {
           "input": "NVDA + F7",
-          "at": "Saturday, December 19, 2026 at 7:21:21 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:01:55 AM EST",
           "spoken": [
             "Elements List, dialog"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Alt + H (Headings type)",
-          "at": "Saturday, December 19, 2026 at 7:21:22 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:01:56 AM EST",
           "spoken": [
             "Type:, grouping"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Tab (to the list)",
-          "at": "Saturday, December 19, 2026 at 7:21:24 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:01:58 AM EST",
           "spoken": [
             "tree view"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 7:21:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:00 AM EST",
           "spoken": [
             "level 1, How we protect your information, 1 of 5"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 7:21:28 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:02 AM EST",
           "spoken": [
             "Southwest Human Resource Agency, 2 of 5, level 1"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 7:21:30 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:04 AM EST",
           "spoken": [
             "Contact, 3 of 5, level 1"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 7:21:31 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:05 AM EST",
           "spoken": [
             "More from SWHRA, 4 of 5, level 1"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 7:21:33 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:07 AM EST",
           "spoken": [
             "Help with this website, 5 of 5, level 1"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 7:21:36 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:10 AM EST",
           "spoken": [
             ""
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 7:21:40 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:14 AM EST",
           "spoken": [
             ""
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 7:21:43 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:17 AM EST",
           "spoken": [
             ""
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 7:21:47 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:21 AM EST",
           "spoken": [
             ""
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "Escape (close Elements List)",
-          "at": "Saturday, December 19, 2026 at 7:21:50 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:24 AM EST",
           "spoken": [
             "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, window"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         }
       ]
     },
@@ -276,73 +290,83 @@
       "events": [
         {
           "input": "Control + Home (top of page)",
-          "at": "Saturday, December 19, 2026 at 7:21:52 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:26 AM EST",
           "spoken": [
-            "same page, link, Skip to main content"
-          ]
+            "visited, same page, link, Skip to main content"
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 7:21:54 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:28 AM EST",
           "spoken": [
             "main landmark, Apply for Tech Helps, heading, level 1"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 7:21:55 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:29 AM EST",
           "spoken": [
             "How we protect your information, heading, level 2"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 7:21:57 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:31 AM EST",
           "spoken": [
             "content info landmark, Southwest Human Resource Agency, heading, level 2"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 7:21:59 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:33 AM EST",
           "spoken": [
             "Contact, heading, level 2"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 7:22:01 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:35 AM EST",
           "spoken": [
             "More from SWHRA, heading, level 2"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 7:22:02 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:36 AM EST",
           "spoken": [
             "Help with this website, heading, level 2"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 7:22:04 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:38 AM EST",
           "spoken": [
             "no next heading"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 7:22:06 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:40 AM EST",
           "spoken": [
             "no next heading"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 7:22:08 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:42 AM EST",
           "spoken": [
             "no next heading"
-          ]
+          ],
+          "focus": "main#main | url hash: #main"
         }
       ]
     },
@@ -353,66 +377,75 @@
       "events": [
         {
           "input": "F5 (refresh, wait 5s)",
-          "at": "Saturday, December 19, 2026 at 7:22:15 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:49 AM EST",
           "spoken": [
             "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
-          ]
+          ],
+          "focus": "body | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:17 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:51 AM EST",
           "spoken": [
             "list, with 2 items, Accessibility statement, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:19 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:52 AM EST",
           "spoken": [
             "Report a problem using this site, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:20 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:54 AM EST",
           "spoken": [
             "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, region"
-          ]
+          ],
+          "focus": "body | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:22 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:56 AM EST",
           "spoken": [
             "tool bar"
-          ]
+          ],
+          "focus": "body | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:24 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:02:58 AM EST",
           "spoken": [
-            "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash community slash tech-helps-application dot html"
-          ]
+            "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash community slash tech-helps-application dot html number main"
+          ],
+          "focus": "body | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:00 AM EST",
           "spoken": [
             "Bookmark this tab, button"
-          ]
+          ],
+          "focus": "body | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:28 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:01 AM EST",
           "spoken": [
             "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:29 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:03 AM EST",
           "spoken": [
             "Quick help, complementary landmark, (800) 372-6013, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         }
       ]
     },
@@ -423,227 +456,259 @@
       "events": [
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:31 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:05 AM EST",
           "spoken": [
             "Accessibility, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:33 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:07 AM EST",
           "spoken": [
             "banner landmark, Southwest Human Resource Agency, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:35 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:09 AM EST",
           "spoken": [
             "Main, navigation landmark, list, with 6 items, About, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:37 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:11 AM EST",
           "spoken": [
             "Services, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:39 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:12 AM EST",
           "spoken": [
             "Locations, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:41 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:14 AM EST",
           "spoken": [
             "Employment, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:42 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:16 AM EST",
           "spoken": [
             "News and events, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:44 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:18 AM EST",
           "spoken": [
             "Contact us, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:46 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:20 AM EST",
           "spoken": [
             "main landmark, Breadcrumb, navigation landmark, list, with 3 items, Home, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:48 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:22 AM EST",
           "spoken": [
             "Services, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:50 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:23 AM EST",
           "spoken": [
             "(800) 372-6013, link"
-          ]
+          ],
+          "focus": "a | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:52 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:25 AM EST",
           "spoken": [
             "form landmark"
-          ]
+          ],
+          "focus": "input#fname | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:53 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:27 AM EST",
           "spoken": [
             "Last name (required), edit, required, blank"
-          ]
+          ],
+          "focus": "input#lname | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:55 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:29 AM EST",
           "spoken": [
             "Date of birth (required), edit, required, For example, 03 slash 15 slash 1950, blank"
-          ]
+          ],
+          "focus": "input#dob | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:57 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:31 AM EST",
           "spoken": [
             "Where do you live? (required), grouping, required"
-          ]
+          ],
+          "focus": "input#setting-0 | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:22:59 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:32 AM EST",
           "spoken": [
             "How to reach you, grouping"
-          ]
+          ],
+          "focus": "input#street | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:01 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:34 AM EST",
           "spoken": [
             "City (required), edit, required, blank"
-          ]
+          ],
+          "focus": "input#city | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:03 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:36 AM EST",
           "spoken": [
             "County (required), combo box, Choose your county, collapsed, required"
-          ]
+          ],
+          "focus": "select#county | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:04 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:38 AM EST",
           "spoken": [
             "Phone number (required), edit, required, blank"
-          ]
+          ],
+          "focus": "input#phone | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:06 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:40 AM EST",
           "spoken": [
             "Email address (optional), edit, blank"
-          ]
+          ],
+          "focus": "input#email | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:08 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:41 AM EST",
           "spoken": [
             "Emergency contact's name (required), edit, required, blank"
-          ]
+          ],
+          "focus": "input#ecname | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:10 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:43 AM EST",
           "spoken": [
             "Emergency contact's phone number (required), edit, required, blank"
-          ]
+          ],
+          "focus": "input#ecphone | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:12 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:45 AM EST",
           "spoken": [
             "Your household, grouping"
-          ]
+          ],
+          "focus": "input#hh | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:14 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:47 AM EST",
           "spoken": [
             "What is your household's total yearly income? (required), grouping, required, Demo ranges. SWHRA's eligibility table by household size would be shown here."
-          ]
+          ],
+          "focus": "input#income-0 | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:15 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:49 AM EST",
           "spoken": [
             "Do you have internet access at home? (required), grouping, required"
-          ]
+          ],
+          "focus": "input#internet-0 | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:17 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:50 AM EST",
           "spoken": [
             "For funder reporting, grouping"
-          ]
+          ],
+          "focus": "input#disabled-0 | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:19 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:52 AM EST",
           "spoken": [
             "Race (required), grouping, required"
-          ]
+          ],
+          "focus": "input#race-0 | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:21 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:54 AM EST",
           "spoken": [
             "Gender (required), grouping, required"
-          ]
+          ],
+          "focus": "input#gender-0 | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:23 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:56 AM EST",
           "spoken": [
             "How did you hear about Tech Helps? (required), grouping, required"
-          ]
+          ],
+          "focus": "input#heard-0 | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:25 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:03:58 AM EST",
           "spoken": [
             "Signature, grouping, I certify that the information in this application is correct. (required), check box, not checked, required"
-          ]
+          ],
+          "focus": "input#certify | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:00 AM EST",
           "spoken": [
             "Type your full name as your signature (required), edit, required, blank"
-          ]
+          ],
+          "focus": "input#sig | url hash: #main"
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 7:23:28 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:01 AM EST",
           "spoken": [
             "Submit application, button"
-          ]
+          ],
+          "focus": "button | url hash: #main"
         }
       ]
     },
@@ -654,15 +719,17 @@
       "events": [
         {
           "input": "Enter",
-          "at": "Saturday, December 19, 2026 at 7:23:30 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:03 AM EST",
           "spoken": [
             "There is a problem with your application, heading, level 2, list, bullet, Enter your answer for: First name, same page, link, bullet, Enter your answer for: Last name, same page, link, bullet, Enter your answer for: Date of birth, same page, link, bullet, Choose an answer for: Where do you live?, same page, link, bullet, Enter your answer for: Street address, same page, link, bullet, Enter your answer for: City, same page, link, bullet, Enter your answer for: County, same page, link, bullet, Enter your answer for: Phone number, same page, link, bullet, Enter your answer for: Emergency contact's name, same page, link, bullet, Enter your answer for: Emergency contact's phone number, same page, link, bullet, Enter your answer for: How many people live in your household?, same page, link, bullet, Choose an answer for: What is your household's total yearly income?, same page, link, bullet, Choose an answer for: Do you have internet access at home?, same page, link, bullet, Choose an answer for: Do you have a disability?, same page, link, bullet, Choose an answer for: Race, same page, link, bullet, Choose an answer for: Gender, same page, link, bullet, Choose an answer for: How did you hear about Tech Helps?, same page, link, bullet, Check the box to certify your application, same page, link, bullet, Enter your answer for: Type your full name as your signature"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "(wait 2s, no input)",
-          "at": "Saturday, December 19, 2026 at 7:23:34 AM EST",
-          "spoken": []
+          "at": "Saturday, December 19, 2026 at 8:04:07 AM EST",
+          "spoken": [],
+          "focus": "div#error-summary | url hash: #main"
         }
       ]
     },
@@ -673,45 +740,51 @@
       "events": [
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:23:36 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:09 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: First name"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:23:37 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:10 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Last name"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:23:39 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:12 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Date of birth"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:23:41 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:14 AM EST",
           "spoken": [
             "bullet, same page, link, Choose an answer for: Where do you live?"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:23:43 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:16 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Street address"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:23:44 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:17 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: City"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         }
       ]
     },
@@ -722,76 +795,108 @@
       "events": [
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 7:23:46 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:19 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Street address"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 7:23:48 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:21 AM EST",
           "spoken": [
             "bullet, same page, link, Choose an answer for: Where do you live?"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 7:23:50 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:23 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Date of birth"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 7:23:51 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:24 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: Last name"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 7:23:53 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:26 AM EST",
           "spoken": [
             "bullet, same page, link, Enter your answer for: First name"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "Enter on link",
-          "at": "Saturday, December 19, 2026 at 7:23:56 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:29 AM EST",
           "spoken": [
             ""
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "(wait 1s, no input)",
-          "at": "Saturday, December 19, 2026 at 7:23:59 AM EST",
-          "spoken": []
+          "at": "Saturday, December 19, 2026 at 8:04:32 AM EST",
+          "spoken": [],
+          "focus": "div#error-summary | url hash: #main"
         },
         {
           "input": "NVDA + Tab (report current focus)",
-          "at": "Saturday, December 19, 2026 at 7:24:01 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:34 AM EST",
           "spoken": [
             "There is a problem with your application, section, focused"
-          ]
+          ],
+          "focus": "div#error-summary | url hash: #main"
+        }
+      ]
+    },
+    {
+      "n": "8b",
+      "action": "Same check by mouse click on the first error link (no NVDA key handling)",
+      "check": "Focus moves to First name field",
+      "events": [
+        {
+          "input": "Escape (browse mode)",
+          "at": "Saturday, December 19, 2026 at 8:04:37 AM EST",
+          "spoken": [
+            ""
+          ],
+          "focus": "div#error-summary | url hash: #main"
+        },
+        {
+          "input": "Click first error link via Chrome",
+          "at": "Saturday, December 19, 2026 at 8:04:39 AM EST",
+          "spoken": [],
+          "focus": "input#fname | url hash: #main"
         },
         {
           "input": "(wait 2s, no input)",
-          "at": "Saturday, December 19, 2026 at 7:24:05 AM EST",
-          "spoken": []
+          "at": "Saturday, December 19, 2026 at 8:04:42 AM EST",
+          "spoken": [],
+          "focus": "input#fname | url hash: #main"
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:24:07 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:44 AM EST",
           "spoken": [
-            "bullet, same page, link, Enter your answer for: Last name"
-          ]
+            "blank"
+          ],
+          "focus": "input#fname | url hash: #main"
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 7:24:08 AM EST",
+          "at": "Saturday, December 19, 2026 at 8:04:46 AM EST",
           "spoken": [
-            "bullet, same page, link, Enter your answer for: Date of birth"
-          ]
+            "blank"
+          ],
+          "focus": "input#fname | url hash: #main"
         }
       ]
     }
