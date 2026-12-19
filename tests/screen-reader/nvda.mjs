@@ -39,7 +39,8 @@ try {
   await capture("(open page, wait 6s, no input)", async () => { sh(`start "" chrome --user-data-dir="%TEMP%\\sr-chrome" --no-first-run --no-default-browser-check --disable-sync --disable-features=SigninInterceptBubble --new-window "${URL}"`); await wait(6000); });
   await capture("F5 (refresh, wait 5s)", async () => { await nvda.press("F5"); await wait(5000); });
 
-  step(1, "Press Tab once", 'Hear "Skip to main content, link"');
+  step(1, "Go to top of page, press Tab once", 'Hear "Skip to main content, link"');
+  await capture("Control + Home (top of page)", () => nvda.press("Control+Home"));
   await capture("Tab", () => nvda.press("Tab"));
 
   step(2, "Enter on skip link, then Down Arrow (browse mode)", 'Hear heading "Apply for Tech Helps"');
@@ -77,6 +78,8 @@ try {
   said = "";
   for (let i = 0; i < 8 && !/first name/i.test(said); i++) said = await capture("Up Arrow (back to first error link)", () => nvda.previous());
   await capture("Enter on link", () => nvda.press("Enter"));
+  await capture("(wait 1s, no input)", () => wait(1000));
+  await capture("NVDA + Tab (report current focus)", () => nvda.press("Insert+Tab"));
   await capture("(wait 2s, no input)", () => wait(2000));
   await capture("Down Arrow", () => nvda.next());
   await capture("Down Arrow", () => nvda.next());

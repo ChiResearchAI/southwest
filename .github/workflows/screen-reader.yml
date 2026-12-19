@@ -57,7 +57,7 @@ jobs:
 
   voiceover:
     name: VoiceOver (macOS, Safari), ${{ matrix.site }}
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 20
     strategy:
       fail-fast: false
