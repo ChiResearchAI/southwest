@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Southwest Human Resource Agency (demo)</title>
+<meta name="claude:search" content="A demonstration prototype of an accessible website for a West Tennessee human resource agency, built for an RFP evaluation. Two design concepts of the same pages: a task-based homepage, an energy assistance page, an accessible application form with error handling, and an accessibility statement.">
+<meta name="description" content="Southwest Human Resource Agency programs and services.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<aside class="demo-banner" aria-label="Demonstration notice"><p><strong>Demonstration prototype</strong> by ChiResearch Technologies, LLC for SWHRA's website RFP. Not the official SWHRA website; it sends no data.</p></aside>
+<header class="site-header">
+  <div class="wrap header-top">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">SW</span><span class="brand-text">Southwest Human Resource Agency<small>Helping West Tennessee families</small></span></a>
+    <a class="header-call" href="tel:+18003726013"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>Call <strong>(800) 372-6013</strong></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+  </div>
+  <div class="wrap header-bottom">
+    <nav class="primary-nav" id="primary-nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li>
+<li><a href="energy-assistance.html">Energy assistance</a></li>
+<li><a href="tech-helps-application.html">Tech Helps</a></li>
+<li><a href="accessibility.html">Accessibility</a></li></ul></nav>
+    <form class="search" role="search" action="index.html" data-search>
+  <label for="site-search" class="visually-hidden">Search the SWHRA website</label>
+  <div class="search-row">
+    <input id="site-search" type="search" name="q" autocomplete="off" aria-describedby="site-search-hint">
+    <button type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span>Search</span></button>
+  </div>
+  <p id="site-search-hint" class="search-hint">Try “energy bill”, “ride” or your county.</p>
+  <div class="search-results" aria-live="polite" data-results></div>
+</form>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="hero-h">Help for families, seniors and neighbors in West Tennessee</h1>
+      <p class="hero-lede">Get help with energy bills, rides, early learning, meals at home and more. Apply online or call us and we'll help you apply.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="#tasks-h">Find the help you need</a>
+        <a class="btn btn-ghost btn-lg" href="energy-assistance.html#offices">Find your county office</a>
+      </div>
+    </div>
+    <svg class="hero-art" viewBox="0 0 600 420" aria-hidden="true" focusable="false">
+<circle cx="440" cy="120" r="70" fill="#f2c14e"/>
+<path d="M0 300 C120 230 220 250 320 290 S520 330 600 270 V420 H0Z" fill="#3b4f8c"/>
+<path d="M0 340 C140 290 260 320 380 350 S540 360 600 330 V420 H0Z" fill="#4c63a8"/>
+<path d="M0 380 C160 350 300 370 420 390 S560 395 600 385 V420 H0Z" fill="#f3f5fa"/>
+<g fill="#fff"><rect x="150" y="250" width="70" height="55" rx="4"/><path d="M140 255 185 220 230 255Z"/></g>
+<rect x="175" y="275" width="20" height="30" fill="#2c3a66"/>
+<g fill="#f2c14e"><rect x="360" y="300" width="110" height="38" rx="10"/></g>
+<g fill="#2c3a66"><circle cx="385" cy="342" r="9"/><circle cx="445" cy="342" r="9"/><rect x="372" y="307" width="22" height="14" rx="3"/><rect x="402" y="307" width="22" height="14" rx="3"/><rect x="432" y="307" width="22" height="14" rx="3"/></g>
+</svg>
+  </div>
+</section>
+<div class="wrap">
+  <div class="alert" role="region" aria-labelledby="alert-h">
+    <svg class="alert-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+    <div><h2 id="alert-h">Energy bill help is open now</h2>
+    <p>Apply for the Low Income Home Energy Assistance Program (LIHEAP). If your utilities are about to be shut off, ask for crisis help.</p></div>
+    <a class="btn btn-dark" href="energy-assistance.html">See if you qualify</a>
+  </div>
+</div>
+<section aria-labelledby="tasks-h">
+  <div class="wrap">
+    <h2 id="tasks-h" tabindex="-1">What do you need help with?</h2>
+    <ul class="tiles"><li><a class="tile" href="energy-assistance.html"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg><span class="tile-title">Paying my energy bill</span><span class="tile-desc">LIHEAP regular and crisis help</span></a></li>
+<li><a class="tile" href="demo-note.html"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><path d="M12 8v7M8 11h8M9 22l3-7 3 7"/></svg><span class="tile-title">Early learning for my child</span><span class="tile-desc">Head Start for ages 3 to 5</span></a></li>
+<li><a class="tile" href="demo-note.html"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16M8 21v-4M16 21v-4"/><circle cx="8" cy="14" r="1"/><circle cx="16" cy="14" r="1"/></svg><span class="tile-title">A ride to an appointment</span><span class="tile-desc">Public transportation in 8 counties</span></a></li>
+<li><a class="tile" href="demo-note.html"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0zM12 3v4M8 5v2M16 5v2"/></svg><span class="tile-title">Meals for a senior at home</span><span class="tile-desc">Meals on Wheels and nutrition sites</span></a></li>
+<li><a class="tile" href="tech-helps-application.html"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M11 18h2"/></svg><span class="tile-title">A tablet and help getting online</span><span class="tile-desc">Tech Helps application</span></a></li>
+<li><a class="tile" href="demo-note.html"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8M5 10v11h14V10M10 21v-6h4v6"/></svg><span class="tile-title">Home repairs or weatherization</span><span class="tile-desc">Emergency repair and weatherization</span></a></li>
+<li><a class="tile" href="demo-note.html"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></svg><span class="tile-title">A job with SWHRA</span><span class="tile-desc">Current openings and how to apply</span></a></li>
+<li><a class="tile" href="demo-note.html"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg><span class="tile-title">Probation services</span><span class="tile-desc">Office locations and reporting</span></a></li></ul>
+  </div>
+</section>
+<section class="band" aria-labelledby="impact-h">
+  <div class="wrap">
+    <h2 id="impact-h">What we do together</h2>
+    <dl class="stats">
+      <div><dt>Head Start children served</dt><dd>497</dd></div>
+      <div><dt>Rides given</dt><dd>101,839</dd></div>
+      <div><dt>Meals provided</dt><dd>1,065,513</dd></div>
+    </dl>
+    <p class="small">Figures as published on swhra.org.</p>
+  </div>
+</section>
+<section aria-labelledby="where-h">
+  <div class="wrap where-grid">
+    <div>
+      <h2 id="where-h">Where we serve</h2>
+      <p>SWHRA serves eight counties in West Tennessee and offers limited services in surrounding counties.</p>
+      <ul class="counties"><li>Chester County</li><li>Decatur County</li><li>Hardeman County</li><li>Hardin County</li><li>Haywood County</li><li>Henderson County</li><li>Madison County</li><li>McNairy County</li></ul>
+    </div>
+    <form class="finder" action="energy-assistance.html#offices" data-finder>
+  <h2 id="finder-a-h"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg> Find your county office</h2>
+  <label for="finder-a">Your county</label>
+  <div class="finder-row">
+    <select id="finder-a" name="county">
+      <option value="">Choose a county</option>
+      <option value="chester">Chester County</option>
+<option value="decatur">Decatur County</option>
+<option value="hardeman">Hardeman County</option>
+<option value="hardin">Hardin County</option>
+<option value="haywood">Haywood County</option>
+<option value="henderson">Henderson County</option>
+<option value="madison">Madison County</option>
+<option value="mcnairy">McNairy County</option>
+    </select>
+    <button type="submit">Show office</button>
+  </div>
+  <div class="finder-result" aria-live="polite" data-finder-result></div>
+  <script type="application/json" data-offices>{"chester": {"name": "Chester County", "addr": "269 North Church Street", "city": "Henderson, TN 38340", "phone": "(731) 989-3879"}, "decatur": {"name": "Decatur County", "addr": "2039 Hwy 641 South", "city": "Parsons, TN 38363", "phone": "(731) 847-8160"}, "hardeman": {"name": "Hardeman County", "addr": "793 Tennessee Street, Suite A", "city": "Bolivar, TN 38008", "phone": "(731) 658-9292"}, "hardin": {"name": "Hardin County", "addr": "885 Pickwick Road", "city": "Savannah, TN 38372", "phone": "(731) 925-5405"}, "haywood": {"name": "Haywood County", "addr": "1149 Tammbell Street", "city": "Brownsville, TN 38012", "phone": "(731) 772-2644"}, "henderson": {"name": "Henderson County", "addr": "340 Natchez Trace Drive, Suite A", "city": "Lexington, TN 38351", "phone": "(731) 968-6802"}, "madison": {"name": "Madison County", "addr": "1124 Whitehall Street", "city": "Jackson, TN 38301", "phone": "(731) 423-8768"}, "mcnairy": {"name": "McNairy County", "addr": "701 Industrial Park Drive", "city": "Selmer, TN 38375", "phone": "(731) 645-5739"}}</script>
+</form>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2>Southwest Human Resource Agency</h2>
+      <p>A public non-profit agency serving Chester, Decatur, Hardeman, Hardin, Haywood, Henderson, Madison and McNairy counties in West Tennessee.</p>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li>Phone: <a href="tel:+17319895111">(731) 989-5111</a></li>
+        <li>Toll free: <a href="tel:+18003726013">(800) 372-6013</a></li>
+        <li>Relay users: dial 711</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Help with this website</h2>
+      <ul>
+        <li><a href="accessibility.html">Accessibility statement</a></li>
+        <li><a href="accessibility.html#feedback">Report a problem using this site</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap"><p class="footer-legal">Demonstration content adapted from swhra.org for evaluation only. Program details must be confirmed with SWHRA before publication.</p></div>
+</footer>
+<script>window.SITE_INDEX = [{"t": "Help paying your energy bill (LIHEAP)", "u": "energy-assistance.html", "k": "energy electric gas utility bill heat heating cooling liheap crisis disconnection"}, {"t": "County offices and phone numbers", "u": "energy-assistance.html#offices", "k": "office location address phone county chester decatur hardeman hardin haywood henderson madison mcnairy"}, {"t": "Apply for Tech Helps", "u": "tech-helps-application.html", "k": "tablet computer internet online technology senior tech helps application"}, {"t": "Accessibility statement", "u": "accessibility.html", "k": "accessibility screen reader disability ada problem report help"}, {"t": "Head Start (full build)", "u": "demo-note.html", "k": "head start child children preschool early learning school"}, {"t": "Transportation (full build)", "u": "demo-note.html", "k": "ride bus transportation trip appointment fares"}, {"t": "Meals on Wheels (full build)", "u": "demo-note.html", "k": "meals food senior nutrition meals on wheels"}, {"t": "Employment (full build)", "u": "demo-note.html", "k": "job jobs employment career work apply hiring"}, {"t": "Weatherization and home repair (full build)", "u": "demo-note.html", "k": "repair home house weatherization roof furnace"}, {"t": "Probation services (full build)", "u": "demo-note.html", "k": "probation court"}];</script>
+<script src="site.js"></script>
+</body>
+</html>
