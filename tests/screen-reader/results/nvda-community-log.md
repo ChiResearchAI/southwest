@@ -2,153 +2,159 @@
 
 Page: http://localhost:8765/community/tech-helps-application.html
 
-- Windows: Microsoft Windows [Version 10.0.26100.34034]
-- Chrome: ERROR: Command failed: reg query "HKCU\Software\Google\Chrome\BLBeacon" /v version
-- NVDA: portable copy installed by Guidepup (see NVDA's About dialog for the exact version)
+- Windows: Microsoft Windows Server 2025 Datacenter (Microsoft Windows [Version 10.0.26100.34034])
+- Chrome: 159.0.8154.59
+- NVDA: 2026.3.2 (C:\Users\runneradmin\AppData\Local\guidepup\nvda\all\0.2.1-2026.3.2\extracted\nvda.exe)
 - Guidepup: 0.41.0
-- Started: Saturday, December 19, 2026 at 7:20:47 AM EST
-- Finished: Saturday, December 19, 2026 at 7:24:10 AM EST
+- Started: Saturday, December 19, 2026 at 8:07:32 AM EST
+- Finished: Saturday, December 19, 2026 at 8:10:54 AM EST
 
-Phrases below are NVDA's spoken output exactly as logged by Guidepup, separated by " | ". Pass/fail is left for a human to mark against each check.
+Phrases below are NVDA's spoken output exactly as logged by Guidepup, separated by " | ". "Focus probe" is the element Chrome reports as focused after each input, read through Chrome's debugging port; it is not speech. Pass/fail is left for a human to mark against each check.
 
 ## Step 0: Setup: open the page in a new Chrome window with NVDA running
 
 Check: 
 
-- **(open page, wait 6s, no input)** (Saturday, December 19, 2026 at 7:20:59 AM EST): _(nothing spoken)_
-- **F5 (refresh, wait 5s)** (Saturday, December 19, 2026 at 7:21:06 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
+- **(open page, wait 6s, no input)** (Saturday, December 19, 2026 at 8:07:44 AM EST): _(nothing spoken)_ — focus probe: `body | url hash: (none)`
+- **F5 (refresh, wait 5s)** (Saturday, December 19, 2026 at 8:07:51 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo), document" — focus probe: `body | url hash: (none)`
 
-## Step 1: Go to top of page, press Tab once
+## Step 1: Go to top of page (Control + Home)
 
 Check: Hear "Skip to main content, link"
 
-- **Control + Home (top of page)** (Saturday, December 19, 2026 at 7:21:08 AM EST): "same page, link, Skip to main content"
-- **Tab** (Saturday, December 19, 2026 at 7:21:10 AM EST): "Quick help, complementary landmark, (800) 372-6013, link"
+- **Control + Home (top of page)** (Saturday, December 19, 2026 at 8:07:53 AM EST): "same page, link, Skip to main content" — focus probe: `body | url hash: (none)`
 
 ## Step 2: Enter on skip link, then Down Arrow (browse mode)
 
-Check: Hear heading "Apply for Tech Helps"
+Check: Focus moves to main; hear heading "Apply for Tech Helps"
 
-- **Enter** (Saturday, December 19, 2026 at 7:21:12 AM EST): ""
-- **Down Arrow** (Saturday, December 19, 2026 at 7:21:15 AM EST): "link, Accessibility"
-- **Down Arrow** (Saturday, December 19, 2026 at 7:21:17 AM EST): "banner landmark, link, Southwest Human"
-- **Down Arrow** (Saturday, December 19, 2026 at 7:21:19 AM EST): "link, Resource Agency"
+- **Enter (on skip link)** (Saturday, December 19, 2026 at 8:07:55 AM EST): "main landmark, Breadcrumb, navigation landmark, list, with 3 items, Home, link, slash, Services, link, current page, slash Tech Helps application, out of list, Apply for Tech Helps, heading, level 1, Tech Helps connects participants with technology and training. This application takes about 10 minutes. You can also apply by phone at, (800) 372-6013, link, dot, How we protect your information, heading, level 2, We ask only what the program needs. Your answers are sent securely, stored encrypted, and seen only by staff who process your application. Questions about race and gender are used for funder reporting and never affect whether you qualify., section, grouping, About you, First name (required), First name (required), edit, required, , Last name (required), Last name (required), edit, required, , Date of birth (required), For example, 03 slash 15 slash 1950, Date of birth (required), edit, required, For example, 03 slash 15 slash 1950, , grouping, required, Where do you live? (required), In my own home (homebound), radio button, not checked, Nursing facility, radio button, not checked, Assisted living, radio button, not checked, I will attend a community classroom, radio button, not checked, out of grouping, out of grouping, grouping, How to reach you, Street address (required), Street address (required), edit, required, , City (required), City (required), edit, required, , County (required), County (required), combo box, collapsed, required, Choose your county, Phone number (required), Phone number (required), edit, required, , Email address (optional), Email address (optional), edit, , Emergency contact's name (required), Emergency contact's name (required), edit, required, , Emergency contact's phone number (required), Emergency contact's phone number (required), edit, required, , out of grouping, grouping, Your household, How many people live in your household? (required), Count yourself and everyone who lives with you., How many people live in your household? (required), spin button, required, editable, Count yourself and everyone who lives with you., , grouping, required, Demo ranges. SWHRA's eligibility table by household size would be shown here., What is your household's total yearly income? (required), Demo ranges. SWHRA's eligibility table by household size would be shown here., Under $18,226, radio button, not checked, $18,226 to $28,140, radio button, not checked, $28,141 to $36,800, radio button, not checked, $36,801 to $54,999, radio button, not checked, $55,000 or more, radio button, not checked, out of grouping, grouping, required, Do you have internet access at home? (required), Yes, radio button, not checked, No, radio button, not checked, out of grouping, out of grouping, grouping, For funder reporting, grouping, required, Do you have a disability? (required), Yes, radio button, not checked, No, radio button, not checked, I prefer not to say, radio button, not checked, out of grouping, grouping, required, Race (required), White, radio button, not checked, Black or African American, radio button, not checked, American Indian or Alaska Native, radio button, not checked, Asian, radio button, not checked, Native Hawaiian or Other Pacific Islander, radio button, not checked, More than one race, radio button, not checked, I prefer not to say, radio button, not checked, out of grouping, grouping, required, Gender (required), Female, radio button, not checked, Male, radio button, not checked, I prefer to self-describe, radio button, not checked, I prefer not to say, radio button, not checked, out of grouping, grouping, required, How did you hear about Tech Helps? (required), TV, radio or newspaper, radio button, not checked, Social media, radio button, not checked, A friend, radio button, not checked, The SWHRA website, radio button, not checked, Other, radio button, not checked, out of grouping, out of grouping, grouping, Signature, , I certify that the information in this application is correct. (required), check box, not checked, required, I certify that the information in this application is correct. (required), Type your full name as your signature (required), Type your full name as your signature (required), edit, required, , out of grouping, Submit application" — focus probe: `main#main | url hash: #main`
+- **Down Arrow** (Saturday, December 19, 2026 at 8:07:57 AM EST): "out of section, Breadcrumb, navigation landmark, list, with 3 items, slash, link, Services" — focus probe: `main#main | url hash: #main`
+- **Down Arrow** (Saturday, December 19, 2026 at 8:07:59 AM EST): "current page, slash Tech Helps application" — focus probe: `main#main | url hash: #main`
+- **Down Arrow** (Saturday, December 19, 2026 at 8:08:00 AM EST): "out of list, heading, level 1, Apply for Tech Helps" — focus probe: `main#main | url hash: #main`
 
 ## Step 3: NVDA + F7 (Elements List), choose Headings
 
 Check: Headings listed in sensible order
 
-- **NVDA + F7** (Saturday, December 19, 2026 at 7:21:21 AM EST): "Elements List, dialog"
-- **Alt + H (Headings type)** (Saturday, December 19, 2026 at 7:21:22 AM EST): "Type:, grouping"
-- **Tab (to the list)** (Saturday, December 19, 2026 at 7:21:24 AM EST): "tree view"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 7:21:26 AM EST): "level 1, How we protect your information, 1 of 5"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 7:21:28 AM EST): "Southwest Human Resource Agency, 2 of 5, level 1"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 7:21:30 AM EST): "Contact, 3 of 5, level 1"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 7:21:31 AM EST): "More from SWHRA, 4 of 5, level 1"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 7:21:33 AM EST): "Help with this website, 5 of 5, level 1"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 7:21:36 AM EST): ""
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 7:21:40 AM EST): ""
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 7:21:43 AM EST): ""
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 7:21:47 AM EST): ""
-- **Escape (close Elements List)** (Saturday, December 19, 2026 at 7:21:50 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, window"
+- **NVDA + F7** (Saturday, December 19, 2026 at 8:08:02 AM EST): "Elements List, dialog" — focus probe: `main#main | url hash: #main`
+- **Alt + H (Headings type)** (Saturday, December 19, 2026 at 8:08:04 AM EST): "Type:, grouping" — focus probe: `main#main | url hash: #main`
+- **Tab (to the list)** (Saturday, December 19, 2026 at 8:08:06 AM EST): "tree view" — focus probe: `main#main | url hash: #main`
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 8:08:07 AM EST): "level 1, How we protect your information, 1 of 5" — focus probe: `main#main | url hash: #main`
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 8:08:09 AM EST): "Southwest Human Resource Agency, 2 of 5, level 1" — focus probe: `main#main | url hash: #main`
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 8:08:11 AM EST): "Contact, 3 of 5, level 1" — focus probe: `main#main | url hash: #main`
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 8:08:13 AM EST): "More from SWHRA, 4 of 5, level 1" — focus probe: `main#main | url hash: #main`
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 8:08:15 AM EST): "Help with this website, 5 of 5, level 1" — focus probe: `main#main | url hash: #main`
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 8:08:17 AM EST): "" — focus probe: `main#main | url hash: #main`
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 8:08:21 AM EST): "" — focus probe: `main#main | url hash: #main`
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 8:08:25 AM EST): "" — focus probe: `main#main | url hash: #main`
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 8:08:29 AM EST): "" — focus probe: `main#main | url hash: #main`
+- **Escape (close Elements List)** (Saturday, December 19, 2026 at 8:08:31 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, window" — focus probe: `main#main | url hash: #main`
 
 ## Step 3b: Cross-check: H (next heading) from top of page
 
 Check: Heading order
 
-- **Control + Home (top of page)** (Saturday, December 19, 2026 at 7:21:52 AM EST): "same page, link, Skip to main content"
-- **H** (Saturday, December 19, 2026 at 7:21:54 AM EST): "main landmark, Apply for Tech Helps, heading, level 1"
-- **H** (Saturday, December 19, 2026 at 7:21:55 AM EST): "How we protect your information, heading, level 2"
-- **H** (Saturday, December 19, 2026 at 7:21:57 AM EST): "content info landmark, Southwest Human Resource Agency, heading, level 2"
-- **H** (Saturday, December 19, 2026 at 7:21:59 AM EST): "Contact, heading, level 2"
-- **H** (Saturday, December 19, 2026 at 7:22:01 AM EST): "More from SWHRA, heading, level 2"
-- **H** (Saturday, December 19, 2026 at 7:22:02 AM EST): "Help with this website, heading, level 2"
-- **H** (Saturday, December 19, 2026 at 7:22:04 AM EST): "no next heading"
-- **H** (Saturday, December 19, 2026 at 7:22:06 AM EST): "no next heading"
-- **H** (Saturday, December 19, 2026 at 7:22:08 AM EST): "no next heading"
+- **Control + Home (top of page)** (Saturday, December 19, 2026 at 8:08:33 AM EST): "visited, same page, link, Skip to main content" — focus probe: `main#main | url hash: #main`
+- **H** (Saturday, December 19, 2026 at 8:08:35 AM EST): "main landmark, Apply for Tech Helps, heading, level 1" — focus probe: `main#main | url hash: #main`
+- **H** (Saturday, December 19, 2026 at 8:08:37 AM EST): "How we protect your information, heading, level 2" — focus probe: `main#main | url hash: #main`
+- **H** (Saturday, December 19, 2026 at 8:08:39 AM EST): "content info landmark, Southwest Human Resource Agency, heading, level 2" — focus probe: `main#main | url hash: #main`
+- **H** (Saturday, December 19, 2026 at 8:08:40 AM EST): "Contact, heading, level 2" — focus probe: `main#main | url hash: #main`
+- **H** (Saturday, December 19, 2026 at 8:08:42 AM EST): "More from SWHRA, heading, level 2" — focus probe: `main#main | url hash: #main`
+- **H** (Saturday, December 19, 2026 at 8:08:44 AM EST): "Help with this website, heading, level 2" — focus probe: `main#main | url hash: #main`
+- **H** (Saturday, December 19, 2026 at 8:08:46 AM EST): "no next heading" — focus probe: `main#main | url hash: #main`
+- **H** (Saturday, December 19, 2026 at 8:08:47 AM EST): "no next heading" — focus probe: `main#main | url hash: #main`
+- **H** (Saturday, December 19, 2026 at 8:08:49 AM EST): "no next heading" — focus probe: `main#main | url hash: #main`
 
 ## Step 4: Refresh (nothing filled), then Tab to the first text field
 
 Check: Hear field label and "required"
 
-- **F5 (refresh, wait 5s)** (Saturday, December 19, 2026 at 7:22:15 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
-- **Tab** (Saturday, December 19, 2026 at 7:22:17 AM EST): "list, with 2 items, Accessibility statement, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:19 AM EST): "Report a problem using this site, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:20 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, region"
-- **Tab** (Saturday, December 19, 2026 at 7:22:22 AM EST): "tool bar"
-- **Tab** (Saturday, December 19, 2026 at 7:22:24 AM EST): "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash community slash tech-helps-application dot html"
-- **Tab** (Saturday, December 19, 2026 at 7:22:26 AM EST): "Bookmark this tab, button"
-- **Tab** (Saturday, December 19, 2026 at 7:22:28 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
-- **Tab** (Saturday, December 19, 2026 at 7:22:29 AM EST): "Quick help, complementary landmark, (800) 372-6013, link"
+- **F5 (refresh, wait 5s)** (Saturday, December 19, 2026 at 8:08:56 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo), document" — focus probe: `body | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:08:58 AM EST): "list, with 2 items, Accessibility statement, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:00 AM EST): "Report a problem using this site, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:02 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, region" — focus probe: `body | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:03 AM EST): "tool bar" — focus probe: `body | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:05 AM EST): "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash community slash tech-helps-application dot html number main" — focus probe: `body | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:07 AM EST): "Bookmark this tab, button" — focus probe: `body | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:09 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo), document" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:11 AM EST): "Quick help, complementary landmark, (800) 372-6013, link" — focus probe: `a | url hash: #main`
 
 ## Step 5: Keep tabbing through radio-button questions
 
 Check: Each group's question read with first choice
 
-- **Tab** (Saturday, December 19, 2026 at 7:22:31 AM EST): "Accessibility, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:33 AM EST): "banner landmark, Southwest Human Resource Agency, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:35 AM EST): "Main, navigation landmark, list, with 6 items, About, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:37 AM EST): "Services, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:39 AM EST): "Locations, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:41 AM EST): "Employment, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:42 AM EST): "News and events, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:44 AM EST): "Contact us, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:46 AM EST): "main landmark, Breadcrumb, navigation landmark, list, with 3 items, Home, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:48 AM EST): "Services, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:50 AM EST): "(800) 372-6013, link"
-- **Tab** (Saturday, December 19, 2026 at 7:22:52 AM EST): "form landmark"
-- **Tab** (Saturday, December 19, 2026 at 7:22:53 AM EST): "Last name (required), edit, required, blank"
-- **Tab** (Saturday, December 19, 2026 at 7:22:55 AM EST): "Date of birth (required), edit, required, For example, 03 slash 15 slash 1950, blank"
-- **Tab** (Saturday, December 19, 2026 at 7:22:57 AM EST): "Where do you live? (required), grouping, required"
-- **Tab** (Saturday, December 19, 2026 at 7:22:59 AM EST): "How to reach you, grouping"
-- **Tab** (Saturday, December 19, 2026 at 7:23:01 AM EST): "City (required), edit, required, blank"
-- **Tab** (Saturday, December 19, 2026 at 7:23:03 AM EST): "County (required), combo box, Choose your county, collapsed, required"
-- **Tab** (Saturday, December 19, 2026 at 7:23:04 AM EST): "Phone number (required), edit, required, blank"
-- **Tab** (Saturday, December 19, 2026 at 7:23:06 AM EST): "Email address (optional), edit, blank"
-- **Tab** (Saturday, December 19, 2026 at 7:23:08 AM EST): "Emergency contact's name (required), edit, required, blank"
-- **Tab** (Saturday, December 19, 2026 at 7:23:10 AM EST): "Emergency contact's phone number (required), edit, required, blank"
-- **Tab** (Saturday, December 19, 2026 at 7:23:12 AM EST): "Your household, grouping"
-- **Tab** (Saturday, December 19, 2026 at 7:23:14 AM EST): "What is your household's total yearly income? (required), grouping, required, Demo ranges. SWHRA's eligibility table by household size would be shown here."
-- **Tab** (Saturday, December 19, 2026 at 7:23:15 AM EST): "Do you have internet access at home? (required), grouping, required"
-- **Tab** (Saturday, December 19, 2026 at 7:23:17 AM EST): "For funder reporting, grouping"
-- **Tab** (Saturday, December 19, 2026 at 7:23:19 AM EST): "Race (required), grouping, required"
-- **Tab** (Saturday, December 19, 2026 at 7:23:21 AM EST): "Gender (required), grouping, required"
-- **Tab** (Saturday, December 19, 2026 at 7:23:23 AM EST): "How did you hear about Tech Helps? (required), grouping, required"
-- **Tab** (Saturday, December 19, 2026 at 7:23:25 AM EST): "Signature, grouping, I certify that the information in this application is correct. (required), check box, not checked, required"
-- **Tab** (Saturday, December 19, 2026 at 7:23:26 AM EST): "Type your full name as your signature (required), edit, required, blank"
-- **Tab** (Saturday, December 19, 2026 at 7:23:28 AM EST): "Submit application, button"
+- **Tab** (Saturday, December 19, 2026 at 8:09:12 AM EST): "Accessibility, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:14 AM EST): "banner landmark, Southwest Human Resource Agency, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:16 AM EST): "Main, navigation landmark, list, with 6 items, About, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:18 AM EST): "Services, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:20 AM EST): "Locations, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:21 AM EST): "Employment, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:23 AM EST): "News and events, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:25 AM EST): "Contact us, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:27 AM EST): "main landmark, Breadcrumb, navigation landmark, list, with 3 items, Home, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:29 AM EST): "Services, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:30 AM EST): "(800) 372-6013, link" — focus probe: `a | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:32 AM EST): "form landmark" — focus probe: `input#fname | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:34 AM EST): "Last name (required), edit, required, blank" — focus probe: `input#lname | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:36 AM EST): "Date of birth (required), edit, required, For example, 03 slash 15 slash 1950, blank" — focus probe: `input#dob | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:38 AM EST): "Where do you live? (required), grouping, required" — focus probe: `input#setting-0 | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:40 AM EST): "How to reach you, grouping" — focus probe: `input#street | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:41 AM EST): "City (required), edit, required, blank" — focus probe: `input#city | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:43 AM EST): "County (required), combo box, Choose your county, collapsed, required" — focus probe: `select#county | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:45 AM EST): "Phone number (required), edit, required, blank" — focus probe: `input#phone | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:47 AM EST): "Email address (optional), edit, blank" — focus probe: `input#email | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:49 AM EST): "Emergency contact's name (required), edit, required, blank" — focus probe: `input#ecname | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:50 AM EST): "Emergency contact's phone number (required), edit, required, blank" — focus probe: `input#ecphone | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:52 AM EST): "Your household, grouping" — focus probe: `input#hh | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:54 AM EST): "What is your household's total yearly income? (required), grouping, required, Demo ranges. SWHRA's eligibility table by household size would be shown here." — focus probe: `input#income-0 | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:56 AM EST): "Do you have internet access at home? (required), grouping, required" — focus probe: `input#internet-0 | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:58 AM EST): "For funder reporting, grouping" — focus probe: `input#disabled-0 | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:09:59 AM EST): "Race (required), grouping, required" — focus probe: `input#race-0 | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:10:01 AM EST): "Gender (required), grouping, required" — focus probe: `input#gender-0 | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:10:03 AM EST): "How did you hear about Tech Helps? (required), grouping, required" — focus probe: `input#heard-0 | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:10:05 AM EST): "Signature, grouping, I certify that the information in this application is correct. (required), check box, not checked, required" — focus probe: `input#certify | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:10:07 AM EST): "Type your full name as your signature (required), edit, required, blank" — focus probe: `input#sig | url hash: #main`
+- **Tab** (Saturday, December 19, 2026 at 8:10:08 AM EST): "Submit application, button" — focus probe: `button | url hash: #main`
 
 ## Step 6: On Submit (nothing filled), press Enter
 
 Check: Focus jumps to "There is a problem with your application"
 
-- **Enter** (Saturday, December 19, 2026 at 7:23:30 AM EST): "There is a problem with your application, heading, level 2, list, bullet, Enter your answer for: First name, same page, link, bullet, Enter your answer for: Last name, same page, link, bullet, Enter your answer for: Date of birth, same page, link, bullet, Choose an answer for: Where do you live?, same page, link, bullet, Enter your answer for: Street address, same page, link, bullet, Enter your answer for: City, same page, link, bullet, Enter your answer for: County, same page, link, bullet, Enter your answer for: Phone number, same page, link, bullet, Enter your answer for: Emergency contact's name, same page, link, bullet, Enter your answer for: Emergency contact's phone number, same page, link, bullet, Enter your answer for: How many people live in your household?, same page, link, bullet, Choose an answer for: What is your household's total yearly income?, same page, link, bullet, Choose an answer for: Do you have internet access at home?, same page, link, bullet, Choose an answer for: Do you have a disability?, same page, link, bullet, Choose an answer for: Race, same page, link, bullet, Choose an answer for: Gender, same page, link, bullet, Choose an answer for: How did you hear about Tech Helps?, same page, link, bullet, Check the box to certify your application, same page, link, bullet, Enter your answer for: Type your full name as your signature"
-- **(wait 2s, no input)** (Saturday, December 19, 2026 at 7:23:34 AM EST): _(nothing spoken)_
+- **Enter** (Saturday, December 19, 2026 at 8:10:10 AM EST): "There is a problem with your application, heading, level 2, list, bullet, Enter your answer for: First name, same page, link, bullet, Enter your answer for: Last name, same page, link, bullet, Enter your answer for: Date of birth, same page, link, bullet, Choose an answer for: Where do you live?, same page, link, bullet, Enter your answer for: Street address, same page, link, bullet, Enter your answer for: City, same page, link, bullet, Enter your answer for: County, same page, link, bullet, Enter your answer for: Phone number, same page, link, bullet, Enter your answer for: Emergency contact's name, same page, link, bullet, Enter your answer for: Emergency contact's phone number, same page, link, bullet, Enter your answer for: How many people live in your household?, same page, link, bullet, Choose an answer for: What is your household's total yearly income?, same page, link, bullet, Choose an answer for: Do you have internet access at home?, same page, link, bullet, Choose an answer for: Do you have a disability?, same page, link, bullet, Choose an answer for: Race, same page, link, bullet, Choose an answer for: Gender, same page, link, bullet, Choose an answer for: How did you hear about Tech Helps?, same page, link, bullet, Check the box to certify your application, same page, link, bullet, Enter your answer for: Type your full name as your signature" — focus probe: `div#error-summary | url hash: #main`
+- **(wait 2s, no input)** (Saturday, December 19, 2026 at 8:10:14 AM EST): _(nothing spoken)_ — focus probe: `div#error-summary | url hash: #main`
 
 ## Step 7: Down Arrow (browse mode) through error list
 
 Check: Each error read as a link naming the field
 
-- **Down Arrow** (Saturday, December 19, 2026 at 7:23:36 AM EST): "bullet, same page, link, Enter your answer for: First name"
-- **Down Arrow** (Saturday, December 19, 2026 at 7:23:37 AM EST): "bullet, same page, link, Enter your answer for: Last name"
-- **Down Arrow** (Saturday, December 19, 2026 at 7:23:39 AM EST): "bullet, same page, link, Enter your answer for: Date of birth"
-- **Down Arrow** (Saturday, December 19, 2026 at 7:23:41 AM EST): "bullet, same page, link, Choose an answer for: Where do you live?"
-- **Down Arrow** (Saturday, December 19, 2026 at 7:23:43 AM EST): "bullet, same page, link, Enter your answer for: Street address"
-- **Down Arrow** (Saturday, December 19, 2026 at 7:23:44 AM EST): "bullet, same page, link, Enter your answer for: City"
+- **Down Arrow** (Saturday, December 19, 2026 at 8:10:16 AM EST): "bullet, same page, link, Enter your answer for: First name" — focus probe: `div#error-summary | url hash: #main`
+- **Down Arrow** (Saturday, December 19, 2026 at 8:10:17 AM EST): "bullet, same page, link, Enter your answer for: Last name" — focus probe: `div#error-summary | url hash: #main`
+- **Down Arrow** (Saturday, December 19, 2026 at 8:10:19 AM EST): "bullet, same page, link, Enter your answer for: Date of birth" — focus probe: `div#error-summary | url hash: #main`
+- **Down Arrow** (Saturday, December 19, 2026 at 8:10:21 AM EST): "bullet, same page, link, Choose an answer for: Where do you live?" — focus probe: `div#error-summary | url hash: #main`
+- **Down Arrow** (Saturday, December 19, 2026 at 8:10:23 AM EST): "bullet, same page, link, Enter your answer for: Street address" — focus probe: `div#error-summary | url hash: #main`
+- **Down Arrow** (Saturday, December 19, 2026 at 8:10:24 AM EST): "bullet, same page, link, Enter your answer for: City" — focus probe: `div#error-summary | url hash: #main`
 
 ## Step 8: Enter on first error link
 
 Check: Focus moves to field; error message read
 
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 7:23:46 AM EST): "bullet, same page, link, Enter your answer for: Street address"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 7:23:48 AM EST): "bullet, same page, link, Choose an answer for: Where do you live?"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 7:23:50 AM EST): "bullet, same page, link, Enter your answer for: Date of birth"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 7:23:51 AM EST): "bullet, same page, link, Enter your answer for: Last name"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 7:23:53 AM EST): "bullet, same page, link, Enter your answer for: First name"
-- **Enter on link** (Saturday, December 19, 2026 at 7:23:56 AM EST): ""
-- **(wait 1s, no input)** (Saturday, December 19, 2026 at 7:23:59 AM EST): _(nothing spoken)_
-- **NVDA + Tab (report current focus)** (Saturday, December 19, 2026 at 7:24:01 AM EST): "There is a problem with your application, section, focused"
-- **(wait 2s, no input)** (Saturday, December 19, 2026 at 7:24:05 AM EST): _(nothing spoken)_
-- **Down Arrow** (Saturday, December 19, 2026 at 7:24:07 AM EST): "bullet, same page, link, Enter your answer for: Last name"
-- **Down Arrow** (Saturday, December 19, 2026 at 7:24:08 AM EST): "bullet, same page, link, Enter your answer for: Date of birth"
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 8:10:26 AM EST): "bullet, same page, link, Enter your answer for: Street address" — focus probe: `div#error-summary | url hash: #main`
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 8:10:28 AM EST): "bullet, same page, link, Choose an answer for: Where do you live?" — focus probe: `div#error-summary | url hash: #main`
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 8:10:30 AM EST): "bullet, same page, link, Enter your answer for: Date of birth" — focus probe: `div#error-summary | url hash: #main`
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 8:10:31 AM EST): "bullet, same page, link, Enter your answer for: Last name" — focus probe: `div#error-summary | url hash: #main`
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 8:10:33 AM EST): "bullet, same page, link, Enter your answer for: First name" — focus probe: `div#error-summary | url hash: #main`
+- **Enter on link** (Saturday, December 19, 2026 at 8:10:36 AM EST): "" — focus probe: `div#error-summary | url hash: #main`
+- **(wait 1s, no input)** (Saturday, December 19, 2026 at 8:10:39 AM EST): _(nothing spoken)_ — focus probe: `div#error-summary | url hash: #main`
+- **NVDA + Tab (report current focus)** (Saturday, December 19, 2026 at 8:10:41 AM EST): "There is a problem with your application, section, focused" — focus probe: `div#error-summary | url hash: #main`
+
+## Step 8b: Same check by mouse click on the first error link (no NVDA key handling)
+
+Check: Focus moves to First name field
+
+- **Escape (browse mode)** (Saturday, December 19, 2026 at 8:10:44 AM EST): "" — focus probe: `div#error-summary | url hash: #main`
+- **Click first error link via Chrome** (Saturday, December 19, 2026 at 8:10:46 AM EST): _(nothing spoken)_ — focus probe: `input#fname | url hash: #fname`
+- **(wait 2s, no input)** (Saturday, December 19, 2026 at 8:10:49 AM EST): _(nothing spoken)_ — focus probe: `input#fname | url hash: #fname`
+- **Down Arrow** (Saturday, December 19, 2026 at 8:10:51 AM EST): "blank" — focus probe: `input#fname | url hash: #fname`
+- **Down Arrow** (Saturday, December 19, 2026 at 8:10:53 AM EST): "blank" — focus probe: `input#fname | url hash: #fname`
 

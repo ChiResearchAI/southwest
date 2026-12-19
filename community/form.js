@@ -21,9 +21,18 @@
     var li = document.createElement('li');
     var a = document.createElement('a');
     a.href = '#' + focusId; a.textContent = msg;
-    a.addEventListener('click', function (e) { e.preventDefault(); var t = document.getElementById(focusId); t.focus(); t.scrollIntoView({block: 'center'}); });
+    // A real same-page link: it still works if a screen reader activates it
+    // without a click event, and the hashchange handler below moves focus.
+    a.addEventListener('click', function () { setTimeout(function () { focusField(focusId); }, 0); });
     li.appendChild(a); list.appendChild(li);
   }
+  function focusField(id) {
+    var t = document.getElementById(id);
+    if (!t || !form.contains(t)) return;
+    t.focus();
+    t.scrollIntoView({block: 'center'});
+  }
+  window.addEventListener('hashchange', function () { focusField(decodeURIComponent(location.hash.slice(1))); });
   function clear() {
     list.innerHTML = '';
     form.querySelectorAll('.error-text').forEach(function (e) { e.hidden = true; e.textContent = ''; });
