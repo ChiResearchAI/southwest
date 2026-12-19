@@ -6,8 +6,8 @@ Page: http://localhost:8765/civic/tech-helps-application.html
 - Chrome: ERROR: Command failed: reg query "HKCU\Software\Google\Chrome\BLBeacon" /v version
 - NVDA: portable copy installed by Guidepup (see NVDA's About dialog for the exact version)
 - Guidepup: 0.41.0
-- Started: Saturday, December 19, 2026 at 6:09:45 AM EST
-- Finished: Saturday, December 19, 2026 at 6:13:27 AM EST
+- Started: Saturday, December 19, 2026 at 6:15:19 AM EST
+- Finished: Saturday, December 19, 2026 at 6:18:45 AM EST
 
 Phrases below are NVDA's spoken output exactly as logged by Guidepup, separated by " | ". Pass/fail is left for a human to mark against each check.
 
@@ -15,148 +15,148 @@ Phrases below are NVDA's spoken output exactly as logged by Guidepup, separated 
 
 Check: 
 
-- **(open page, wait 6s, no input)** (Saturday, December 19, 2026 at 6:09:57 AM EST): _(nothing spoken)_
-- **F5 (refresh, wait 5s)** (Saturday, December 19, 2026 at 6:10:06 AM EST): ""
+- **(open page, wait 6s, no input)** (Saturday, December 19, 2026 at 6:15:31 AM EST): _(nothing spoken)_
+- **F5 (refresh, wait 5s)** (Saturday, December 19, 2026 at 6:15:39 AM EST): "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, window"
 
 ## Step 1: Press Tab once
 
 Check: Hear "Skip to main content, link"
 
-- **Tab** (Saturday, December 19, 2026 at 6:10:09 AM EST): "Sign in, button"
+- **Tab** (Saturday, December 19, 2026 at 6:15:40 AM EST): "banner landmark, Southwest Human Resource Agency, Helping West Tennessee families, link"
 
 ## Step 2: Enter on skip link, then Down Arrow (browse mode)
 
 Check: Hear heading "Apply for Tech Helps"
 
-- **Enter** (Saturday, December 19, 2026 at 6:10:11 AM EST): "Sign in - Google Accounts, document"
-- **Down Arrow** (Saturday, December 19, 2026 at 6:10:13 AM EST): "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region"
-- **Down Arrow** (Saturday, December 19, 2026 at 6:10:16 AM EST): ""
-- **Down Arrow** (Saturday, December 19, 2026 at 6:10:20 AM EST): ""
+- **Enter** (Saturday, December 19, 2026 at 6:15:43 AM EST): "Home Southwest Human Resource Agency (demo), document"
+- **Down Arrow** (Saturday, December 19, 2026 at 6:15:44 AM EST): "Demonstration notice, complementary landmark, Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official"
+- **Down Arrow** (Saturday, December 19, 2026 at 6:15:46 AM EST): "SWHRA website; it sends no data."
+- **Down Arrow** (Saturday, December 19, 2026 at 6:15:48 AM EST): "banner landmark, visited, same page, link, Southwest Human Resource Agency"
 
 ## Step 3: NVDA + F7 (Elements List), choose Headings
 
 Check: Headings listed in sensible order
 
-- **NVDA + F7** (Saturday, December 19, 2026 at 6:10:23 AM EST): ""
-- **Alt + H (Headings type)** (Saturday, December 19, 2026 at 6:10:27 AM EST): ""
-- **Tab (to the list)** (Saturday, December 19, 2026 at 6:10:30 AM EST): "Sign in - Google Accounts, document"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:10:32 AM EST): "Not your computer? Use Guest mode to sign in privately., link, Learn more about using Guest mode"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:10:34 AM EST): "link, (external, opens in a new window)"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:10:36 AM EST): "button, Next"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:10:37 AM EST): "menu button, collapsed, sub Menu, Create account"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:10:39 AM EST): "content info landmark, Change language English (United States), combo box, collapsed, opens list, English (United States)"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:10:41 AM EST): "list, with 3 items, link, Open Google Account Help Center (external, opens in a new window)"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:10:43 AM EST): "link, Privacy Policy (external, opens in a new window)"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:10:44 AM EST): "link, Google Terms of Service (external, opens in a new window)"
-- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:10:46 AM EST): "out of list, frame, https: slash slash accounts dot youtube dot com slash accounts slash Check Connection pmpo equals https percent 3A percent 2F percent 2Faccounts dot google dot com and v equals 18277"
-- **Escape (close Elements List)** (Saturday, December 19, 2026 at 6:10:49 AM EST): ""
+- **NVDA + F7** (Saturday, December 19, 2026 at 6:15:50 AM EST): "Elements List, dialog"
+- **Alt + H (Headings type)** (Saturday, December 19, 2026 at 6:15:52 AM EST): "Type:, grouping"
+- **Tab (to the list)** (Saturday, December 19, 2026 at 6:15:54 AM EST): "tree view"
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:15:55 AM EST): "level 1, Energy bill help is open now, 1 of 10"
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:15:57 AM EST): "What do you need help with?, 2 of 10, level 1"
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:15:59 AM EST): "What we do together, 3 of 10, level 1"
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:16:01 AM EST): "Our mission, 4 of 10, level 1"
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:16:02 AM EST): "Where we serve, 5 of 10, level 1"
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:16:04 AM EST): "Find your county office, 6 of 10, level 1"
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:16:06 AM EST): "Southwest Human Resource Agency, 7 of 10, level 1"
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:16:08 AM EST): "Contact, 8 of 10, level 1"
+- **Down Arrow (next heading in list)** (Saturday, December 19, 2026 at 6:16:09 AM EST): "More from SWHRA, 9 of 10, level 1"
+- **Escape (close Elements List)** (Saturday, December 19, 2026 at 6:16:11 AM EST): "Home Southwest Human Resource Agency (demo) - Google Chrome, window"
 
 ## Step 3b: Cross-check: H (next heading) from top of page
 
 Check: Heading order
 
-- **Control + Home (top of page)** (Saturday, December 19, 2026 at 6:10:52 AM EST): "out of frame, main landmark, heading, level 1, Sign in to Chrome"
-- **H** (Saturday, December 19, 2026 at 6:10:53 AM EST): "no next heading"
-- **H** (Saturday, December 19, 2026 at 6:10:55 AM EST): "no next heading"
-- **H** (Saturday, December 19, 2026 at 6:10:57 AM EST): "no next heading"
-- **H** (Saturday, December 19, 2026 at 6:10:59 AM EST): "no next heading"
-- **H** (Saturday, December 19, 2026 at 6:11:00 AM EST): "no next heading"
-- **H** (Saturday, December 19, 2026 at 6:11:02 AM EST): "no next heading"
-- **H** (Saturday, December 19, 2026 at 6:11:04 AM EST): "no next heading"
-- **H** (Saturday, December 19, 2026 at 6:11:06 AM EST): "no next heading"
-- **H** (Saturday, December 19, 2026 at 6:11:07 AM EST): "no next heading"
+- **Control + Home (top of page)** (Saturday, December 19, 2026 at 6:16:13 AM EST): "same page, link, Skip to main content"
+- **H** (Saturday, December 19, 2026 at 6:16:15 AM EST): "main landmark, Help for families, seniors and neighbors in West Tennessee, region, Help for families, seniors and neighbors in West Tennessee, heading, level 1"
+- **H** (Saturday, December 19, 2026 at 6:16:17 AM EST): "Energy bill help is open now, region, Energy bill help is open now, heading, level 2"
+- **H** (Saturday, December 19, 2026 at 6:16:18 AM EST): "What do you need help with?, region, What do you need help with?, heading, level 2"
+- **H** (Saturday, December 19, 2026 at 6:16:20 AM EST): "What we do together, region, What we do together, heading, level 2"
+- **H** (Saturday, December 19, 2026 at 6:16:22 AM EST): "Our mission, region, Our mission, heading, level 2"
+- **H** (Saturday, December 19, 2026 at 6:16:24 AM EST): "Where we serve, region, Where we serve, heading, level 2"
+- **H** (Saturday, December 19, 2026 at 6:16:25 AM EST): "section, Find your county office, heading, level 2"
+- **H** (Saturday, December 19, 2026 at 6:16:27 AM EST): "content info landmark, Southwest Human Resource Agency, heading, level 2"
+- **H** (Saturday, December 19, 2026 at 6:16:29 AM EST): "Contact, heading, level 2"
 
 ## Step 4: Refresh (nothing filled), then Tab to the first text field
 
 Check: Hear field label and "required"
 
-- **F5 (refresh, wait 5s)** (Saturday, December 19, 2026 at 6:11:15 AM EST): "Sign in - Google Accounts, document"
-- **Tab** (Saturday, December 19, 2026 at 6:11:16 AM EST): "Forgot email?, button"
-- **Tab** (Saturday, December 19, 2026 at 6:11:18 AM EST): "Learn more about using Guest mode (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:11:20 AM EST): "Next, button"
-- **Tab** (Saturday, December 19, 2026 at 6:11:22 AM EST): "Create account, menu button, collapsed, sub Menu"
-- **Tab** (Saturday, December 19, 2026 at 6:11:24 AM EST): "content info landmark"
-- **Tab** (Saturday, December 19, 2026 at 6:11:26 AM EST): "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:11:28 AM EST): "Privacy Policy (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:11:30 AM EST): "Google Terms of Service (external, opens in a new window), link"
+- **F5 (refresh, wait 5s)** (Saturday, December 19, 2026 at 6:16:36 AM EST): "Home Southwest Human Resource Agency (demo), document"
+- **Tab** (Saturday, December 19, 2026 at 6:16:38 AM EST): "list, with 3 items, (731) 989-5111, link"
+- **Tab** (Saturday, December 19, 2026 at 6:16:40 AM EST): "(800) 372-6013, link"
+- **Tab** (Saturday, December 19, 2026 at 6:16:42 AM EST): "list, with 4 items, Resources, link"
+- **Tab** (Saturday, December 19, 2026 at 6:16:43 AM EST): "Community survey, link"
+- **Tab** (Saturday, December 19, 2026 at 6:16:45 AM EST): "Contractors, link"
+- **Tab** (Saturday, December 19, 2026 at 6:16:47 AM EST): "Donate or volunteer, link"
+- **Tab** (Saturday, December 19, 2026 at 6:16:49 AM EST): "list, with 2 items, Accessibility statement, link"
+- **Tab** (Saturday, December 19, 2026 at 6:16:51 AM EST): "Report a problem using this site, link"
 
 ## Step 5: Keep tabbing through radio-button questions
 
 Check: Each group's question read with first choice
 
-- **Tab** (Saturday, December 19, 2026 at 6:11:31 AM EST): "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region"
-- **Tab** (Saturday, December 19, 2026 at 6:11:33 AM EST): "Sign in - Google Accounts, document"
-- **Tab** (Saturday, December 19, 2026 at 6:11:35 AM EST): "Forgot email?, button"
-- **Tab** (Saturday, December 19, 2026 at 6:11:37 AM EST): "Learn more about using Guest mode (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:11:39 AM EST): "Next, button"
-- **Tab** (Saturday, December 19, 2026 at 6:11:41 AM EST): "Create account, menu button, collapsed, sub Menu"
-- **Tab** (Saturday, December 19, 2026 at 6:11:43 AM EST): "content info landmark"
-- **Tab** (Saturday, December 19, 2026 at 6:11:45 AM EST): "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:11:47 AM EST): "Privacy Policy (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:11:48 AM EST): "Google Terms of Service (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:11:50 AM EST): "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region"
-- **Tab** (Saturday, December 19, 2026 at 6:11:52 AM EST): "Sign in - Google Accounts, document"
-- **Tab** (Saturday, December 19, 2026 at 6:11:54 AM EST): "Forgot email?, button"
-- **Tab** (Saturday, December 19, 2026 at 6:11:56 AM EST): "Learn more about using Guest mode (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:11:58 AM EST): "Next, button"
-- **Tab** (Saturday, December 19, 2026 at 6:12:00 AM EST): "Create account, menu button, collapsed, sub Menu"
-- **Tab** (Saturday, December 19, 2026 at 6:12:02 AM EST): "content info landmark"
-- **Tab** (Saturday, December 19, 2026 at 6:12:04 AM EST): "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:12:05 AM EST): "Privacy Policy (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:12:07 AM EST): "Google Terms of Service (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:12:09 AM EST): "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region"
-- **Tab** (Saturday, December 19, 2026 at 6:12:11 AM EST): "Sign in - Google Accounts, document"
-- **Tab** (Saturday, December 19, 2026 at 6:12:13 AM EST): "Forgot email?, button"
-- **Tab** (Saturday, December 19, 2026 at 6:12:15 AM EST): "Learn more about using Guest mode (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:12:17 AM EST): "Next, button"
-- **Tab** (Saturday, December 19, 2026 at 6:12:18 AM EST): "Create account, menu button, collapsed, sub Menu"
-- **Tab** (Saturday, December 19, 2026 at 6:12:20 AM EST): "content info landmark"
-- **Tab** (Saturday, December 19, 2026 at 6:12:22 AM EST): "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:12:24 AM EST): "Privacy Policy (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:12:26 AM EST): "Google Terms of Service (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:12:28 AM EST): "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region"
-- **Tab** (Saturday, December 19, 2026 at 6:12:30 AM EST): "Sign in - Google Accounts, document"
-- **Tab** (Saturday, December 19, 2026 at 6:12:32 AM EST): "Forgot email?, button"
-- **Tab** (Saturday, December 19, 2026 at 6:12:33 AM EST): "Learn more about using Guest mode (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:12:35 AM EST): "Next, button"
-- **Tab** (Saturday, December 19, 2026 at 6:12:37 AM EST): "Create account, menu button, collapsed, sub Menu"
-- **Tab** (Saturday, December 19, 2026 at 6:12:39 AM EST): "content info landmark"
-- **Tab** (Saturday, December 19, 2026 at 6:12:41 AM EST): "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:12:43 AM EST): "Privacy Policy (external, opens in a new window), link"
-- **Tab** (Saturday, December 19, 2026 at 6:12:45 AM EST): "Google Terms of Service (external, opens in a new window), link"
+- **Tab** (Saturday, December 19, 2026 at 6:16:53 AM EST): "Home Southwest Human Resource Agency (demo) - Google Chrome, region"
+- **Tab** (Saturday, December 19, 2026 at 6:16:54 AM EST): "tool bar"
+- **Tab** (Saturday, December 19, 2026 at 6:16:56 AM EST): "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash civic slash index dot html"
+- **Tab** (Saturday, December 19, 2026 at 6:16:58 AM EST): "Bookmark this tab, button"
+- **Tab** (Saturday, December 19, 2026 at 6:17:00 AM EST): "Home Southwest Human Resource Agency (demo), document"
+- **Tab** (Saturday, December 19, 2026 at 6:17:02 AM EST): "banner landmark, Southwest Human Resource Agency, Helping West Tennessee families, visited, same page, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:03 AM EST): "Call, (800) 372-6013, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:05 AM EST): "Main, navigation landmark, list, with 6 items, About, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:07 AM EST): "Services, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:09 AM EST): "Locations, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:11 AM EST): "Employment, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:13 AM EST): "News and events, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:15 AM EST): "Contact us, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:16 AM EST): "search landmark"
+- **Tab** (Saturday, December 19, 2026 at 6:17:18 AM EST): "Search, button"
+- **Tab** (Saturday, December 19, 2026 at 6:17:20 AM EST): "main landmark, Help for families, seniors and neighbors in West Tennessee, region, Find the help you need, same page, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:22 AM EST): "Find your county office, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:24 AM EST): "Energy bill help is open now, region, See if you qualify, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:26 AM EST): "What do you need help with?, region, list, with 12 items, Paying my energy bill LIHEAP energy assistance, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:28 AM EST): "Rent help or a place to live Emergency rent, rental homes, homes for sale, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:29 AM EST): "Home repairs or weatherization Emergency repair and weatherization, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:31 AM EST): "Early learning for my child Head Start, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:33 AM EST): "Meals for a senior at home Meals on Wheels, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:35 AM EST): "Free meals for kids Summer Food and At-Risk After School Meals, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:37 AM EST): "A ride to an appointment Public transportation, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:39 AM EST): "Help for seniors and adults with disabilities Help at Home, Foster Grandparent, SCSEP, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:41 AM EST): "A tablet and help getting online Tech Helps application, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:42 AM EST): "Not sure where to start Information and referral, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:44 AM EST): "A job with SWHRA Current openings, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:46 AM EST): "Probation services Probation, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:48 AM EST): "Our mission, region, About SWHRA, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:50 AM EST): "Where we serve, region"
+- **Tab** (Saturday, December 19, 2026 at 6:17:52 AM EST): "Show office, button"
+- **Tab** (Saturday, December 19, 2026 at 6:17:53 AM EST): "content info landmark, list, with 3 items, (731) 989-5111, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:55 AM EST): "(800) 372-6013, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:57 AM EST): "list, with 4 items, Resources, link"
+- **Tab** (Saturday, December 19, 2026 at 6:17:59 AM EST): "Community survey, link"
+- **Tab** (Saturday, December 19, 2026 at 6:18:01 AM EST): "Contractors, link"
+- **Tab** (Saturday, December 19, 2026 at 6:18:03 AM EST): "Donate or volunteer, link"
+- **Tab** (Saturday, December 19, 2026 at 6:18:05 AM EST): "list, with 2 items, Accessibility statement, link"
 
 ## Step 6: On Submit (nothing filled), press Enter
 
 Check: Focus jumps to "There is a problem with your application"
 
-- **Enter** (Saturday, December 19, 2026 at 6:12:48 AM EST): ""
-- **(wait 2s, no input)** (Saturday, December 19, 2026 at 6:12:51 AM EST): _(nothing spoken)_
+- **Enter** (Saturday, December 19, 2026 at 6:18:07 AM EST): "Accessibility statement Southwest Human Resource Agency (demo), document"
+- **(wait 2s, no input)** (Saturday, December 19, 2026 at 6:18:10 AM EST): _(nothing spoken)_
 
 ## Step 7: Down Arrow (browse mode) through error list
 
 Check: Each error read as a link naming the field
 
-- **Down Arrow** (Saturday, December 19, 2026 at 6:12:53 AM EST): "banner landmark, button, collapsed, Main menu"
-- **Down Arrow** (Saturday, December 19, 2026 at 6:12:55 AM EST): "heading, level 1, Terms of Service"
-- **Down Arrow** (Saturday, December 19, 2026 at 6:12:56 AM EST): "clickable, button, collapsed, Google apps"
-- **Down Arrow** (Saturday, December 19, 2026 at 6:12:58 AM EST): "link, Sign in"
-- **Down Arrow** (Saturday, December 19, 2026 at 6:13:00 AM EST): "main landmark, Effective July 30, 2026, link, Archived versions, link, Download PDF"
-- **Down Arrow** (Saturday, December 19, 2026 at 6:13:02 AM EST): "button, collapsed, Country version:⁠, United States"
+- **Down Arrow** (Saturday, December 19, 2026 at 6:18:12 AM EST): "Demonstration notice, complementary landmark, Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official"
+- **Down Arrow** (Saturday, December 19, 2026 at 6:18:14 AM EST): "SWHRA website; it sends no data."
+- **Down Arrow** (Saturday, December 19, 2026 at 6:18:15 AM EST): "banner landmark, visited, link, Southwest Human Resource Agency"
+- **Down Arrow** (Saturday, December 19, 2026 at 6:18:17 AM EST): "visited, link, Helping West Tennessee families"
+- **Down Arrow** (Saturday, December 19, 2026 at 6:18:19 AM EST): "link, Call, (800) 372-6013"
+- **Down Arrow** (Saturday, December 19, 2026 at 6:18:21 AM EST): "Main, navigation landmark, list, with 6 items, link, About"
 
 ## Step 8: Enter on first error link
 
 Check: Focus moves to field; error message read
 
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:13:03 AM EST): "Effective July 30, 2026, link, Archived versions, link, Download PDF"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:13:05 AM EST): "banner landmark, link, Sign in"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:13:07 AM EST): "clickable, button, collapsed, Google apps"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:13:09 AM EST): "heading, level 1, Terms of Service"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:13:11 AM EST): "button, collapsed, Main menu"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:13:12 AM EST): "link, Skip to main content"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:13:14 AM EST): "link, Skip to main content"
-- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:13:16 AM EST): "link, Skip to main content"
-- **Enter on link** (Saturday, December 19, 2026 at 6:13:19 AM EST): ""
-- **(wait 2s, no input)** (Saturday, December 19, 2026 at 6:13:22 AM EST): _(nothing spoken)_
-- **Down Arrow** (Saturday, December 19, 2026 at 6:13:24 AM EST): "button, collapsed, Country version:⁠, United States"
-- **Down Arrow** (Saturday, December 19, 2026 at 6:13:26 AM EST): "heading, level 2, What’s covered in these terms"
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:18:22 AM EST): "out of list, link, Call, (800) 372-6013"
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:18:24 AM EST): "visited, link, Helping West Tennessee families"
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:18:26 AM EST): "visited, link, Southwest Human Resource Agency"
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:18:28 AM EST): "Demonstration notice, complementary landmark, SWHRA website; it sends no data."
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:18:29 AM EST): "Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official"
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:18:31 AM EST): "same page, link, Skip to main content"
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:18:33 AM EST): "same page, link, Skip to main content"
+- **Up Arrow (back to first error link)** (Saturday, December 19, 2026 at 6:18:35 AM EST): "same page, link, Skip to main content"
+- **Enter on link** (Saturday, December 19, 2026 at 6:18:37 AM EST): "main landmark, Breadcrumb, navigation landmark, list, with 2 items, Home, visited, link, current page, slash Accessibility, out of list, Accessibility statement, heading, level 1, SWHRA wants everyone to be able to use this website, including people who use screen readers, keyboards, magnifiers or voice control., region, Our standard, heading, level 2, This website is built and tested to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA, the standard named in the U dot S. Department of Justice rule under Title II of the Americans with Disabilities Act., out of region, region, How this site is tested, heading, level 2, list, bullet Automated checks run on every change before it is published., bullet People test each page template with a keyboard only, and with the NVDA, JAWS and Voice Over screen readers., bullet Documents are checked for tags, reading order, headings and form labels before they are posted., bullet An independent accessibility review is performed before launch., out of list, out of region, region, Ways to make this site easier to use, heading, level 2, list, bullet Zoom in with your browser (Ctrl and plus on Windows, Command and plus on Mac). Pages reflow so you don't have to scroll sideways., bullet Press Tab to move through links and buttons. The first link on every page skips straight to the main content., bullet Every application can also be completed by phone with a staff member., out of list, out of region, region, Known limits, heading, level 2, Some services are run by partner organizations, such as the LIHEAP online application and the employment application. SWHRA asks those partners to meet the same standard. If you cannot use a partner site, call us and we will help you apply., out of region, region, Report a problem, heading, level 2, If something on this site does not work for you, tell us. We will reply within 2 business days and give you the information another way., list, bullet Call, (731) 989-5111, link, or, (800) 372-6013, link, bullet Relay users: dial 711, out of list, Demo text. Final wording, contact person and response time are set by SWHRA."
+- **(wait 2s, no input)** (Saturday, December 19, 2026 at 6:18:40 AM EST): _(nothing spoken)_
+- **Down Arrow** (Saturday, December 19, 2026 at 6:18:42 AM EST): "out of region, Breadcrumb, navigation landmark, list, with 2 items, current page, slash Accessibility"
+- **Down Arrow** (Saturday, December 19, 2026 at 6:18:44 AM EST): "out of list, heading, level 1, Accessibility statement"
 
