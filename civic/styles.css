@@ -125,14 +125,22 @@ input.short { max-width: 12rem; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
 @media print { .demo-banner, .skip-link, .search, .nav-toggle, .primary-nav { display: none !important; } body { font-size: 12pt; } }
+.service-groups { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr)); margin-top: 1.5rem; }
+.service-group { border: 1px solid var(--line); border-radius: .75rem; padding: 1rem 1.25rem; background: var(--paper); }
+.service-group h2 { font-size: 1.25rem; margin-top: 0; }
+.service-group ul { margin: 0; padding-left: 1.2rem; }
+.service-group li { margin: .35rem 0; }
+.mission { padding-block: 2rem; max-width: 60rem; }
+.mission p { font-size: 1.15rem; }
+.service-groups > .service-group { margin: 0; }
 /* Concept A "Civic": deep navy, gold accents, illustrated hero. */
 :root {
-  --navy: #14204a; --navy-2: #23336e; --gold: #f2c14e;
-  --ink: #1a1c22; --heading: #14204a; --muted: #4a4f5c; --paper: #ffffff; --tint: #eef1f8; --line: #d3d8e6;
-  --link: #1f4fbf; --primary: #23336e; --accent: #f2c14e; --on-accent: #14204a;
-  --field-border: #5f6677; --error: #b00020; --ok: #1e6b35; --focus-ring: #14204a; --focus-halo: #f2c14e;
+  --navy: #2d3859; --navy-2: #3a4775; --gold: #f2c14e;
+  --ink: #1a1c22; --heading: #2d3859; --muted: #4a4f5c; --paper: #ffffff; --tint: #eef1f8; --line: #d3d8e6;
+  --link: #1f4fbf; --primary: #2d3859; --accent: #f2c14e; --on-accent: #2d3859;
+  --field-border: #5f6677; --error: #b00020; --ok: #1e6b35; --focus-ring: #2d3859; --focus-halo: #f2c14e;
 }
-.site-header, .hero, .site-footer { --link: #fff; --focus-ring: #f2c14e; --focus-halo: #14204a; }
+.site-header, .hero, .site-footer { --link: #fff; --focus-ring: #f2c14e; --focus-halo: #2d3859; }
 .site-header { background: var(--navy); color: #fff; }
 .site-header a { color: #fff; }
 .header-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.25rem .6rem; }
@@ -190,7 +198,7 @@ section { padding: 3rem 0; }
 .where-grid { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); align-items: start; }
 @media (min-width: 56rem) { .where-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 .counties { columns: 2 11rem; padding-left: 1.25rem; }
-.page-head { background: var(--navy); color: #fff; padding: 1.75rem 0 2rem; --link: #fff; --focus-ring: #f2c14e; --focus-halo: #14204a; }
+.page-head { background: var(--navy); color: #fff; padding: 1.75rem 0 2rem; --link: #fff; --focus-ring: #f2c14e; --focus-halo: #2d3859; }
 .page-head h1 { color: #fff; }
 .page-head .lede { color: #eef1fb; }
 .page-head a { color: #fff; }
