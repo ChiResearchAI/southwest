@@ -9,6 +9,7 @@ on:
       - "civic/form.js"
       - "community/form.js"
       - "tests/screen-reader/*.mjs"
+      - "tests/screen-reader/fixtures/**"
       - ".github/workflows/screen-reader.yml"
 
 permissions:
@@ -55,9 +56,40 @@ jobs:
           name: nvda-${{ matrix.site }}
           path: out/
 
+  nvda-control:
+    name: NVDA same-page link control
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: guidepup/setup-action@0.9.0
+      - name: Install test dependencies
+        working-directory: tests/screen-reader
+        run: |
+          npm install
+          npx @guidepup/setup install
+      - name: Serve the fixture and run NVDA
+        shell: bash
+        env:
+          TEST_URL: http://localhost:8765/tests/screen-reader/fixtures/anchor-control.html
+          OUT_DIR: ${{ github.workspace }}/out
+        run: |
+          mkdir -p "$OUT_DIR"
+          python -m http.server 8765 >/dev/null 2>&1 &
+          sleep 3
+          cd tests/screen-reader && node nvda-control.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nvda-control
+          path: out/
+
   save-results:
     name: Save logs to the repository
-    needs: [nvda]
+    needs: [nvda, nvda-control]
     if: always()
     runs-on: ubuntu-latest
     steps:
