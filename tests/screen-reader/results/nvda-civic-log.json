@@ -3,106 +3,106 @@
     "windows": "Microsoft Windows [Version 10.0.26100.34034]",
     "chrome": "ERROR: Command failed: reg query \"HKCU\\Software\\Google\\Chrome\\BLBeacon\" /v version",
     "guidepup": "0.41.0",
-    "startedEastern": "Saturday, December 19, 2026 at 6:09:45 AM EST",
+    "startedEastern": "Saturday, December 19, 2026 at 6:15:19 AM EST",
     "fullLog": [
-      "",
-      "Sign in, button",
-      "Sign in - Google Accounts, document",
-      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region",
-      "",
-      "",
-      "",
-      "",
-      "Sign in - Google Accounts, document",
-      "Not your computer? Use Guest mode to sign in privately., link, Learn more about using Guest mode",
-      "link, (external, opens in a new window)",
-      "button, Next",
-      "menu button, collapsed, sub Menu, Create account",
-      "content info landmark, Change language English (United States), combo box, collapsed, opens list, English (United States)",
-      "list, with 3 items, link, Open Google Account Help Center (external, opens in a new window)",
-      "link, Privacy Policy (external, opens in a new window)",
-      "link, Google Terms of Service (external, opens in a new window)",
-      "out of list, frame, https: slash slash accounts dot youtube dot com slash accounts slash Check Connection pmpo equals https percent 3A percent 2F percent 2Faccounts dot google dot com and v equals 18277",
-      "",
-      "out of frame, main landmark, heading, level 1, Sign in to Chrome",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "Sign in - Google Accounts, document",
-      "Forgot email?, button",
-      "Learn more about using Guest mode (external, opens in a new window), link",
-      "Next, button",
-      "Create account, menu button, collapsed, sub Menu",
-      "content info landmark",
-      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
-      "Privacy Policy (external, opens in a new window), link",
-      "Google Terms of Service (external, opens in a new window), link",
-      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region",
-      "Sign in - Google Accounts, document",
-      "Forgot email?, button",
-      "Learn more about using Guest mode (external, opens in a new window), link",
-      "Next, button",
-      "Create account, menu button, collapsed, sub Menu",
-      "content info landmark",
-      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
-      "Privacy Policy (external, opens in a new window), link",
-      "Google Terms of Service (external, opens in a new window), link",
-      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region",
-      "Sign in - Google Accounts, document",
-      "Forgot email?, button",
-      "Learn more about using Guest mode (external, opens in a new window), link",
-      "Next, button",
-      "Create account, menu button, collapsed, sub Menu",
-      "content info landmark",
-      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
-      "Privacy Policy (external, opens in a new window), link",
-      "Google Terms of Service (external, opens in a new window), link",
-      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region",
-      "Sign in - Google Accounts, document",
-      "Forgot email?, button",
-      "Learn more about using Guest mode (external, opens in a new window), link",
-      "Next, button",
-      "Create account, menu button, collapsed, sub Menu",
-      "content info landmark",
-      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
-      "Privacy Policy (external, opens in a new window), link",
-      "Google Terms of Service (external, opens in a new window), link",
-      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region",
-      "Sign in - Google Accounts, document",
-      "Forgot email?, button",
-      "Learn more about using Guest mode (external, opens in a new window), link",
-      "Next, button",
-      "Create account, menu button, collapsed, sub Menu",
-      "content info landmark",
-      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
-      "Privacy Policy (external, opens in a new window), link",
-      "Google Terms of Service (external, opens in a new window), link",
-      "",
-      "banner landmark, button, collapsed, Main menu",
-      "heading, level 1, Terms of Service",
-      "clickable, button, collapsed, Google apps",
-      "link, Sign in",
-      "main landmark, Effective July 30, 2026, link, Archived versions, link, Download PDF",
-      "button, collapsed, Country version:⁠, United States",
-      "Effective July 30, 2026, link, Archived versions, link, Download PDF",
-      "banner landmark, link, Sign in",
-      "clickable, button, collapsed, Google apps",
-      "heading, level 1, Terms of Service",
-      "button, collapsed, Main menu",
-      "link, Skip to main content",
-      "link, Skip to main content",
-      "link, Skip to main content",
-      "",
-      "button, collapsed, Country version:⁠, United States",
-      "heading, level 2, What’s covered in these terms"
+      "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, window",
+      "banner landmark, Southwest Human Resource Agency, Helping West Tennessee families, link",
+      "Home Southwest Human Resource Agency (demo), document",
+      "Demonstration notice, complementary landmark, Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official",
+      "SWHRA website; it sends no data.",
+      "banner landmark, visited, same page, link, Southwest Human Resource Agency",
+      "Elements List, dialog",
+      "Type:, grouping",
+      "tree view",
+      "level 1, Energy bill help is open now, 1 of 10",
+      "What do you need help with?, 2 of 10, level 1",
+      "What we do together, 3 of 10, level 1",
+      "Our mission, 4 of 10, level 1",
+      "Where we serve, 5 of 10, level 1",
+      "Find your county office, 6 of 10, level 1",
+      "Southwest Human Resource Agency, 7 of 10, level 1",
+      "Contact, 8 of 10, level 1",
+      "More from SWHRA, 9 of 10, level 1",
+      "Home Southwest Human Resource Agency (demo) - Google Chrome, window",
+      "same page, link, Skip to main content",
+      "main landmark, Help for families, seniors and neighbors in West Tennessee, region, Help for families, seniors and neighbors in West Tennessee, heading, level 1",
+      "Energy bill help is open now, region, Energy bill help is open now, heading, level 2",
+      "What do you need help with?, region, What do you need help with?, heading, level 2",
+      "What we do together, region, What we do together, heading, level 2",
+      "Our mission, region, Our mission, heading, level 2",
+      "Where we serve, region, Where we serve, heading, level 2",
+      "section, Find your county office, heading, level 2",
+      "content info landmark, Southwest Human Resource Agency, heading, level 2",
+      "Contact, heading, level 2",
+      "Home Southwest Human Resource Agency (demo), document",
+      "list, with 3 items, (731) 989-5111, link",
+      "(800) 372-6013, link",
+      "list, with 4 items, Resources, link",
+      "Community survey, link",
+      "Contractors, link",
+      "Donate or volunteer, link",
+      "list, with 2 items, Accessibility statement, link",
+      "Report a problem using this site, link",
+      "Home Southwest Human Resource Agency (demo) - Google Chrome, region",
+      "tool bar",
+      "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash civic slash index dot html",
+      "Bookmark this tab, button",
+      "Home Southwest Human Resource Agency (demo), document",
+      "banner landmark, Southwest Human Resource Agency, Helping West Tennessee families, visited, same page, link",
+      "Call, (800) 372-6013, link",
+      "Main, navigation landmark, list, with 6 items, About, link",
+      "Services, link",
+      "Locations, link",
+      "Employment, link",
+      "News and events, link",
+      "Contact us, link",
+      "search landmark",
+      "Search, button",
+      "main landmark, Help for families, seniors and neighbors in West Tennessee, region, Find the help you need, same page, link",
+      "Find your county office, link",
+      "Energy bill help is open now, region, See if you qualify, link",
+      "What do you need help with?, region, list, with 12 items, Paying my energy bill LIHEAP energy assistance, link",
+      "Rent help or a place to live Emergency rent, rental homes, homes for sale, link",
+      "Home repairs or weatherization Emergency repair and weatherization, link",
+      "Early learning for my child Head Start, link",
+      "Meals for a senior at home Meals on Wheels, link",
+      "Free meals for kids Summer Food and At-Risk After School Meals, link",
+      "A ride to an appointment Public transportation, link",
+      "Help for seniors and adults with disabilities Help at Home, Foster Grandparent, SCSEP, link",
+      "A tablet and help getting online Tech Helps application, link",
+      "Not sure where to start Information and referral, link",
+      "A job with SWHRA Current openings, link",
+      "Probation services Probation, link",
+      "Our mission, region, About SWHRA, link",
+      "Where we serve, region",
+      "Show office, button",
+      "content info landmark, list, with 3 items, (731) 989-5111, link",
+      "(800) 372-6013, link",
+      "list, with 4 items, Resources, link",
+      "Community survey, link",
+      "Contractors, link",
+      "Donate or volunteer, link",
+      "list, with 2 items, Accessibility statement, link",
+      "Accessibility statement Southwest Human Resource Agency (demo), document",
+      "Demonstration notice, complementary landmark, Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official",
+      "SWHRA website; it sends no data.",
+      "banner landmark, visited, link, Southwest Human Resource Agency",
+      "visited, link, Helping West Tennessee families",
+      "link, Call, (800) 372-6013",
+      "Main, navigation landmark, list, with 6 items, link, About",
+      "out of list, link, Call, (800) 372-6013",
+      "visited, link, Helping West Tennessee families",
+      "visited, link, Southwest Human Resource Agency",
+      "Demonstration notice, complementary landmark, SWHRA website; it sends no data.",
+      "Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official",
+      "same page, link, Skip to main content",
+      "same page, link, Skip to main content",
+      "same page, link, Skip to main content",
+      "main landmark, Breadcrumb, navigation landmark, list, with 2 items, Home, visited, link, current page, slash Accessibility, out of list, Accessibility statement, heading, level 1, SWHRA wants everyone to be able to use this website, including people who use screen readers, keyboards, magnifiers or voice control., region, Our standard, heading, level 2, This website is built and tested to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA, the standard named in the U dot S. Department of Justice rule under Title II of the Americans with Disabilities Act., out of region, region, How this site is tested, heading, level 2, list, bullet Automated checks run on every change before it is published., bullet People test each page template with a keyboard only, and with the NVDA, JAWS and Voice Over screen readers., bullet Documents are checked for tags, reading order, headings and form labels before they are posted., bullet An independent accessibility review is performed before launch., out of list, out of region, region, Ways to make this site easier to use, heading, level 2, list, bullet Zoom in with your browser (Ctrl and plus on Windows, Command and plus on Mac). Pages reflow so you don't have to scroll sideways., bullet Press Tab to move through links and buttons. The first link on every page skips straight to the main content., bullet Every application can also be completed by phone with a staff member., out of list, out of region, region, Known limits, heading, level 2, Some services are run by partner organizations, such as the LIHEAP online application and the employment application. SWHRA asks those partners to meet the same standard. If you cannot use a partner site, call us and we will help you apply., out of region, region, Report a problem, heading, level 2, If something on this site does not work for you, tell us. We will reply within 2 business days and give you the information another way., list, bullet Call, (731) 989-5111, link, or, (800) 372-6013, link, bullet Relay users: dial 711, out of list, Demo text. Final wording, contact person and response time are set by SWHRA.",
+      "out of region, Breadcrumb, navigation landmark, list, with 2 items, current page, slash Accessibility",
+      "out of list, heading, level 1, Accessibility statement"
     ],
-    "finishedEastern": "Saturday, December 19, 2026 at 6:13:27 AM EST"
+    "finishedEastern": "Saturday, December 19, 2026 at 6:18:45 AM EST"
   },
   "steps": [
     {
@@ -112,14 +112,14 @@
       "events": [
         {
           "input": "(open page, wait 6s, no input)",
-          "at": "Saturday, December 19, 2026 at 6:09:57 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:31 AM EST",
           "spoken": []
         },
         {
           "input": "F5 (refresh, wait 5s)",
-          "at": "Saturday, December 19, 2026 at 6:10:06 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:39 AM EST",
           "spoken": [
-            ""
+            "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, window"
           ]
         }
       ]
@@ -131,9 +131,9 @@
       "events": [
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:10:09 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:40 AM EST",
           "spoken": [
-            "Sign in, button"
+            "banner landmark, Southwest Human Resource Agency, Helping West Tennessee families, link"
           ]
         }
       ]
@@ -145,30 +145,30 @@
       "events": [
         {
           "input": "Enter",
-          "at": "Saturday, December 19, 2026 at 6:10:11 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:43 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "Home Southwest Human Resource Agency (demo), document"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:10:13 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:44 AM EST",
           "spoken": [
-            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region"
+            "Demonstration notice, complementary landmark, Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:10:16 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:46 AM EST",
           "spoken": [
-            ""
+            "SWHRA website; it sends no data."
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:10:20 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:48 AM EST",
           "spoken": [
-            ""
+            "banner landmark, visited, same page, link, Southwest Human Resource Agency"
           ]
         }
       ]
@@ -180,93 +180,93 @@
       "events": [
         {
           "input": "NVDA + F7",
-          "at": "Saturday, December 19, 2026 at 6:10:23 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:50 AM EST",
           "spoken": [
-            ""
+            "Elements List, dialog"
           ]
         },
         {
           "input": "Alt + H (Headings type)",
-          "at": "Saturday, December 19, 2026 at 6:10:27 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:52 AM EST",
           "spoken": [
-            ""
+            "Type:, grouping"
           ]
         },
         {
           "input": "Tab (to the list)",
-          "at": "Saturday, December 19, 2026 at 6:10:30 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:54 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "tree view"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:32 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:55 AM EST",
           "spoken": [
-            "Not your computer? Use Guest mode to sign in privately., link, Learn more about using Guest mode"
+            "level 1, Energy bill help is open now, 1 of 10"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:34 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:57 AM EST",
           "spoken": [
-            "link, (external, opens in a new window)"
+            "What do you need help with?, 2 of 10, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:36 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:59 AM EST",
           "spoken": [
-            "button, Next"
+            "What we do together, 3 of 10, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:37 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:01 AM EST",
           "spoken": [
-            "menu button, collapsed, sub Menu, Create account"
+            "Our mission, 4 of 10, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:39 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:02 AM EST",
           "spoken": [
-            "content info landmark, Change language English (United States), combo box, collapsed, opens list, English (United States)"
+            "Where we serve, 5 of 10, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:41 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:04 AM EST",
           "spoken": [
-            "list, with 3 items, link, Open Google Account Help Center (external, opens in a new window)"
+            "Find your county office, 6 of 10, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:43 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:06 AM EST",
           "spoken": [
-            "link, Privacy Policy (external, opens in a new window)"
+            "Southwest Human Resource Agency, 7 of 10, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:44 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:08 AM EST",
           "spoken": [
-            "link, Google Terms of Service (external, opens in a new window)"
+            "Contact, 8 of 10, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:46 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:09 AM EST",
           "spoken": [
-            "out of list, frame, https: slash slash accounts dot youtube dot com slash accounts slash Check Connection pmpo equals https percent 3A percent 2F percent 2Faccounts dot google dot com and v equals 18277"
+            "More from SWHRA, 9 of 10, level 1"
           ]
         },
         {
           "input": "Escape (close Elements List)",
-          "at": "Saturday, December 19, 2026 at 6:10:49 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:11 AM EST",
           "spoken": [
-            ""
+            "Home Southwest Human Resource Agency (demo) - Google Chrome, window"
           ]
         }
       ]
@@ -278,72 +278,72 @@
       "events": [
         {
           "input": "Control + Home (top of page)",
-          "at": "Saturday, December 19, 2026 at 6:10:52 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:13 AM EST",
           "spoken": [
-            "out of frame, main landmark, heading, level 1, Sign in to Chrome"
+            "same page, link, Skip to main content"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:10:53 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:15 AM EST",
           "spoken": [
-            "no next heading"
+            "main landmark, Help for families, seniors and neighbors in West Tennessee, region, Help for families, seniors and neighbors in West Tennessee, heading, level 1"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:10:55 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:17 AM EST",
           "spoken": [
-            "no next heading"
+            "Energy bill help is open now, region, Energy bill help is open now, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:10:57 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:18 AM EST",
           "spoken": [
-            "no next heading"
+            "What do you need help with?, region, What do you need help with?, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:10:59 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:20 AM EST",
           "spoken": [
-            "no next heading"
+            "What we do together, region, What we do together, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:00 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:22 AM EST",
           "spoken": [
-            "no next heading"
+            "Our mission, region, Our mission, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:02 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:24 AM EST",
           "spoken": [
-            "no next heading"
+            "Where we serve, region, Where we serve, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:04 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:25 AM EST",
           "spoken": [
-            "no next heading"
+            "section, Find your county office, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:06 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:27 AM EST",
           "spoken": [
-            "no next heading"
+            "content info landmark, Southwest Human Resource Agency, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:07 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:29 AM EST",
           "spoken": [
-            "no next heading"
+            "Contact, heading, level 2"
           ]
         }
       ]
@@ -355,65 +355,65 @@
       "events": [
         {
           "input": "F5 (refresh, wait 5s)",
-          "at": "Saturday, December 19, 2026 at 6:11:15 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:36 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "Home Southwest Human Resource Agency (demo), document"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:16 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:38 AM EST",
           "spoken": [
-            "Forgot email?, button"
+            "list, with 3 items, (731) 989-5111, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:18 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:40 AM EST",
           "spoken": [
-            "Learn more about using Guest mode (external, opens in a new window), link"
+            "(800) 372-6013, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:20 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:42 AM EST",
           "spoken": [
-            "Next, button"
+            "list, with 4 items, Resources, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:22 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:43 AM EST",
           "spoken": [
-            "Create account, menu button, collapsed, sub Menu"
+            "Community survey, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:24 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:45 AM EST",
           "spoken": [
-            "content info landmark"
+            "Contractors, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:47 AM EST",
           "spoken": [
-            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+            "Donate or volunteer, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:28 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:49 AM EST",
           "spoken": [
-            "Privacy Policy (external, opens in a new window), link"
+            "list, with 2 items, Accessibility statement, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:30 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:51 AM EST",
           "spoken": [
-            "Google Terms of Service (external, opens in a new window), link"
+            "Report a problem using this site, link"
           ]
         }
       ]
@@ -425,282 +425,282 @@
       "events": [
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:31 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:53 AM EST",
           "spoken": [
-            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region"
+            "Home Southwest Human Resource Agency (demo) - Google Chrome, region"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:33 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:54 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "tool bar"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:35 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:56 AM EST",
           "spoken": [
-            "Forgot email?, button"
+            "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash civic slash index dot html"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:37 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:58 AM EST",
           "spoken": [
-            "Learn more about using Guest mode (external, opens in a new window), link"
+            "Bookmark this tab, button"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:39 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:00 AM EST",
           "spoken": [
-            "Next, button"
+            "Home Southwest Human Resource Agency (demo), document"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:41 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:02 AM EST",
           "spoken": [
-            "Create account, menu button, collapsed, sub Menu"
+            "banner landmark, Southwest Human Resource Agency, Helping West Tennessee families, visited, same page, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:43 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:03 AM EST",
           "spoken": [
-            "content info landmark"
+            "Call, (800) 372-6013, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:45 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:05 AM EST",
           "spoken": [
-            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+            "Main, navigation landmark, list, with 6 items, About, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:47 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:07 AM EST",
           "spoken": [
-            "Privacy Policy (external, opens in a new window), link"
+            "Services, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:48 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:09 AM EST",
           "spoken": [
-            "Google Terms of Service (external, opens in a new window), link"
+            "Locations, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:50 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:11 AM EST",
           "spoken": [
-            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region"
+            "Employment, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:52 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:13 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "News and events, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:54 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:15 AM EST",
           "spoken": [
-            "Forgot email?, button"
+            "Contact us, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:56 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:16 AM EST",
           "spoken": [
-            "Learn more about using Guest mode (external, opens in a new window), link"
+            "search landmark"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:58 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:18 AM EST",
           "spoken": [
-            "Next, button"
+            "Search, button"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:00 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:20 AM EST",
           "spoken": [
-            "Create account, menu button, collapsed, sub Menu"
+            "main landmark, Help for families, seniors and neighbors in West Tennessee, region, Find the help you need, same page, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:02 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:22 AM EST",
           "spoken": [
-            "content info landmark"
+            "Find your county office, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:04 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:24 AM EST",
           "spoken": [
-            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+            "Energy bill help is open now, region, See if you qualify, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:05 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:26 AM EST",
           "spoken": [
-            "Privacy Policy (external, opens in a new window), link"
+            "What do you need help with?, region, list, with 12 items, Paying my energy bill LIHEAP energy assistance, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:07 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:28 AM EST",
           "spoken": [
-            "Google Terms of Service (external, opens in a new window), link"
+            "Rent help or a place to live Emergency rent, rental homes, homes for sale, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:09 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:29 AM EST",
           "spoken": [
-            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region"
+            "Home repairs or weatherization Emergency repair and weatherization, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:11 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:31 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "Early learning for my child Head Start, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:13 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:33 AM EST",
           "spoken": [
-            "Forgot email?, button"
+            "Meals for a senior at home Meals on Wheels, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:15 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:35 AM EST",
           "spoken": [
-            "Learn more about using Guest mode (external, opens in a new window), link"
+            "Free meals for kids Summer Food and At-Risk After School Meals, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:17 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:37 AM EST",
           "spoken": [
-            "Next, button"
+            "A ride to an appointment Public transportation, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:18 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:39 AM EST",
           "spoken": [
-            "Create account, menu button, collapsed, sub Menu"
+            "Help for seniors and adults with disabilities Help at Home, Foster Grandparent, SCSEP, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:20 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:41 AM EST",
           "spoken": [
-            "content info landmark"
+            "A tablet and help getting online Tech Helps application, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:22 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:42 AM EST",
           "spoken": [
-            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+            "Not sure where to start Information and referral, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:24 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:44 AM EST",
           "spoken": [
-            "Privacy Policy (external, opens in a new window), link"
+            "A job with SWHRA Current openings, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:46 AM EST",
           "spoken": [
-            "Google Terms of Service (external, opens in a new window), link"
+            "Probation services Probation, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:28 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:48 AM EST",
           "spoken": [
-            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdkm Dtng 4Foc VY Dc 2t NW 5ezu 8YM Vc Tf Arzbwy Qbyqhip Uobpw H Tvqmz TW Zy X 9T Nf 6np Eb Ks 6l P 0ec W Iw percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S-754338412:1797678609934946, region"
+            "Our mission, region, About SWHRA, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:30 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:50 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "Where we serve, region"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:32 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:52 AM EST",
           "spoken": [
-            "Forgot email?, button"
+            "Show office, button"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:33 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:53 AM EST",
           "spoken": [
-            "Learn more about using Guest mode (external, opens in a new window), link"
+            "content info landmark, list, with 3 items, (731) 989-5111, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:35 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:55 AM EST",
           "spoken": [
-            "Next, button"
+            "(800) 372-6013, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:37 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:57 AM EST",
           "spoken": [
-            "Create account, menu button, collapsed, sub Menu"
+            "list, with 4 items, Resources, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:39 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:59 AM EST",
           "spoken": [
-            "content info landmark"
+            "Community survey, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:41 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:01 AM EST",
           "spoken": [
-            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+            "Contractors, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:43 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:03 AM EST",
           "spoken": [
-            "Privacy Policy (external, opens in a new window), link"
+            "Donate or volunteer, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:45 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:05 AM EST",
           "spoken": [
-            "Google Terms of Service (external, opens in a new window), link"
+            "list, with 2 items, Accessibility statement, link"
           ]
         }
       ]
@@ -712,14 +712,14 @@
       "events": [
         {
           "input": "Enter",
-          "at": "Saturday, December 19, 2026 at 6:12:48 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:07 AM EST",
           "spoken": [
-            ""
+            "Accessibility statement Southwest Human Resource Agency (demo), document"
           ]
         },
         {
           "input": "(wait 2s, no input)",
-          "at": "Saturday, December 19, 2026 at 6:12:51 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:10 AM EST",
           "spoken": []
         }
       ]
@@ -731,44 +731,44 @@
       "events": [
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:12:53 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:12 AM EST",
           "spoken": [
-            "banner landmark, button, collapsed, Main menu"
+            "Demonstration notice, complementary landmark, Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:12:55 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:14 AM EST",
           "spoken": [
-            "heading, level 1, Terms of Service"
+            "SWHRA website; it sends no data."
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:12:56 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:15 AM EST",
           "spoken": [
-            "clickable, button, collapsed, Google apps"
+            "banner landmark, visited, link, Southwest Human Resource Agency"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:12:58 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:17 AM EST",
           "spoken": [
-            "link, Sign in"
+            "visited, link, Helping West Tennessee families"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:13:00 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:19 AM EST",
           "spoken": [
-            "main landmark, Effective July 30, 2026, link, Archived versions, link, Download PDF"
+            "link, Call, (800) 372-6013"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:13:02 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:21 AM EST",
           "spoken": [
-            "button, collapsed, Country version:⁠, United States"
+            "Main, navigation landmark, list, with 6 items, link, About"
           ]
         }
       ]
@@ -780,84 +780,84 @@
       "events": [
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:03 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:22 AM EST",
           "spoken": [
-            "Effective July 30, 2026, link, Archived versions, link, Download PDF"
+            "out of list, link, Call, (800) 372-6013"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:05 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:24 AM EST",
           "spoken": [
-            "banner landmark, link, Sign in"
+            "visited, link, Helping West Tennessee families"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:07 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:26 AM EST",
           "spoken": [
-            "clickable, button, collapsed, Google apps"
+            "visited, link, Southwest Human Resource Agency"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:09 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:28 AM EST",
           "spoken": [
-            "heading, level 1, Terms of Service"
+            "Demonstration notice, complementary landmark, SWHRA website; it sends no data."
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:11 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:29 AM EST",
           "spoken": [
-            "button, collapsed, Main menu"
+            "Demonstration prototype, by Chi Research Technologies, LLC for SWHRA's website RFP. Not the official"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:12 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:31 AM EST",
           "spoken": [
-            "link, Skip to main content"
+            "same page, link, Skip to main content"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:14 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:33 AM EST",
           "spoken": [
-            "link, Skip to main content"
+            "same page, link, Skip to main content"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:16 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:35 AM EST",
           "spoken": [
-            "link, Skip to main content"
+            "same page, link, Skip to main content"
           ]
         },
         {
           "input": "Enter on link",
-          "at": "Saturday, December 19, 2026 at 6:13:19 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:37 AM EST",
           "spoken": [
-            ""
+            "main landmark, Breadcrumb, navigation landmark, list, with 2 items, Home, visited, link, current page, slash Accessibility, out of list, Accessibility statement, heading, level 1, SWHRA wants everyone to be able to use this website, including people who use screen readers, keyboards, magnifiers or voice control., region, Our standard, heading, level 2, This website is built and tested to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA, the standard named in the U dot S. Department of Justice rule under Title II of the Americans with Disabilities Act., out of region, region, How this site is tested, heading, level 2, list, bullet Automated checks run on every change before it is published., bullet People test each page template with a keyboard only, and with the NVDA, JAWS and Voice Over screen readers., bullet Documents are checked for tags, reading order, headings and form labels before they are posted., bullet An independent accessibility review is performed before launch., out of list, out of region, region, Ways to make this site easier to use, heading, level 2, list, bullet Zoom in with your browser (Ctrl and plus on Windows, Command and plus on Mac). Pages reflow so you don't have to scroll sideways., bullet Press Tab to move through links and buttons. The first link on every page skips straight to the main content., bullet Every application can also be completed by phone with a staff member., out of list, out of region, region, Known limits, heading, level 2, Some services are run by partner organizations, such as the LIHEAP online application and the employment application. SWHRA asks those partners to meet the same standard. If you cannot use a partner site, call us and we will help you apply., out of region, region, Report a problem, heading, level 2, If something on this site does not work for you, tell us. We will reply within 2 business days and give you the information another way., list, bullet Call, (731) 989-5111, link, or, (800) 372-6013, link, bullet Relay users: dial 711, out of list, Demo text. Final wording, contact person and response time are set by SWHRA."
           ]
         },
         {
           "input": "(wait 2s, no input)",
-          "at": "Saturday, December 19, 2026 at 6:13:22 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:40 AM EST",
           "spoken": []
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:13:24 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:42 AM EST",
           "spoken": [
-            "button, collapsed, Country version:⁠, United States"
+            "out of region, Breadcrumb, navigation landmark, list, with 2 items, current page, slash Accessibility"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:13:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:44 AM EST",
           "spoken": [
-            "heading, level 2, What’s covered in these terms"
+            "out of list, heading, level 1, Accessibility statement"
           ]
         }
       ]

@@ -3,106 +3,95 @@
     "windows": "Microsoft Windows [Version 10.0.26100.34034]",
     "chrome": "ERROR: Command failed: reg query \"HKCU\\Software\\Google\\Chrome\\BLBeacon\" /v version",
     "guidepup": "0.41.0",
-    "startedEastern": "Saturday, December 19, 2026 at 6:09:51 AM EST",
+    "startedEastern": "Saturday, December 19, 2026 at 6:15:11 AM EST",
     "fullLog": [
-      "Google Chrome, window",
-      "Sign in, button",
-      "Sign in - Google Accounts, document",
-      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region",
+      "Apply for Tech Helps Southwest Human Resource Agency (demo), document",
+      "Quick help, complementary landmark, (800) 372-6013, link",
+      "",
+      "link, Accessibility",
+      "banner landmark, link, Southwest Human",
+      "link, Resource Agency",
+      "Elements List, dialog",
+      "Type:, grouping",
+      "tree view",
+      "level 1, How we protect your information, 1 of 5",
+      "Southwest Human Resource Agency, 2 of 5, level 1",
+      "Contact, 3 of 5, level 1",
+      "More from SWHRA, 4 of 5, level 1",
+      "Help with this website, 5 of 5, level 1",
       "",
       "",
       "",
       "",
-      "Sign in - Google Accounts, document",
-      "Not your computer? Use Guest mode to sign in privately., link, Learn more about using Guest mode",
-      "link, (external, opens in a new window)",
-      "button, Next",
-      "menu button, collapsed, sub Menu, Create account",
-      "content info landmark, Change language English (United States), combo box, collapsed, opens list, English (United States)",
-      "list, with 3 items, link, Open Google Account Help Center (external, opens in a new window)",
-      "link, Privacy Policy (external, opens in a new window)",
-      "link, Google Terms of Service (external, opens in a new window)",
-      "out of list, frame, https: slash slash accounts dot youtube dot com slash accounts slash Check Connection pmpo equals https percent 3A percent 2F percent 2Faccounts dot google dot com and v equals 17071",
+      "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, window",
+      "same page, link, Skip to main content",
+      "main landmark, Apply for Tech Helps, heading, level 1",
+      "How we protect your information, heading, level 2",
+      "content info landmark, Southwest Human Resource Agency, heading, level 2",
+      "Contact, heading, level 2",
+      "More from SWHRA, heading, level 2",
+      "Help with this website, heading, level 2",
+      "no next heading",
+      "no next heading",
+      "no next heading",
+      "Apply for Tech Helps Southwest Human Resource Agency (demo), document",
+      "list, with 2 items, Accessibility statement, link",
+      "Report a problem using this site, link",
+      "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, region",
+      "tool bar",
+      "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash community slash tech-helps-application dot html",
+      "Bookmark this tab, button",
+      "Apply for Tech Helps Southwest Human Resource Agency (demo), document",
+      "Quick help, complementary landmark, (800) 372-6013, link",
+      "Accessibility, link",
+      "banner landmark, Southwest Human Resource Agency, link",
+      "Main, navigation landmark, list, with 6 items, About, link",
+      "Services, link",
+      "Locations, link",
+      "Employment, link",
+      "News and events, link",
+      "Contact us, link",
+      "main landmark, Breadcrumb, navigation landmark, list, with 3 items, Home, link",
+      "Services, link",
+      "(800) 372-6013, link",
+      "form landmark",
+      "Last name (required), edit, required, blank",
+      "Date of birth (required), edit, required, For example, 03 slash 15 slash 1950, blank",
+      "Where do you live? (required), grouping, required",
+      "How to reach you, grouping",
+      "City (required), edit, required, blank",
+      "County (required), combo box, Choose your county, collapsed, required",
+      "Phone number (required), edit, required, blank",
+      "Email address (optional), edit, blank",
+      "Emergency contact's name (required), edit, required, blank",
+      "Emergency contact's phone number (required), edit, required, blank",
+      "Your household, grouping",
+      "What is your household's total yearly income? (required), grouping, required, Demo ranges. SWHRA's eligibility table by household size would be shown here.",
+      "Do you have internet access at home? (required), grouping, required",
+      "For funder reporting, grouping",
+      "Race (required), grouping, required",
+      "Gender (required), grouping, required",
+      "How did you hear about Tech Helps? (required), grouping, required",
+      "Signature, grouping, I certify that the information in this application is correct. (required), check box, not checked, required",
+      "Type your full name as your signature (required), edit, required, blank",
+      "Submit application, button",
+      "There is a problem with your application, heading, level 2, list, bullet, Enter your answer for: First name, same page, link, bullet, Enter your answer for: Last name, same page, link, bullet, Enter your answer for: Date of birth, same page, link, bullet, Choose an answer for: Where do you live?, same page, link, bullet, Enter your answer for: Street address, same page, link, bullet, Enter your answer for: City, same page, link, bullet, Enter your answer for: County, same page, link, bullet, Enter your answer for: Phone number, same page, link, bullet, Enter your answer for: Emergency contact's name, same page, link, bullet, Enter your answer for: Emergency contact's phone number, same page, link, bullet, Enter your answer for: How many people live in your household?, same page, link, bullet, Choose an answer for: What is your household's total yearly income?, same page, link, bullet, Choose an answer for: Do you have internet access at home?, same page, link, bullet, Choose an answer for: Do you have a disability?, same page, link, bullet, Choose an answer for: Race, same page, link, bullet, Choose an answer for: Gender, same page, link, bullet, Choose an answer for: How did you hear about Tech Helps?, same page, link, bullet, Check the box to certify your application, same page, link, bullet, Enter your answer for: Type your full name as your signature",
+      "bullet, same page, link, Enter your answer for: First name",
+      "bullet, same page, link, Enter your answer for: Last name",
+      "bullet, same page, link, Enter your answer for: Date of birth",
+      "bullet, same page, link, Choose an answer for: Where do you live?",
+      "bullet, same page, link, Enter your answer for: Street address",
+      "bullet, same page, link, Enter your answer for: City",
+      "bullet, same page, link, Enter your answer for: Street address",
+      "bullet, same page, link, Choose an answer for: Where do you live?",
+      "bullet, same page, link, Enter your answer for: Date of birth",
+      "bullet, same page, link, Enter your answer for: Last name",
+      "bullet, same page, link, Enter your answer for: First name",
       "",
-      "out of frame, main landmark, heading, level 1, Sign in to Chrome",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "no next heading",
-      "Sign in - Google Accounts, document",
-      "Forgot email?, button",
-      "Learn more about using Guest mode (external, opens in a new window), link",
-      "Next, button",
-      "Create account, menu button, collapsed, sub Menu",
-      "content info landmark",
-      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
-      "Privacy Policy (external, opens in a new window), link",
-      "Google Terms of Service (external, opens in a new window), link",
-      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region",
-      "Sign in - Google Accounts, document",
-      "Forgot email?, button",
-      "Learn more about using Guest mode (external, opens in a new window), link",
-      "Next, button",
-      "Create account, menu button, collapsed, sub Menu",
-      "content info landmark",
-      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
-      "Privacy Policy (external, opens in a new window), link",
-      "Google Terms of Service (external, opens in a new window), link",
-      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region",
-      "Sign in - Google Accounts, document",
-      "Forgot email?, button",
-      "Learn more about using Guest mode (external, opens in a new window), link",
-      "Next, button",
-      "Create account, menu button, collapsed, sub Menu",
-      "content info landmark",
-      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
-      "Privacy Policy (external, opens in a new window), link",
-      "Google Terms of Service (external, opens in a new window), link",
-      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region",
-      "Sign in - Google Accounts, document",
-      "Forgot email?, button",
-      "Learn more about using Guest mode (external, opens in a new window), link",
-      "Next, button",
-      "Create account, menu button, collapsed, sub Menu",
-      "content info landmark",
-      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
-      "Privacy Policy (external, opens in a new window), link",
-      "Google Terms of Service (external, opens in a new window), link",
-      "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region",
-      "Sign in - Google Accounts, document",
-      "Forgot email?, button",
-      "Learn more about using Guest mode (external, opens in a new window), link",
-      "Next, button",
-      "Create account, menu button, collapsed, sub Menu",
-      "content info landmark",
-      "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link",
-      "Privacy Policy (external, opens in a new window), link",
-      "Google Terms of Service (external, opens in a new window), link",
-      "Google Terms of Service – Privacy and Terms – Google - Google Chrome, window",
-      "banner landmark, button, collapsed, Main menu",
-      "heading, level 1, Terms of Service",
-      "button, collapsed, Google apps",
-      "link, Sign in",
-      "main landmark, Effective July 30, 2026, link, Archived versions, link, Download PDF",
-      "button, collapsed, Country version:⁠, United States",
-      "Effective July 30, 2026, link, Archived versions, link, Download PDF",
-      "banner landmark, link, Sign in",
-      "button, collapsed, Google apps",
-      "heading, level 1, Terms of Service",
-      "button, collapsed, Main menu",
-      "link, Skip to main content",
-      "link, Skip to main content",
-      "link, Skip to main content",
-      "",
-      "button, collapsed, Country version:⁠, United States",
-      "heading, level 2, What’s covered in these terms"
+      "bullet, same page, link, Enter your answer for: Last name",
+      "bullet, same page, link, Enter your answer for: Date of birth"
     ],
-    "finishedEastern": "Saturday, December 19, 2026 at 6:13:27 AM EST"
+    "finishedEastern": "Saturday, December 19, 2026 at 6:18:27 AM EST"
   },
   "steps": [
     {
@@ -112,14 +101,14 @@
       "events": [
         {
           "input": "(open page, wait 6s, no input)",
-          "at": "Saturday, December 19, 2026 at 6:10:03 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:23 AM EST",
           "spoken": []
         },
         {
           "input": "F5 (refresh, wait 5s)",
-          "at": "Saturday, December 19, 2026 at 6:10:10 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:30 AM EST",
           "spoken": [
-            "Google Chrome, window"
+            "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
           ]
         }
       ]
@@ -131,9 +120,9 @@
       "events": [
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:10:12 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:32 AM EST",
           "spoken": [
-            "Sign in, button"
+            "Quick help, complementary landmark, (800) 372-6013, link"
           ]
         }
       ]
@@ -145,30 +134,30 @@
       "events": [
         {
           "input": "Enter",
-          "at": "Saturday, December 19, 2026 at 6:10:14 AM EST",
-          "spoken": [
-            "Sign in - Google Accounts, document"
-          ]
-        },
-        {
-          "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:10:16 AM EST",
-          "spoken": [
-            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region"
-          ]
-        },
-        {
-          "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:10:18 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:35 AM EST",
           "spoken": [
             ""
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:10:22 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:37 AM EST",
           "spoken": [
-            ""
+            "link, Accessibility"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:15:39 AM EST",
+          "spoken": [
+            "banner landmark, link, Southwest Human"
+          ]
+        },
+        {
+          "input": "Down Arrow",
+          "at": "Saturday, December 19, 2026 at 6:15:41 AM EST",
+          "spoken": [
+            "link, Resource Agency"
           ]
         }
       ]
@@ -180,93 +169,93 @@
       "events": [
         {
           "input": "NVDA + F7",
-          "at": "Saturday, December 19, 2026 at 6:10:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:43 AM EST",
           "spoken": [
-            ""
+            "Elements List, dialog"
           ]
         },
         {
           "input": "Alt + H (Headings type)",
-          "at": "Saturday, December 19, 2026 at 6:10:30 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:45 AM EST",
           "spoken": [
-            ""
+            "Type:, grouping"
           ]
         },
         {
           "input": "Tab (to the list)",
-          "at": "Saturday, December 19, 2026 at 6:10:33 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:46 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "tree view"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:34 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:48 AM EST",
           "spoken": [
-            "Not your computer? Use Guest mode to sign in privately., link, Learn more about using Guest mode"
+            "level 1, How we protect your information, 1 of 5"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:36 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:50 AM EST",
           "spoken": [
-            "link, (external, opens in a new window)"
+            "Southwest Human Resource Agency, 2 of 5, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:38 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:52 AM EST",
           "spoken": [
-            "button, Next"
+            "Contact, 3 of 5, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:40 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:53 AM EST",
           "spoken": [
-            "menu button, collapsed, sub Menu, Create account"
+            "More from SWHRA, 4 of 5, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:41 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:55 AM EST",
           "spoken": [
-            "content info landmark, Change language English (United States), combo box, collapsed, opens list, English (United States)"
+            "Help with this website, 5 of 5, level 1"
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:43 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:15:58 AM EST",
           "spoken": [
-            "list, with 3 items, link, Open Google Account Help Center (external, opens in a new window)"
+            ""
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:45 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:02 AM EST",
           "spoken": [
-            "link, Privacy Policy (external, opens in a new window)"
+            ""
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:47 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:06 AM EST",
           "spoken": [
-            "link, Google Terms of Service (external, opens in a new window)"
+            ""
           ]
         },
         {
           "input": "Down Arrow (next heading in list)",
-          "at": "Saturday, December 19, 2026 at 6:10:49 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:09 AM EST",
           "spoken": [
-            "out of list, frame, https: slash slash accounts dot youtube dot com slash accounts slash Check Connection pmpo equals https percent 3A percent 2F percent 2Faccounts dot google dot com and v equals 17071"
+            ""
           ]
         },
         {
           "input": "Escape (close Elements List)",
-          "at": "Saturday, December 19, 2026 at 6:10:51 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:12 AM EST",
           "spoken": [
-            ""
+            "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, window"
           ]
         }
       ]
@@ -278,70 +267,70 @@
       "events": [
         {
           "input": "Control + Home (top of page)",
-          "at": "Saturday, December 19, 2026 at 6:10:54 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:14 AM EST",
           "spoken": [
-            "out of frame, main landmark, heading, level 1, Sign in to Chrome"
+            "same page, link, Skip to main content"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:10:56 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:16 AM EST",
           "spoken": [
-            "no next heading"
+            "main landmark, Apply for Tech Helps, heading, level 1"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:10:58 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:17 AM EST",
           "spoken": [
-            "no next heading"
+            "How we protect your information, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:10:59 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:19 AM EST",
           "spoken": [
-            "no next heading"
+            "content info landmark, Southwest Human Resource Agency, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:01 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:21 AM EST",
           "spoken": [
-            "no next heading"
+            "Contact, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:03 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:23 AM EST",
           "spoken": [
-            "no next heading"
+            "More from SWHRA, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:05 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:25 AM EST",
           "spoken": [
-            "no next heading"
+            "Help with this website, heading, level 2"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:06 AM EST",
-          "spoken": [
-            "no next heading"
-          ]
-        },
-        {
-          "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:08 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:26 AM EST",
           "spoken": [
             "no next heading"
           ]
         },
         {
           "input": "H",
-          "at": "Saturday, December 19, 2026 at 6:11:10 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:28 AM EST",
+          "spoken": [
+            "no next heading"
+          ]
+        },
+        {
+          "input": "H",
+          "at": "Saturday, December 19, 2026 at 6:16:30 AM EST",
           "spoken": [
             "no next heading"
           ]
@@ -355,65 +344,65 @@
       "events": [
         {
           "input": "F5 (refresh, wait 5s)",
-          "at": "Saturday, December 19, 2026 at 6:11:17 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:37 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:19 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:39 AM EST",
           "spoken": [
-            "Forgot email?, button"
+            "list, with 2 items, Accessibility statement, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:21 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:41 AM EST",
           "spoken": [
-            "Learn more about using Guest mode (external, opens in a new window), link"
+            "Report a problem using this site, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:23 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:42 AM EST",
           "spoken": [
-            "Next, button"
+            "Apply for Tech Helps Southwest Human Resource Agency (demo) - Google Chrome, region"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:25 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:44 AM EST",
           "spoken": [
-            "Create account, menu button, collapsed, sub Menu"
+            "tool bar"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:46 AM EST",
           "spoken": [
-            "content info landmark"
+            "Address and search bar, edit, Press tab then enter to ask AI Mode. Press up or down arrow for auto completions. Type to autocomplete dot dot, Ctrl plus, L, selected localhost:8765 slash community slash tech-helps-application dot html"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:28 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:48 AM EST",
           "spoken": [
-            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+            "Bookmark this tab, button"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:30 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:50 AM EST",
           "spoken": [
-            "Privacy Policy (external, opens in a new window), link"
+            "Apply for Tech Helps Southwest Human Resource Agency (demo), document"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:32 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:52 AM EST",
           "spoken": [
-            "Google Terms of Service (external, opens in a new window), link"
+            "Quick help, complementary landmark, (800) 372-6013, link"
           ]
         }
       ]
@@ -425,282 +414,226 @@
       "events": [
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:34 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:53 AM EST",
           "spoken": [
-            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region"
+            "Accessibility, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:35 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:55 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "banner landmark, Southwest Human Resource Agency, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:37 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:57 AM EST",
           "spoken": [
-            "Forgot email?, button"
+            "Main, navigation landmark, list, with 6 items, About, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:39 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:16:59 AM EST",
           "spoken": [
-            "Learn more about using Guest mode (external, opens in a new window), link"
+            "Services, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:41 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:01 AM EST",
           "spoken": [
-            "Next, button"
+            "Locations, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:43 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:03 AM EST",
           "spoken": [
-            "Create account, menu button, collapsed, sub Menu"
+            "Employment, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:45 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:04 AM EST",
           "spoken": [
-            "content info landmark"
+            "News and events, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:47 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:06 AM EST",
           "spoken": [
-            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+            "Contact us, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:48 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:08 AM EST",
           "spoken": [
-            "Privacy Policy (external, opens in a new window), link"
+            "main landmark, Breadcrumb, navigation landmark, list, with 3 items, Home, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:50 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:10 AM EST",
           "spoken": [
-            "Google Terms of Service (external, opens in a new window), link"
+            "Services, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:52 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:12 AM EST",
           "spoken": [
-            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region"
+            "(800) 372-6013, link"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:54 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:14 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "form landmark"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:56 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:16 AM EST",
           "spoken": [
-            "Forgot email?, button"
+            "Last name (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:58 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:17 AM EST",
           "spoken": [
-            "Learn more about using Guest mode (external, opens in a new window), link"
+            "Date of birth (required), edit, required, For example, 03 slash 15 slash 1950, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:11:59 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:19 AM EST",
           "spoken": [
-            "Next, button"
+            "Where do you live? (required), grouping, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:01 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:21 AM EST",
           "spoken": [
-            "Create account, menu button, collapsed, sub Menu"
+            "How to reach you, grouping"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:03 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:23 AM EST",
           "spoken": [
-            "content info landmark"
+            "City (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:05 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:25 AM EST",
           "spoken": [
-            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+            "County (required), combo box, Choose your county, collapsed, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:07 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:27 AM EST",
           "spoken": [
-            "Privacy Policy (external, opens in a new window), link"
+            "Phone number (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:09 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:28 AM EST",
           "spoken": [
-            "Google Terms of Service (external, opens in a new window), link"
+            "Email address (optional), edit, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:10 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:30 AM EST",
           "spoken": [
-            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region"
+            "Emergency contact's name (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:12 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:32 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
+            "Emergency contact's phone number (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:14 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:34 AM EST",
           "spoken": [
-            "Forgot email?, button"
+            "Your household, grouping"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:16 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:36 AM EST",
           "spoken": [
-            "Learn more about using Guest mode (external, opens in a new window), link"
+            "What is your household's total yearly income? (required), grouping, required, Demo ranges. SWHRA's eligibility table by household size would be shown here."
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:18 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:38 AM EST",
           "spoken": [
-            "Next, button"
+            "Do you have internet access at home? (required), grouping, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:20 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:39 AM EST",
           "spoken": [
-            "Create account, menu button, collapsed, sub Menu"
+            "For funder reporting, grouping"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:22 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:41 AM EST",
           "spoken": [
-            "content info landmark"
+            "Race (required), grouping, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:23 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:43 AM EST",
           "spoken": [
-            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
+            "Gender (required), grouping, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:25 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:45 AM EST",
           "spoken": [
-            "Privacy Policy (external, opens in a new window), link"
+            "How did you hear about Tech Helps? (required), grouping, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:27 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:47 AM EST",
           "spoken": [
-            "Google Terms of Service (external, opens in a new window), link"
+            "Signature, grouping, I certify that the information in this application is correct. (required), check box, not checked, required"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:29 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:48 AM EST",
           "spoken": [
-            "accounts dot google dot com slash v 3 slash signin slash identifier continue equals https: slash slash accounts dot google dot com slash signin slash chrome slash sync slash finish est percent 3DA Cg 5cdl 9k 5gs 416Mgw 2s Lc 6Oca 75s 9S Ek G R Rec L Li H Sl 6Xx-3Js T Gh 2r PA Rult C 7r 2p Ix Dk 4PXVDF 62Tzu SHMQ percent 26continue percent 3Dhttps: slash slash accounts dot google dot com slash chrome slash blank dot html and flow equals promo and ssp equals 1 and theme equals mn and flow Name equals Glif Desktop Chrome Sync and dsh equals S 2015143467:1797678612496192, region"
+            "Type your full name as your signature (required), edit, required, blank"
           ]
         },
         {
           "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:31 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:50 AM EST",
           "spoken": [
-            "Sign in - Google Accounts, document"
-          ]
-        },
-        {
-          "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:33 AM EST",
-          "spoken": [
-            "Forgot email?, button"
-          ]
-        },
-        {
-          "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:34 AM EST",
-          "spoken": [
-            "Learn more about using Guest mode (external, opens in a new window), link"
-          ]
-        },
-        {
-          "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:36 AM EST",
-          "spoken": [
-            "Next, button"
-          ]
-        },
-        {
-          "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:38 AM EST",
-          "spoken": [
-            "Create account, menu button, collapsed, sub Menu"
-          ]
-        },
-        {
-          "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:40 AM EST",
-          "spoken": [
-            "content info landmark"
-          ]
-        },
-        {
-          "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:42 AM EST",
-          "spoken": [
-            "list, with 3 items, Open Google Account Help Center (external, opens in a new window), link"
-          ]
-        },
-        {
-          "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:44 AM EST",
-          "spoken": [
-            "Privacy Policy (external, opens in a new window), link"
-          ]
-        },
-        {
-          "input": "Tab",
-          "at": "Saturday, December 19, 2026 at 6:12:46 AM EST",
-          "spoken": [
-            "Google Terms of Service (external, opens in a new window), link"
+            "Submit application, button"
           ]
         }
       ]
@@ -712,14 +645,14 @@
       "events": [
         {
           "input": "Enter",
-          "at": "Saturday, December 19, 2026 at 6:12:48 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:52 AM EST",
           "spoken": [
-            "Google Terms of Service – Privacy and Terms – Google - Google Chrome, window"
+            "There is a problem with your application, heading, level 2, list, bullet, Enter your answer for: First name, same page, link, bullet, Enter your answer for: Last name, same page, link, bullet, Enter your answer for: Date of birth, same page, link, bullet, Choose an answer for: Where do you live?, same page, link, bullet, Enter your answer for: Street address, same page, link, bullet, Enter your answer for: City, same page, link, bullet, Enter your answer for: County, same page, link, bullet, Enter your answer for: Phone number, same page, link, bullet, Enter your answer for: Emergency contact's name, same page, link, bullet, Enter your answer for: Emergency contact's phone number, same page, link, bullet, Enter your answer for: How many people live in your household?, same page, link, bullet, Choose an answer for: What is your household's total yearly income?, same page, link, bullet, Choose an answer for: Do you have internet access at home?, same page, link, bullet, Choose an answer for: Do you have a disability?, same page, link, bullet, Choose an answer for: Race, same page, link, bullet, Choose an answer for: Gender, same page, link, bullet, Choose an answer for: How did you hear about Tech Helps?, same page, link, bullet, Check the box to certify your application, same page, link, bullet, Enter your answer for: Type your full name as your signature"
           ]
         },
         {
           "input": "(wait 2s, no input)",
-          "at": "Saturday, December 19, 2026 at 6:12:52 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:56 AM EST",
           "spoken": []
         }
       ]
@@ -731,44 +664,44 @@
       "events": [
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:12:54 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:58 AM EST",
           "spoken": [
-            "banner landmark, button, collapsed, Main menu"
+            "bullet, same page, link, Enter your answer for: First name"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:12:55 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:17:59 AM EST",
           "spoken": [
-            "heading, level 1, Terms of Service"
+            "bullet, same page, link, Enter your answer for: Last name"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:12:57 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:01 AM EST",
           "spoken": [
-            "button, collapsed, Google apps"
+            "bullet, same page, link, Enter your answer for: Date of birth"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:12:59 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:03 AM EST",
           "spoken": [
-            "link, Sign in"
+            "bullet, same page, link, Choose an answer for: Where do you live?"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:13:01 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:05 AM EST",
           "spoken": [
-            "main landmark, Effective July 30, 2026, link, Archived versions, link, Download PDF"
+            "bullet, same page, link, Enter your answer for: Street address"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:13:02 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:07 AM EST",
           "spoken": [
-            "button, collapsed, Country version:⁠, United States"
+            "bullet, same page, link, Enter your answer for: City"
           ]
         }
       ]
@@ -780,84 +713,63 @@
       "events": [
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:04 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:08 AM EST",
           "spoken": [
-            "Effective July 30, 2026, link, Archived versions, link, Download PDF"
+            "bullet, same page, link, Enter your answer for: Street address"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:06 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:10 AM EST",
           "spoken": [
-            "banner landmark, link, Sign in"
+            "bullet, same page, link, Choose an answer for: Where do you live?"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:08 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:12 AM EST",
           "spoken": [
-            "button, collapsed, Google apps"
+            "bullet, same page, link, Enter your answer for: Date of birth"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:09 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:14 AM EST",
           "spoken": [
-            "heading, level 1, Terms of Service"
+            "bullet, same page, link, Enter your answer for: Last name"
           ]
         },
         {
           "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:11 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:15 AM EST",
           "spoken": [
-            "button, collapsed, Main menu"
-          ]
-        },
-        {
-          "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:13 AM EST",
-          "spoken": [
-            "link, Skip to main content"
-          ]
-        },
-        {
-          "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:15 AM EST",
-          "spoken": [
-            "link, Skip to main content"
-          ]
-        },
-        {
-          "input": "Up Arrow (back to first error link)",
-          "at": "Saturday, December 19, 2026 at 6:13:17 AM EST",
-          "spoken": [
-            "link, Skip to main content"
+            "bullet, same page, link, Enter your answer for: First name"
           ]
         },
         {
           "input": "Enter on link",
-          "at": "Saturday, December 19, 2026 at 6:13:19 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:18 AM EST",
           "spoken": [
             ""
           ]
         },
         {
           "input": "(wait 2s, no input)",
-          "at": "Saturday, December 19, 2026 at 6:13:23 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:22 AM EST",
           "spoken": []
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:13:25 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:24 AM EST",
           "spoken": [
-            "button, collapsed, Country version:⁠, United States"
+            "bullet, same page, link, Enter your answer for: Last name"
           ]
         },
         {
           "input": "Down Arrow",
-          "at": "Saturday, December 19, 2026 at 6:13:26 AM EST",
+          "at": "Saturday, December 19, 2026 at 6:18:26 AM EST",
           "spoken": [
-            "heading, level 2, What’s covered in these terms"
+            "bullet, same page, link, Enter your answer for: Date of birth"
           ]
         }
       ]
