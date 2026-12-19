@@ -29,6 +29,7 @@
     form.querySelectorAll('.error-text').forEach(function (e) { e.hidden = true; e.textContent = ''; });
     form.querySelectorAll('[aria-invalid]').forEach(function (e) { e.removeAttribute('aria-invalid'); });
   }
+  function isRequired(el) { return el.getAttribute('aria-required') === 'true' || el.hasAttribute('data-required'); }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     clear();
@@ -39,12 +40,12 @@
         seen[el.name] = true;
         var group = form.querySelectorAll('input[name="' + el.name + '"]');
         var any = Array.prototype.some.call(group, function (r) { return r.checked; });
-        if (el.required && !any) setError(el.name, group[0].id, 'Choose an answer for: ' + labelFor(el), Array.prototype.slice.call(group));
+        if (isRequired(el) && !any) setError(el.name, group[0].id, 'Choose an answer for: ' + labelFor(el), Array.prototype.slice.call(group));
         return;
       }
-      if (el.type === 'checkbox') { if (el.required && !el.checked) setError(el.id, el.id, 'Check the box to certify your application', [el]); return; }
+      if (el.type === 'checkbox') { if (isRequired(el) && !el.checked) setError(el.id, el.id, 'Check the box to certify your application', [el]); return; }
       var v = (el.value || '').trim();
-      if (el.required && !v) { setError(el.id, el.id, 'Enter your answer for: ' + labelFor(el), [el]); return; }
+      if (isRequired(el) && !v) { setError(el.id, el.id, 'Enter your answer for: ' + labelFor(el), [el]); return; }
       if (v && el.type === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) setError(el.id, el.id, 'Enter an email address like name@example.com', [el]);
       if (v && el.type === 'tel' && v.replace(/\D/g, '').length < 10) setError(el.id, el.id, 'Enter a 10-digit phone number for: ' + labelFor(el), [el]);
     });
