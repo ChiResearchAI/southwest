@@ -22,11 +22,26 @@
 <div id="boxd" tabindex="-1" hidden><ul id="listd"></ul></div>
 <button type="button" id="showd">Show Delta</button>
 
+<h2>Case E: link already in the page, in a hidden container that is shown and focused</h2>
+<div id="boxe" tabindex="-1" hidden><ul><li><a href="#fe">Echo link to field E</a></li></ul></div>
+<button type="button" id="showe">Show Echo</button>
+
+<h2>Case F: link added by script to a container that is already visible, then focused</h2>
+<div id="boxf" tabindex="-1"><ul id="listf"></ul></div>
+<button type="button" id="showf">Show Foxtrot</button>
+
+<h2>Case G: like C, but the container is shown first and the link is added and focused after a short delay</h2>
+<div id="boxg" tabindex="-1" hidden><ul id="listg"></ul></div>
+<button type="button" id="showg">Show Golf</button>
+
 <h2>Fields</h2>
 <p><label for="fa">Field A</label> <input id="fa" type="text"></p>
 <p><label for="fb">Field B</label> <input id="fb" type="text"></p>
 <p><label for="fc">Field C</label> <input id="fc" type="text"></p>
 <p><label for="fd">Field D</label> <input id="fd" type="text"></p>
+<p><label for="fe">Field E</label> <input id="fe" type="text"></p>
+<p><label for="ff">Field F</label> <input id="ff" type="text"></p>
+<p><label for="fg">Field G</label> <input id="fg" type="text"></p>
 </main>
 <script>
 function show(box, list, id, text, cancel) {
@@ -39,6 +54,12 @@ function show(box, list, id, text, cancel) {
 }
 document.getElementById('showc').addEventListener('click', function () { show(document.getElementById('boxc'), document.getElementById('listc'), 'fc', 'Charlie link to field C', false); });
 document.getElementById('showd').addEventListener('click', function () { show(document.getElementById('boxd'), document.getElementById('listd'), 'fd', 'Delta link to field D', true); });
+document.getElementById('showe').addEventListener('click', function () { var b = document.getElementById('boxe'); b.hidden = false; b.focus(); });
+document.getElementById('showf').addEventListener('click', function () { show(document.getElementById('boxf'), document.getElementById('listf'), 'ff', 'Foxtrot link to field F', false); });
+document.getElementById('showg').addEventListener('click', function () {
+  var b = document.getElementById('boxg'); b.hidden = false;
+  setTimeout(function () { show(b, document.getElementById('listg'), 'fg', 'Golf link to field G', false); }, 300);
+});
 </script>
 </body>
 </html>

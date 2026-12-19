@@ -90,6 +90,24 @@ try {
   await capture("(wait 2s)", () => wait(2000));
   await capture("Control + Home", () => nvda.press("Control+Home"));
   if (await arrowTo(/Delta link/)) await capture("Enter on link", () => nvda.press("Enter"));
+
+  step("E", "Echo case (see fixture)", "Focus moves to input#fe");
+  await capture("Show Echo (script click)", () => cdp("document.getElementById('showe').click()"));
+  await capture("(wait 2s)", () => wait(2000));
+  await capture("Control + Home", () => nvda.press("Control+Home"));
+  if (await arrowTo(/Echo link/)) await capture("Enter on link", () => nvda.press("Enter"));
+
+  step("F", "Foxtrot case (see fixture)", "Focus moves to input#ff");
+  await capture("Show Foxtrot (script click)", () => cdp("document.getElementById('showf').click()"));
+  await capture("(wait 2s)", () => wait(2000));
+  await capture("Control + Home", () => nvda.press("Control+Home"));
+  if (await arrowTo(/Foxtrot link/)) await capture("Enter on link", () => nvda.press("Enter"));
+
+  step("G", "Golf case (see fixture)", "Focus moves to input#fg");
+  await capture("Show Golf (script click)", () => cdp("document.getElementById('showg').click()"));
+  await capture("(wait 2s)", () => wait(2000));
+  await capture("Control + Home", () => nvda.press("Control+Home"));
+  if (await arrowTo(/Golf link/)) await capture("Enter on link", () => nvda.press("Enter"));
 } catch (e) {
   steps.push({ n: "ERROR", action: String((e && e.stack) || e), check: "", events: [] });
 } finally {
