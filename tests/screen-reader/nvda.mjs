@@ -36,7 +36,7 @@ try {
   const k = nvda.keyboardCommands;
 
   step(0, "Setup: open the page in a new Chrome window with NVDA running", "");
-  await capture("(open page, wait 6s, no input)", async () => { sh(`start "" chrome --new-window "${URL}"`); await wait(6000); });
+  await capture("(open page, wait 6s, no input)", async () => { sh(`start "" chrome --user-data-dir="%TEMP%\\sr-chrome" --no-first-run --no-default-browser-check --disable-sync --disable-features=SigninInterceptBubble --new-window "${URL}"`); await wait(6000); });
   await capture("F5 (refresh, wait 5s)", async () => { await nvda.press("F5"); await wait(5000); });
 
   step(1, "Press Tab once", 'Hear "Skip to main content, link"');
